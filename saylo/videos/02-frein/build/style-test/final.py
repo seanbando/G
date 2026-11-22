@@ -21,7 +21,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 VID = os.path.normpath(os.path.join(HERE, "..", ".."))
 REPO = os.path.normpath(os.path.join(VID, "..", "..", ".."))
-SOUND = os.path.join(REPO, "saylo", "videos", "01-olympic-bomber", "sound")
+SOUND = os.path.join(REPO, "saylo", "assets", "sound")       # shared channel music bed and sound effects
 PLANS = [f"shots{i}.json" for i in range(2, 10)]          # cold open .. handoff + outro, in film order
 BED, BED_LEN, BED_VOL = os.path.join(SOUND, "music", "bed-A.mp3"), 150.0, 0.15
 FF = ["ffmpeg", "-hide_banner", "-loglevel", os.environ.get("FFLOG", "error"), "-y", "-nostdin"]
