@@ -10,7 +10,7 @@ It kept buying a little, but it sold a lot more, so the cash just kept piling up
 
 Then Buffett handed the keys to his successor, Greg Abel, and this year Berkshire finally bought more stock than it sold again.
 
-Its biggest recent buy? Its own stock, almost ten billion dollars of it in one quarter.
+One of its biggest recent buys? Its own stock, almost ten billion dollars of it in one quarter.
 
 The world's most famous investors aren't afraid to sit and wait. Most people panic-buy whatever's trending.
 

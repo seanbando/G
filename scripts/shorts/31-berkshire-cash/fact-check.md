@@ -20,3 +20,4 @@ Links to the Apple buyback video (companies buying their own stock).
 - "Could buy most of the S&P 500" was misleading (it could afford many members one at a time, not most combined) -> "has enough cash to buy almost any single company in the S&P 500 outright".
 - Pause overstated: Berkshire kept buying (e.g. $16.9B of stocks in 2025) while selling more -> "It kept buying a little, but it sold a lot more"; 2026 = return to net buying -> "finally bought more stock than it sold again" (Berkshire 2025 10-K).
 - Cash pile includes Treasury bills and cash equivalents -> "in cash and Treasury bills". Q3 2026 buyback ~$9.6B confirmed (Reuters, Nov 7, 2026).
+- "Its biggest recent buy" softened to "One of its biggest recent buys" (total Q3 stock purchases not confirmed; buyback ~$9.6B is a major one).
