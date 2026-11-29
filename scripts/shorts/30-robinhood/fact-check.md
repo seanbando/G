@@ -13,3 +13,8 @@ Format: Elon recipe (famous name + paradox "free, yet billions" + juiciest reaso
 | "Free trading isn't free. Your order is the product." | Framing line | n/a |
 
 Caption disclaimer: "Robinhood 2025 revenue per its Q4/FY2025 results. SEC settlement Dec 2020 (no admission of wrongdoing). Not financial advice."
+
+## Outside review (Nov 29), applied
+- "$4.5B" is 2025 revenue, not profit (net income $1.9B): voice now says "brought in" (revenue). Caption can add "revenue; net income $1.9B".
+- SEC action dated in the voice ("in 2020") and phrased in the past ("had gotten"), making clear it concerned historical conduct, not today's trades.
+- Reviewer confirmed: $65M settlement, worse execution despite commission savings, PFOF explanation, Robinhood's current execution-quality claim, earnings on uninvested cash.
