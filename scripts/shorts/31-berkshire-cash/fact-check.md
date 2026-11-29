@@ -15,3 +15,8 @@ Format: Elon recipe (famous name + "could do X tomorrow, instead..." + juiciest 
 
 Caption disclaimer: "Figures from Berkshire's Q1-Q3 2026 reports (cash totals vary by source depending on Treasury bills and subsidiary cash). Not financial advice."
 Links to the Apple buyback video (companies buying their own stock).
+
+## Outside review (Nov 29), applied
+- "Could buy most of the S&P 500" was misleading (it could afford many members one at a time, not most combined) -> "has enough cash to buy almost any single company in the S&P 500 outright".
+- Pause overstated: Berkshire kept buying (e.g. $16.9B of stocks in 2025) while selling more -> "It kept buying a little, but it sold a lot more"; 2026 = return to net buying -> "finally bought more stock than it sold again" (Berkshire 2025 10-K).
+- Cash pile includes Treasury bills and cash equivalents -> "in cash and Treasury bills". Q3 2026 buyback ~$9.6B confirmed (Reuters, Nov 7, 2026).
