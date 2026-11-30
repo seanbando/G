@@ -132,7 +132,7 @@ with open(lst, "w", encoding="utf-8") as fh:
         fh.write(f"file '{os.path.basename(p)}'\n")
 tmp_v = os.path.join(shots_dir, "_picture.mp4")
 run(FF + ["-f", "concat", "-safe", "0", "-i", lst, "-t", f"{DUR:.4f}", "-an",
-          "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp_v], "picture")
+          "-c:v", "libx264", "-crf", "14", "-preset", "slow", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp_v], "picture")
 if ONLY_PICTURE:
     print(tmp_v)
     sys.exit(0)

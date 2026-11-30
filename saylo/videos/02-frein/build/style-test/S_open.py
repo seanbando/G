@@ -237,7 +237,7 @@ def push(p0, aim, rate, lens=35, slide=(0.0, 0.0, 0.0), aim1=None, ease="linear"
     return cam
 
 
-def stamp(cam, line, t_line, sub=None, t_sub=None):
+def stamp(cam, line, t_line, sub=None, t_sub=None, outline=False):
     """Date stamp top-left, typed on at the voiceover times (a time before the shot = already there)."""
     h, hw, hh = rt.hud(cam, 4.0)
     size = hh * 0.2
@@ -250,6 +250,17 @@ def stamp(cam, line, t_line, sub=None, t_sub=None):
                   loc=(x + size * 0.035, y - size * 0.035, -0.004), rot=(0, 0, 0), name="StampShadow")
     kit.parent(sh, h)
     rt.typed(sh, f(t_line), cursor=False)
+    if outline:                                      # over a bright sky: a black edge all round so the letters hold
+        for i, (ox, oy) in enumerate(((1, 0), (-1, 0), (0, 1), (0, -1), (0.7, 0.7), (-0.7, 0.7), (0.7, -0.7), (-0.7, -0.7))):
+            o = kit.text(line, font="Montserrat-Bold", size=size, spacing=1.05, color="#000000", strength=0.0, align="LEFT",
+                         loc=(x + ox * size * 0.03, y + oy * size * 0.03, -0.003), rot=(0, 0, 0), name=f"StampEdge{i}")
+            kit.parent(o, h)
+            rt.typed(o, f(t_line), cursor=False)
+            if sub:
+                o2 = kit.text(sub, font="Montserrat-Bold", size=size * 0.38, spacing=1.2, color="#000000", strength=0.0, align="LEFT",
+                              loc=(x + ox * size * 0.016, y - size * 0.85 + oy * size * 0.016, -0.003), rot=(0, 0, 0), name=f"StampSubEdge{i}")
+                kit.parent(o2, h)
+                rt.typed(o2, f(t_sub), cursor=False)
     if sub:
         s = kit.text(sub, font="Montserrat-Bold", size=size * 0.38, spacing=1.2, color=rt.AMBER, strength=1.6, align="LEFT",
                      loc=(x, y - size * 0.85, 0), rot=(0, 0, 0), name="StampSub")
@@ -341,7 +352,7 @@ elif SHOT == 16:
 elif SHOT == 17:
     Ms, y = team_line()
     cam = push((19, y - 13, 2.3), (6, y + 60, 2.6), 0.06, lens=28, slide=(0, 0, 0.3))
-    stamp(cam, "ABOUT 2 HOURS IN", 20.1, "CLEARING THE PROPERTY", 20.75)
+    stamp(cam, "ABOUT 2 HOURS IN", 20.1, "CLEARING THE PROPERTY", 20.75, outline=True)
 elif SHOT == 18:
     Ms, x = trio()
     d = 1.3 * DUR

@@ -62,10 +62,13 @@ for c in cfgs:
 
 # 3. the mix: a different bed per chapter (cross-faded), music out at two holds, a few effects on the picture
 MUSIC = os.path.join(OB, "sound", "music")
-GAIN = {"A": 0.15, "B": 1.2, "C": 0.22, "D": 0.185}          # the four beds are mastered at very different levels
-BEDS = [("A", 0.0, 52.8, 0), ("B", 52.8, 108.9, 0), ("A", 108.9, 174.1, 40), ("C", 174.1, 220.1, 0),
-        ("B", 220.1, 262.3, 20), ("D", 262.3, 326.6, 0), ("B", 326.6, 394.35, 30), ("D", 394.35, 443.07, 50),
-        ("A", 443.07, 556.55, 20), ("C", 556.55, 600.67, 30), ("B", 600.67, 655.47, 60), ("A", 655.47, 684.5, 0),
+GAIN = {"A": 0.09, "C": 0.30, "D": 0.115}                    # the beds are mastered at very different levels
+# No bed B: its ticking got annoying (creator's note Nov 30, 2026). Each bed is also squashed flat (CEIL) so it
+# never swells up toward the voice, and it ducks a little more whenever the voice is speaking.
+CEIL = 0.02                                                   # about -34 dB: where the music compressor starts
+BEDS = [("A", 0.0, 52.8, 0), ("D", 52.8, 108.9, 70), ("A", 108.9, 174.1, 40), ("C", 174.1, 220.1, 0),
+        ("A", 220.1, 262.3, 95), ("D", 262.3, 326.6, 0), ("A", 326.6, 394.35, 60), ("D", 394.35, 443.07, 50),
+        ("A", 443.07, 556.55, 20), ("C", 556.55, 600.67, 30), ("D", 600.67, 655.47, 20), ("A", 655.47, 684.5, 0),
         ("C", 684.5, DUR, 60)]                                 # (bed, from, to, where in the track it starts)
 OUTS = [(259.2, 262.3, 0.3), MUSIC_OUT + (1.5,)]               # "What they didn't have was Eric Frein." / the handcuffs
 HIT, HELI, SHUT, PAPER = "sfx-low-hit.mp3", "sfx-helicopter-distant.mp3", "sfx-camera-shutter.mp3", "sfx-paper-slide.mp3"
@@ -75,7 +78,7 @@ FX = [(HELI, 68.3, 12.0, 2.2), (HELI, 443.07, 12.0, 2.6), (HELI, 655.47, 12.0, 3
      [(PAPER, t, 0.1, 1.0) for t in (96.58, 199.96, 276.86, 320.98, 419.29, 550.63, 606.55)]    # documents sliding in
 a_in = ["-t", f"{DUR:.4f}", "-i", os.path.join(VID, "voiceover-full.mp3"),
         "-stream_loop", "-1", "-t", "34.5", "-i", os.path.join(sfx, "sfx-night-forest.mp3")]
-a_f = ["[0:a]volume=1.0[vo]", "[1:a]volume=0.10,afade=t=in:d=0.8,afade=t=out:st=33.2:d=0.7[amb]"]
+a_f = ["[0:a]aresample=48000,asplit=2[vo][key]", "[1:a]volume=0.10,afade=t=in:d=0.8,afade=t=out:st=33.2:d=0.7[amb]"]
 mix, n = ["[vo]", "[amb]"], 2
 bmix = []
 for bed, t0, t1, ss in BEDS:
@@ -83,12 +86,13 @@ for bed, t0, t1, ss in BEDS:
     ln = min(DUR, t1 + 0.5) - st
     a_in += ["-ss", str(ss), "-stream_loop", "-1", "-t", f"{ln:.3f}", "-i", os.path.join(MUSIC, f"bed-{bed}.mp3")]
     ms = int(st * 1000)
-    a_f.append(f"[{n}:a]aresample=48000,volume={GAIN[bed]},afade=t=in:d=1.0,afade=t=out:st={ln - 1.0:.3f}:d=1.0,adelay={ms}|{ms}[b{n}]")
+    a_f.append(f"[{n}:a]aresample=48000,volume={GAIN[bed]},acompressor=threshold={CEIL}:ratio=8:attack=30:release=600,afade=t=in:d=1.0,afade=t=out:st={ln - 1.0:.3f}:d=1.0,adelay={ms}|{ms}[b{n}]")
     bmix.append(f"[b{n}]")
     n += 1
 duck = "*".join(f"(1-clip((t-{a})/0.5\\,0\\,1)+clip((t-{b})/{r}\\,0\\,1))" for a, b, r in OUTS)
 a_f.append("".join(bmix) + f"amix=inputs={len(bmix)}:normalize=0:duration=longest,apad,atrim=0:{DUR:.4f},"
-           f"volume='{duck}':eval=frame,afade=t=out:st={DUR - 2.5:.3f}:d=2.5[bed]")
+           f"volume='{duck}':eval=frame,afade=t=out:st={DUR - 2.5:.3f}:d=2.5[bed0]")
+a_f.append("[bed0][key]sidechaincompress=threshold=0.03:ratio=1.5:attack=40:release=700,volume=2.0,asplit=2[bed][bedout]")
 mix.append("[bed]")
 for name, t, vol, ln in FX:
     a_in += ["-t", str(ln), "-i", os.path.join(sfx, name)]
@@ -100,9 +104,17 @@ for s_ in stems:
     a_in += ["-i", s_]
     mix.append(f"[{n}:a]")
     n += 1
-a_f.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=longest,atrim=0:{DUR:.4f},loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+a_f.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=longest,atrim=0:{DUR:.4f}[a]")
+raw = os.path.join(R, "_full_sound_raw.wav")
+bedw = os.path.join(R, "_full_bed.wav")                        # the music alone, for checking it against the voice
+run(FF + a_in + ["-filter_complex", ";".join(a_f), "-map", "[a]", "-t", f"{DUR:.4f}", "-ar", "48000", raw,
+                 "-map", "[bedout]", "-t", f"{DUR:.4f}", "-ar", "48000", bedw], "sound")
+# one fixed gain to -14 LUFS (not loudnorm's moving gain, which lifted the music in every pause of the voice)
+txt = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", raw, "-af", "ebur128", "-f", "null", "-"],
+                     capture_output=True, text=True, stdin=subprocess.DEVNULL).stderr
+lufs = float(txt.rsplit("I:", 1)[1].split("LUFS")[0])
 snd = os.path.join(R, "_full_sound.wav")
-run(FF + a_in + ["-filter_complex", ";".join(a_f), "-map", "[a]", "-t", f"{DUR:.4f}", "-ar", "48000", snd], "sound")
+run(FF + ["-i", raw, "-af", f"volume={-14.0 - lufs:.2f}dB,alimiter=limit=0.84:level=false", "-ar", "48000", snd], f"level ({lufs:.1f} LUFS in)")
 
 # 4. mux
 run(FF + ["-i", pic, "-i", snd, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k",

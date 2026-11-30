@@ -125,3 +125,11 @@ card "RECORDED STATEMENT" → court opinion p. 28 with the highlighter (tease).
 - Weak 3D replaced: 223 lit doorway -> real barracks entrance photo (WNEP); 516 open-hand callback -> real hangar photo (Reuters); 708 handcuffs -> real arrest-night clip, then typed card 7081 CORPORAL DICKSON'S HANDCUFFS landing on the word; 717 handcuffs dropped, 716 perp-walk photo holds through it.
 - Sound (final.py): beds A/B/C/D rotated by chapter with 1 s cross-fades (A night: cold open, Barracks, Hangar, Handoff; B investigation: Hook, Swamp, Search, Confession; C somber: after the shooting, Verdict, ending; D woods: Who, Left Behind). Music out 259.2-262.3 and 675.6-684.5. Effects: distant helicopter on three real aerials, low hit on the two rifle flashes and on "handcuffs", shutter on the FBI photo, paper slide on documents. No gunshot sounds.
 - `build/render/frein_full_v3.mp4`: 12:08, -14.0 LUFS, no silence over 0.9 s.
+
+## Nov 30, 2026: master (`build/render/frein_full_master.mp4`)
+- Creator's note on v3: the music got louder than the voice and the ticking got annoying. Cause: loudnorm's moving gain lifted the music in every pause, and bed B is a ticking track. Fix in final.py: no bed B (A/C/D only), each bed compressed flat, a light duck under the voice, one fixed gain to -14 LUFS. Music now sits about 20 dB under the voice (median -35, peaks -29 LUFS momentary).
+- Cold open: Mount Pocono map label removed (it sat under the stamp); "ABOUT 2 HOURS IN" has a black edge; the dark wide shot 26 is now the real helicopter view (WNEP).
+- 718: blocky 3D patrol car -> real photo of a State Police cruiser (Wikimedia, Msmith8126, CC BY-SA 4.0; a stock example, not Dickson's car).
+- Every chapter re-joined at higher picture quality (crf 14). Master: 12:08, 7.6 Mbps, -14.0 LUFS, no silence over 0.9 s.
+- Not done: no higher-sample re-render of the 3D that stays (hours of render for little visible gain at this look); thumbnail.
+- Upload text, chapters and credits: `package.md`.

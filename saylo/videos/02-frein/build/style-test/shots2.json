@@ -291,9 +291,15 @@
    "id": 26,
    "start": 32.66,
    "end": 34.56,
-   "kind": "open",
+   "kind": "clip",
    "line": "heading for the hangar. Later,",
-   "what": "high wide: amber figure crossing to the hangar, the three marshals watching"
+   "what": "real: helicopter view of the hangar (the dark 3D wide shot is gone; replaced Nov 30, 2026)",
+   "src": "hangar-screen-recording-2026-11-19.mp4",
+   "in": 27.0,
+   "out": 28.9,
+   "crop": "1248:702:520:0",
+   "tag": "source-wnep.png",
+   "push": 0.04
   },
   {
    "id": 27,

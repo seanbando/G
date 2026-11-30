@@ -66,7 +66,7 @@ for e in d["elements"]:
         p.co = (x, y, width[k] * 0.5, 1.0)
 
 # towns: small clay blocks + typed labels
-for name in (("Tannersville", "Stroudsburg") if S.get("map") else ("Tannersville", "Stroudsburg", "Mount Pocono")):   # keep the top-left clear for a stamp
+for name in ("Tannersville", "Stroudsburg"):   # no Mount Pocono: its label sat under the typed stamp (top-left)
     n = next(e for e in d["elements"] if e["type"] == "node" and e["tags"].get("name") == name)
     x, y = xy(n["lat"], n["lon"])
     for i, (dx, dy, h) in enumerate(((0, 0, 0.5), (0.35, 0.2, 0.32), (-0.3, 0.25, 0.4), (0.15, -0.35, 0.28))):

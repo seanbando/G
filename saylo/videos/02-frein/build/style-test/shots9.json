@@ -351,9 +351,11 @@
    "start": 704.81,
    "end": 709.95,
    "line": "The state police chose to bring him back in Dickson's handcuffs in Dickson's car.",
-   "what": "3D: low along the cruiser in its bay",
-   "kind": "barracks",
-   "view": "cruiser2"
+   "what": "real photo: a Pennsylvania State Police cruiser (a stock example, not Dickson's own car; the blocky 3D car is gone, Nov 30, 2026)",
+   "kind": "image",
+   "img": "media/photos/24-psp-taurus.jpg",
+   "push": 0.03,
+   "tag": "source-msmith8126-cc-by-sa-4-0.png"
   },
   {
    "id": 719,

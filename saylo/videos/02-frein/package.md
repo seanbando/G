@@ -1,4 +1,4 @@
-# 02 — Packaging (draft, pending research)
+# 02 — Packaging
 
 **Title:** They Cuffed Him With the Handcuffs of the Trooper He Killed
 **Test against:** Why the Pennsylvania Cop Killer Was So Hard to Catch
@@ -30,3 +30,38 @@ Dark Pocono forest, helicopter searchlight, hidden amber campsite. Text: **1,000
 ## Format notes (Nov 18, 2026)
 - Recent outlier with the same story shape: "The Manhunt for Barry Prudom | The Phantom of the Forest Murders" (449K, 13x) — cop killer, forest manhunt.
 - Competition: That Chapter (2022, 1.6M); Sorv (Mar 2026, 68K, ~106x). No big creator recently.
+
+## Upload package (Nov 30, 2026)
+**File:** `build/render/frein_full_master.mp4` (1080p30, 12:08, -14 LUFS).
+
+### Description
+```
+On September 12, 2014, a man with a rifle opened fire from the dark outside the Pennsylvania State Police barracks at Blooming Grove. Corporal Bryon K. Dickson II was killed. Trooper Alex Douglass was badly wounded. The search for the gunman took 48 days and more than a thousand officers, and it ended at an abandoned airplane hangar in the Pocono Mountains. Then the State Police put Corporal Dickson's own handcuffs on the man they had been hunting.
+
+This is how the manhunt for Eric Frein ended, and how it began.
+
+0:00 The field
+0:53 Seven weeks
+1:49 The Barracks
+3:40 The Swamp
+4:22 Who They Were Looking For
+5:27 The Search
+6:34 What He Left Behind
+7:23 The Hangar
+9:17 The Verdict
+10:01 The Confession
+10:55 The Handoff
+
+Sources and footage: Pennsylvania State Police, FBI, Pennsylvania Supreme Court (court opinion), WNEP, CBS News, ABC News, CNN, Reuters, Associated Press, The Times-Tribune, The Morning Call, The Philadelphia Inquirer, Pocono Record, Pike County Courier, Straus News, Daily Local News, Los Angeles Times.
+Maps: © OpenStreetMap contributors.
+Photos via Wikimedia Commons: Msmith8126 (CC BY-SA 4.0), Famartin (CC BY-SA 4.0), Beyond My Ken (CC BY-SA 4.0), Bonnachoven (CC0).
+3D scenes are recreations. Figures are faceless stand-ins, not likenesses.
+```
+The first two chapter names ("The field", "Seven weeks") are placeholders for the cold open and hook: rename to taste.
+
+### End screen
+Put the Olympic Bomber video tile on the right half of the WATCH NEXT card (11:54 to 12:04); subscribe button on the last card.
+
+### Still to do
+- Thumbnail image (prompt A above), then the 168 px phone test.
+- Two photos run without a credit (outlet unknown, creator's decision): 5:57 and 7:15.
