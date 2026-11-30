@@ -65,3 +65,38 @@ Put the Olympic Bomber video tile on the right half of the WATCH NEXT card (11:5
 ### Still to do
 - Thumbnail image (prompt A above), then the 168 px phone test.
 - Two photos run without a credit (outlet unknown, creator's decision): 5:57 and 7:15.
+
+### Description v2 (SEO: keywords in the chapter names, hashtags) — Nov 30, 2026
+```
+The Eric Frein manhunt: 48 days, more than a thousand officers, and an ending the Pennsylvania State Police chose on purpose.
+
+On September 12, 2014, a man with a rifle opened fire from the dark outside the Pennsylvania State Police barracks in Blooming Grove. Corporal Bryon K. Dickson II was killed. Trooper Alex Douglass was badly wounded. The search for the shooter shut down part of the Pocono Mountains for seven weeks. It ended on October 30, 2014, when U.S. Marshals found Eric Frein at an abandoned airplane hangar near Tannersville. Then state troopers put Corporal Dickson's own handcuffs on him and drove him back to Blooming Grove in Dickson's patrol car.
+
+This true crime documentary covers the Blooming Grove barracks shooting, the Pocono Mountains manhunt, the capture, the trial and death sentence, and the confession the Pennsylvania Supreme Court later said should have been suppressed.
+
+CHAPTERS
+0:00 The capture of Eric Frein
+0:53 The 48-day manhunt
+1:49 The Blooming Grove barracks shooting
+3:40 The Jeep in the swamp
+4:22 Who was Eric Frein?
+5:27 The Pocono Mountains search
+6:34 The campsite and what he left behind
+7:23 The abandoned hangar
+9:17 The verdict and death sentence
+10:01 The confession
+10:55 Corporal Dickson's handcuffs
+
+Was it the right call to bring him back in Dickson's handcuffs and Dickson's car? Tell me in the comments.
+
+Watch next: the Olympic Bomber, who stayed hidden for five years.
+
+SOURCES AND FOOTAGE
+Pennsylvania State Police, FBI, Pennsylvania Supreme Court (court opinion), WNEP, CBS News, ABC News, CNN, Reuters, Associated Press, The Times-Tribune, The Morning Call, The Philadelphia Inquirer, Pocono Record, Pike County Courier, Straus News, Daily Local News, Los Angeles Times.
+Maps: © OpenStreetMap contributors.
+Photos via Wikimedia Commons: Msmith8126 (CC BY-SA 4.0), Famartin (CC BY-SA 4.0), Beyond My Ken (CC BY-SA 4.0), Bonnachoven (CC0).
+3D scenes are recreations. Figures are faceless stand-ins, not likenesses.
+
+#truecrime #manhunt #ericfrein
+```
+Tags field: eric frein, eric frein manhunt, blooming grove barracks shooting, bryon dickson, alex douglass, pennsylvania state police, pocono mountains manhunt, pennsylvania manhunt 2014, us marshals capture, true crime documentary, manhunt documentary, cop killer manhunt, saylo
