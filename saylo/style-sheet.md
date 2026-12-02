@@ -37,7 +37,7 @@ Pauses written in the voice direction (★ beats, the final hold) are added in t
 | 0:00–0:45 | Cold open on the most tense real moment + the one question the video answers |
 | 0:45–1:15 | Why this case is different + one line on sources |
 | 1:15–6:00 | What happened, and what investigators had |
-| 6:00–12:00 | The wrong answer everyone believed + a planted detail ("hold onto that") |
+| 6:00–12:00 | The wrong answer everyone believed + a planted detail, shown clearly (no signpost) |
 | 12:00–16:00 | The ordinary thing that broke it |
 | 16:00–18:00 | The reveal, then a replay of the case with that fact in hand |
 | 18:00–end | Aftermath, the ordinary truth, a closing line |
@@ -46,7 +46,7 @@ Pauses written in the voice direction (★ beats, the final hold) are added in t
 **Hooks & payoffs (retention):**
 - Open a new forward hook at least every 2–3 minutes. No stretch over ~3 minutes without one (biography and "the search" sections are where gaps happen).
 - If the hook promises a list ("three reasons"), call out each one when it lands ("That's reason number two").
-- At least one "hold onto that" plant in the first third that pays off near the end.
+- At least one planted detail in the first third that pays off near the end, shown clearly when it first appears (no "hold onto that" signpost, see §5c).
 - Re-hook at the start of Part 2 with a teaser about the ending.
 - Use only facts for teasers — a hook can't promise something the script doesn't deliver.
 
@@ -65,6 +65,9 @@ Also avoid: "This isn't just X, it's Y", "carefully orchestrated", "multifaceted
 **Source watermark (every piece of real footage, photo or document):** the **source's name only**, nothing else — e.g. `WNEP`, `FBI`, `Pa. Supreme Court`. Small text, bottom-right, no box: JetBrains Mono Medium 22px, off-white at ~67% opacity, 70px from the right edge, 60px from the bottom. On screen for the whole clip. Creative Commons images are the one exception: their license requires the author and license, so they read `SounderBruce · CC BY-SA 4.0`. Make one with `python3 saylo/tools/make_source_tag.py "WNEP"`; ready-made ones are in `assets/source-tags/`.
 
 **Clips (copyright):** **Real news footage first, always, whenever it exists:** over stock footage or AI recreations (creator's rule, Nov 14, 2026). Use recreations only where no real footage exists. Keep each clip short (under ~10s) and always as commentary: set it up, play it, break it down. Crop network logos out of the frame where you can, but don't paint over or blur them (removing a broadcaster's mark can cause its own copyright problem); our source watermark credits them. No clips with music baked in. Only licensed music.
+
+## 5c. HUMANIZATION v2 (Dec 2, 2026 — overrides anything above it)
+Full rules: `docs/humanization-v2.md`. In short: no "it's not just X, it's Y"; **no signposts** ("here's", "remember", "hold onto that" — plant setups with a clear detail instead); one place-and-year opener at most; no stand-alone short dramatic lines or fragments; no slogan threes; the ending can't repeat the opening or preach, it ends on a new picture; no stock openers; no rhetorical questions except the outro's comment question; sentences mostly 10–30 words. Saylo keeps its cold open.
 
 ## 5b. VOICEOVER
 - Calm investigator, ~150 wpm baseline (range 140–165). Low-mid pitch, sentences land down. Energy never above 4/5; the darkest lines are the quietest.
