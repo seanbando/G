@@ -17,6 +17,7 @@ Competition is weighted highest because a small channel can't outrank 60 Minutes
 | # | Case | Angle | C | D | O | Orig | F | Dep | Score | Status |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Eric Rudolph / Olympic Bomber (1996–2003) | Wrong man first, 5 years in the woods, rookie behind a dumpster | 5 | 3 | 5 | 4 | 4 | 5 | 87 | **Video 01 — scripted** |
+| 1b | Brink's jewel truck heist (2022–) | Alleged crew undone by a burner number given to a cop the night before; $8.7M vs $100M dispute | 5 | 3 | 3 | 5 | 4 | 4 | 80 | **Next — approved Dec 2, 2026.** Title: "The Burner Number That Cracked a $100M Jewel Heist". Verify the burner-number facts in charging docs first. "Alleged" for everyone not convicted, incl. title/thumbnail. No Brink's logo in thumbnail. |
 | 2 | Whitey Bulger (1995–2011) | FBI stopped hunting him and hunted his girlfriend: daytime TV ads aimed at women | 3 | 5 | 4 | 5 | 4 | 5 | 84 | Next |
 | 3 | Christopher Dorner (2013) | Police shot at the wrong truck (newspaper delivery, two women) | 3 | 5 | 4 | 4 | 5 | 5 | 83 | Queued |
 | 4 | Austin bomber (2018) | 19 days, cracked by a FedEx store camera | 4 | 4 | 4 | 4 | 4 | 3 | 78 | |
