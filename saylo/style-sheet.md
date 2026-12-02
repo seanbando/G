@@ -69,6 +69,13 @@ Also avoid: "This isn't just X, it's Y", "carefully orchestrated", "multifaceted
 ## 5c. HUMANIZATION v2 (Dec 2, 2026 — overrides anything above it)
 Full rules: `docs/humanization-v2.md`. In short: no "it's not just X, it's Y"; **no signposts** ("here's", "remember", "hold onto that" — plant setups with a clear detail instead); one place-and-year opener at most; no stand-alone short dramatic lines or fragments; no slogan threes; the ending can't repeat the opening or preach, it ends on a new picture; no stock openers; no rhetorical questions except the outro's comment question; sentences mostly 10–30 words. Saylo keeps its cold open.
 
+## 5d. ATTRIBUTION BUDGET (Dec 2, 2026 — make it a story, not a citation list)
+- One framing line near the top covers the whole "crew" story (e.g. "the story of the crew you're about to hear is the government's case, built from court filings…"). After that, narrate scenes directly, present tense where it fits.
+- Name each outside source **once**, woven into the story ("Years later, the Los Angeles Times would report…"), then tell it as a scene.
+- "Allegedly" / "charged" / "presumed innocent" only where a **named, unconvicted person** appears. Unnamed "thieves"/"the crew" doing an undisputed crime need no tag.
+- Undisputed facts (a party's own account nobody contests) get no attribution.
+- Target: under ~8 attribution phrases per video. Never invent cinematic actions (who waited, watched, where they were) to make it feel like a movie: the drama comes from real details and order.
+
 ## 5b. VOICEOVER
 - Calm investigator, ~150 wpm baseline (range 140–165). Low-mid pitch, sentences land down. Energy never above 4/5; the darkest lines are the quietest.
 - Silence is the main effect: pauses are added in the edit. Cut music entirely at 3–5 key lines per part.

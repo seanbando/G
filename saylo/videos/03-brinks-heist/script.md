@@ -3,32 +3,31 @@
 Test against: One Padlock Guarded $100M in Jewels. Thieves Needed 27 Minutes
 Thumbnail: night truck stop, generic tractor-trailer (no Brink's logo), back doors open, one amber phone screen. Text: 27 MINUTES
 Visual tags: RECREATE = 3D diorama (gray clay + amber) · ARCHIVE = official document/court filing · CLIP = short news/bodycam clip used as commentary · MAP = dark map, amber accents · CARD = typewriter timestamp card
-LIVE CASE: everyone not convicted is "alleged" / "charged" / "prosecutors say".
-Humanization pass v2 applied (7 patterns + Part 3, reconciled in style-sheet §5c).
+LIVE CASE — attribution budget (style-sheet §5d): one framing line in the intro covers the crew's story; "allegedly"/"charged" only where a named, unconvicted person appears; each outside source named once.
 
 ---
 
 [VISUAL: CARD — JULY 11, 2022 · 2:05 AM · LEBEC, CA]
 
-At five minutes after two on the morning of Monday, July 11th, 2022, a Brink's tractor-trailer pulled into the Flying J truck stop in Lebec. The stop sits at the top of the Grapevine, the pass on Interstate 5 between Bakersfield and Los Angeles.
+At five minutes after two on the morning of Monday, July 11th, 2022, a Brink's tractor-trailer rolls into the Flying J truck stop in Lebec. It sits at the top of the Grapevine, the mountain pass on Interstate 5 between Bakersfield and Los Angeles.
 
 [VISUAL: RECREATE — Flying J at night, rows of parked semis, one tractor-trailer under a pole light]
 
-It had been rolling south for hours from a jewelry show near San Francisco, and the trailer held seventy-three bags of gold, diamonds, rubies, emeralds and luxury watches.
+Inside the trailer are seventy-three sealed bags of gold, diamonds, rubies, emeralds and luxury watches, all of it heading to a jewelry show in Pasadena.
 
-According to Brink's own court filings, one of the two drivers went inside to get food while the other slept in the berth behind the cab. Twenty-seven minutes passed before the first driver walked back out, and by then the lock on the trailer had been broken.
+One of the two drivers climbs down and walks into the truck stop to get something to eat. The other is asleep in the berth behind the cab, and he stays asleep.
+
+[VISUAL: RECREATE — the trailer parked, cab dark, one small figure walking toward the bright store]
+
+Twenty-seven minutes go by before the first driver walks back out into the lot, and when he reaches the back of the trailer, the lock has been cut and the doors have been opened.
 
 [VISUAL: CLIP — L.A. County Sheriff's bodycam: deputies with the two guards at the trailer — set up, play, break down]
 
-Later that morning, two Los Angeles County sheriff's deputies stood at the back of the trailer with both guards, and a body camera recorded the men working out what was missing. Twenty-four of the seventy-three bags were gone.
+When sheriff's deputies arrive, a body camera records the two guards standing at the open trailer, counting. Twenty-four of the seventy-three bags are gone, and the man who slept through it says he didn't see or hear a thing.
 
-Federal prosecutors would later call it the largest jewelry heist in United States history. Nobody has said they saw it happen, and according to the lawsuit, the sleeping driver didn't see or hear anything unusual.
+Federal prosecutors would later call it the largest jewelry heist in American history. The crew behind it did almost everything right, and what eventually brought them down happened the night before, at the scene of a car crash.
 
-People involved in the case say the break that eventually unraveled it came from the night before, from one of the men who allegedly did it doing something most of us would call helpful.
-
-This video follows two threads. One is how a crew allegedly trailed a truck full of jewels for three hundred miles and then stayed out of sight for almost three years. The other is why nobody, even now, agrees on what those bags were worth.
-
-Because the case is still in court, you'll hear me say "allegedly" a lot, and I mean it every time, since one man has pleaded guilty and the others haven't been convicted of anything. Everything here comes from federal court filings, the civil lawsuits, statements from prosecutors, and reporting that includes the Los Angeles Times.
+One man has since pleaded guilty, and the others charged haven't been convicted of anything. So the story of the crew you're about to hear is the government's case, built from court filings, a guilty plea and the reporting that followed.
 
 ---
 
@@ -36,15 +35,15 @@ Because the case is still in court, you'll hear me say "allegedly" a lot, and I 
 
 [VISUAL: MAP — San Mateo pin, Pasadena pin, I-5 line between them in amber]
 
-The International Gem and Jewelry Show moves from city to city, with dealers renting booths, selling to each other and to the public, then packing everything up for the next stop. In July 2022 the show had been in San Mateo, just south of San Francisco, and Pasadena came next.
+A few days earlier, the International Gem and Jewelry Show had been running in San Mateo, just south of San Francisco. Dealers rent booths there, sell to each other and to the public, then pack everything up and move on to the next city, which in July 2022 was Pasadena.
 
-Dealers paid Brink's to carry their inventory between the two, so when San Mateo closed, their merchandise was sealed into seventy-three bags and loaded onto a Brink's truck.
+To get their inventory from one show to the next, the dealers paid Brink's, and when San Mateo wrapped up, their merchandise went into seventy-three bags and onto a Brink's truck.
 
-Most people hear the name and imagine an armored van with slit windows and a guard with a sidearm. When the bodycam footage later came out, trucking reporters pointed out that what it actually showed was an ordinary-looking semi trailer.
+Anyone who hears that name pictures an armored van with slit windows and a guard with a sidearm. When the bodycam footage came out, trucking reporters noticed something else entirely, a plain-looking semi trailer that could have been hauling furniture.
 
 [VISUAL: ARCHIVE — a blank pickup manifest form, highlighter on the "declared value" line]
 
-Each bag also traveled with a manifest, a form the jeweler signed listing what was inside and what it was worth, and those signatures would end up mattering almost as much as the lock.
+Every bag went on the truck with a manifest, a form the jeweler signed listing what was inside and what it was worth, and those signatures would end up mattering almost as much as the lock.
 
 ---
 
@@ -52,37 +51,35 @@ Each bag also traveled with a manifest, a form the jeweler signed listing what w
 
 [VISUAL: MAP — the truck icon moving south down I-5, timestamps ticking]
 
-On the night of July 10th the truck headed south on Interstate 5, and according to prosecutors it had company, a crew that allegedly stayed behind it for about three hundred miles.
+On the night of July 10th the truck pulls onto Interstate 5 and heads south with three hundred miles of highway in front of it. It doesn't travel alone. Somewhere behind it, a crew is following, and they stay with it all the way down the state.
 
-Staying invisible was part of the plan. The Los Angeles Times reported that the crew relied on burner phones, cheap prepaid handsets with no name attached, so that any signals logged by the towers along that highway would lead nowhere.
+They came prepared to be invisible. The crew ran on burners, cheap prepaid phones with no name attached, so that if anyone ever pulled the records from the towers along that highway, the signals would lead to nobody.
 
 [VISUAL: RECREATE — a dark car several lengths behind the trailer on an empty highway; a phone screen glowing amber on the dash]
 
-After a stop at a rest area in Buttonwillow, west of Bakersfield, the truck climbed toward the Grapevine and reached the Flying J at 2:05 in the morning.
+The truck makes one stop at a rest area in Buttonwillow, west of Bakersfield, then climbs toward the Grapevine and swings into the Flying J at 2:05, with the crew still behind it.
 
 ---
 
 ## The 27 Minutes
 
-[VISUAL: RECREATE — the trailer parked, cab dark, one figure walking toward the bright store]
-
-Brink's laid out what happened next in its own lawsuit. One guard went into the truck stop to eat while the other stayed asleep in the berth. The guard who went inside was gone for twenty-seven minutes, and he came back to a broken lock and an opened trailer.
-
 [VISUAL: RECREATE — close on a cut lock hanging from the trailer door, glowing amber]
 
-Prosecutors count twenty-four bags taken, although early court filings said twenty-two. Whoever opened that trailer was gone before the guard returned, having carried off twenty-four bags in under half an hour and left forty-nine sitting where they were.
+Twenty-seven minutes is all they get, with one guard inside eating and the other asleep a few feet away in the cab. In that time they cut the lock, open the trailer, and carry off twenty-four bags, leaving forty-nine behind in the dark.
+
+Early court filings put the number at twenty-two bags, but by the time prosecutors brought charges, the count had settled at twenty-four.
 
 [VISUAL: CLIP — bodycam: the guards looking into the trailer, counting]
 
-What makes the bodycam footage from that morning worth watching is the moment the two guards work out, in real time, what happened on their watch.
+On the bodycam, you can watch the guards work out in real time what happened on their watch. By then, the crew and the twenty-four bags are long gone.
 
 ---
 
-## Nothing
+## Gone
 
 [VISUAL: RECREATE — the empty truck stop at dawn, the trailer gone, one oil stain on the pavement]
 
-After that, the trail went cold for almost three years, with no charges announced and no suspects named. The only public fight was over money, which comes later in this story. From the outside, it looked as if the people who allegedly took the jewelry had covered every angle, with no names and with phones that weren't theirs.
+For almost three years after that night, nothing moved in public, with no charges, no suspects and no names. The only fight anyone could see was over money, and from the outside it looked like the crew had thought of everything, down to the phones in their pockets.
 
 ---
 
@@ -92,13 +89,13 @@ After that, the trail went cold for almost three years, with no charges announce
 
 [VISUAL: CARD — THE NIGHT BEFORE]
 
-According to people involved in the case, the crew's undoing happened the night before the heist, and nowhere near the truck.
+Years later, the Los Angeles Times would report what had happened the night before the heist, citing two people involved in the case.
 
-The Los Angeles Times, citing two of those people, reported that one of the suspects witnessed a traffic collision and gave a police officer a phone number. The number he handed over belonged to his burner phone.
+One of the crew witnesses a traffic collision, and when he talks to a police officer about it, he hands over a phone number, the number of his burner.
 
 [VISUAL: RECREATE — a roadside at night, two crumpled cars, a patrol car's lights in gray, an officer writing in a notebook; the notebook glowing amber]
 
-Witnesses give their numbers to officers after crashes every day, because that's what a decent person does. In this case, it meant police had the number of a phone that was supposed to be untraceable, a day before that phone would show up along the truck's route.
+It's the kind of thing a decent person does after a crash, and it means that on the night before the heist, a phone that was supposed to be untraceable has its number written down by a cop.
 
 ---
 
@@ -106,11 +103,11 @@ Witnesses give their numbers to officers after crashes every day, because that's
 
 [VISUAL: MAP — the same I-5 route from the opening, now lit with tower pings appearing one by one in amber along the truck's path]
 
-Investigators later did exactly what the crew had planned around. According to the Times, they pulled records of phones that had connected to cell towers along the truck's route, from the Bay Area down to Lebec. Somewhere in that data sat pings from a prepaid phone, carrying the same number that had been handed to a police officer the night before.
+When investigators finally go looking, they do exactly what the crew planned around. They pull the records of every phone that connected to the cell towers along the truck's route, from the Bay Area all the way down to Lebec. Somewhere in that pile of data are pings from a prepaid phone, carrying the same number that was handed to a police officer the night before.
 
 A burner stays anonymous until its number turns up somewhere else, and after that, every tower it touches becomes a record of where it went.
 
-How investigators got from one phone to seven names hasn't been laid out in public in any detail. Both the Sheriff's Department and the FBI declined to discuss the investigation while it's open, so I'm not going to guess at it. What did come out later is a pattern.
+How investigators got from that one phone to seven names hasn't been laid out in public, and the Sheriff's Department and the FBI haven't talked about it, so I won't guess. What did come out later is how busy this crew had been before Lebec.
 
 ---
 
@@ -118,13 +115,13 @@ How investigators got from one phone to seven names hasn't been laid out in publ
 
 [VISUAL: ARCHIVE — plea agreement, highlighter sweep on the list of thefts]
 
-In November 2026 the lead defendant signed a plea agreement describing a run of cargo thefts between March and July of 2022, the months leading up to Lebec.
+In November 2026, the case's lead defendant signed a plea agreement that walks through a run of cargo thefts in the months before the Brink's job, from March to July of 2022.
 
 [VISUAL: MAP — Ontario and Fontana pins east of L.A., small amber truck icons]
 
-He admitted that more than two hundred and forty thousand dollars' worth of Samsung electronics came off a truck in Ontario, California, and that a shipment of Apple AirTags worth $57,377 disappeared in Fontana. There's a dry joke in that second one, since AirTags exist to help people find things that have gone missing.
+He admitted to more than two hundred and forty thousand dollars in Samsung electronics taken off a truck in Ontario, California, and a shipment of Apple AirTags worth $57,377 that disappeared in Fontana. There's a dry joke in that second one, since AirTags were made to help people find things that go missing.
 
-Prosecutors say some of the men charged in the Brink's case also face charges over smaller heists in San Bernardino County.
+Some of the men charged in the Brink's case are also facing charges over smaller heists in San Bernardino County.
 
 ---
 
@@ -132,11 +129,11 @@ Prosecutors say some of the men charged in the Brink's case also face charges ov
 
 [VISUAL: CARD — JUNE 2025 · LOS ANGELES]
 
-Almost three years after Lebec, in June 2025, federal prosecutors in Los Angeles announced an indictment against seven men. The charges were conspiracy to commit theft from an interstate shipment and the theft itself, and prosecutors called it the largest jewelry heist in U.S. history.
+Almost three years after Lebec, in June 2025, federal prosecutors in Los Angeles unsealed an indictment against seven men for conspiracy and theft from an interstate shipment, and they called it the largest jewelry heist in U.S. history.
 
 [VISUAL: CLIP — the June 2025 announcement — set up, play, break down]
 
-Two of the seven had been arrested in Southern California by then, and another was already serving time in Arizona on an unrelated conviction. Search warrants reportedly turned up some of the stolen property, luxury watches among it, while most of the jewelry has never been found.
+Two of the seven had been arrested in Southern California, and another was already sitting in an Arizona prison on an unrelated conviction. Search warrants reportedly turned up some of the stolen property, luxury watches among it, but most of the jewelry has never been found.
 
 ---
 
@@ -144,19 +141,19 @@ Two of the seven had been arrested in Southern California by then, and another w
 
 [VISUAL: CARD — NOV 19, 2026 · RIVERSIDE, CA]
 
-Carlos Victor Mestanza Cercado, the lead defendant and an Ecuadorian national, pleaded guilty in federal court in Riverside on November 19th, 2026. The count he pleaded to is a robbery charge tied to one of those earlier truck thefts. His plea agreement goes further, admitting that on July 11th, 2022, he and others broke the locks on the Brink's truck in Lebec.
+On November 19th, 2026, Carlos Victor Mestanza Cercado, the lead defendant and an Ecuadorian national, pleaded guilty in federal court in Riverside. The count itself is a robbery charge tied to one of those earlier truck thefts, but in his plea agreement he admitted that on July 11th, 2022, he and others broke the locks on the Brink's truck in Lebec.
 
 [VISUAL: ARCHIVE — plea agreement, highlighter on "broke the locks"]
 
-Up to twenty years in federal prison is what he faces, with sentencing set for April 15th, 2027.
+He faces up to twenty years in federal prison, and his sentencing is set for April 15th, 2027.
 
-Three other defendants have pleaded not guilty, and until their trial on March 22nd, 2027, they're presumed innocent.
+Three of the other men have pleaded not guilty and go to trial on March 22nd, 2027, and until a jury says otherwise, they're presumed innocent.
 
-Jeson Nelon Presilla Flores was taken into custody by immigration authorities and allowed to leave for Ecuador. The charges against him were dismissed without prejudice, which leaves prosecutors free to bring them again, something they've said they still hope to do.
+Jeson Nelon Presilla Flores, also charged, was picked up by immigration authorities and allowed to leave for Ecuador. His charges were dismissed without prejudice, which means prosecutors can bring them back, and they've said they still hope to.
 
 [VISUAL: RECREATE — two empty chairs at a defense table, one amber light]
 
-Two of the men charged, Victor Hugo Valencia Solorzano and Eduardo Macias Ibarra, have never appeared in an American courtroom and are still at large.
+Two more of the men charged, Victor Hugo Valencia Solorzano and Eduardo Macias Ibarra, have never appeared in an American courtroom, and they're still at large.
 
 ---
 
@@ -164,15 +161,15 @@ Two of the men charged, Victor Hugo Valencia Solorzano and Eduardo Macias Ibarra
 
 [VISUAL: ARCHIVE — a manifest form, highlighter sweep on the "declared value" line]
 
-The manifests from San Mateo turned into a second case. Within weeks of the heist, Brink's went to federal court in New York, arguing that the jewelers had declared about $8.7 million for the stolen bags and that, under the contract, the declared value was all Brink's owed.
+Those manifests from San Mateo turned into a second case. Within weeks of the heist, Brink's went to federal court in New York with a simple argument: the jewelers had declared about $8.7 million for the stolen bags, and under the contract, the declared value was all Brink's owed.
 
-The jewelers sued Brink's in Los Angeles and put what was actually in those bags at around a hundred million dollars.
+The jewelers answered with their own lawsuit in Los Angeles, putting what was really in those bags at around a hundred million dollars.
 
 [VISUAL: GRAPHIC — two bars, "$8.7M declared" and "~$100M claimed", the gap glowing amber]
 
-Depositions made it uncomfortable for everyone. The jewelers acknowledged that they routinely wrote lower values on those forms to keep their insurance costs down, and they said a Brink's employee had told them to do it.
+Then came the depositions, which made everyone look bad. The jewelers admitted they routinely wrote lower values on those forms to keep their insurance costs down, and they said a Brink's employee had told them to do it.
 
-Whether this was the biggest jewelry heist in American history or an $8.7 million theft depends on whose paperwork you trust, and federal prosecutors today use the hundred-million-dollar figure.
+Whether this was the biggest jewelry heist in American history or an $8.7 million theft comes down to whose paperwork you trust, and the government, for its part, uses the hundred-million-dollar figure.
 
 ---
 
@@ -180,7 +177,7 @@ Whether this was the biggest jewelry heist in American history or an $8.7 millio
 
 [VISUAL: RECREATE — the roadside crash scene from earlier, the officer's notebook glowing amber]
 
-If the prosecutors are right, this crew followed a truck for three hundred miles without being noticed and opened it in under half an hour. Their phones were chosen so the towers along that highway would have nothing to say about them. The night before, according to people involved in the case, one of them witnessed a car crash and gave an officer his burner number.
+The crew followed a truck for three hundred miles without being noticed and emptied it in under half an hour, carrying phones picked so the towers along that highway would have nothing to say about them. The night before, one of them stopped at a car crash and gave a cop his burner number.
 
 [VISUAL: RECREATE — a stack of signed manifest forms in a court file box, gray; one line on the top form glowing amber. Hold. Music out.]
 
