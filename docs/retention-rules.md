@@ -1,0 +1,19 @@
+# Retention + engagement rules (from CashleyFinance's own Instagram data, Dec 2026)
+
+Data: Tesla/Elon, Jay-Maya-Sam $1K, Buffett cash reels; last 12 reels via vidIQ; breakout finance Shorts via vidIQ outliers.
+
+What the data showed:
+- Hooks work: likes spike in the first 1-2 s on every reel.
+- The loss is in seconds 2-8 (hook to setup). After ~8 s viewers mostly stay (Jay-Maya-Sam held flat at ~50% to the end).
+- Buffett got 11 shares and 13 saves (about 4x other reels): it was the only one with a SPOKEN send line in the video and a lesson worth keeping.
+- Comments are near zero unless the ending asks an easy question.
+- Reach ceiling ~2-3K per reel; real names/real money beat fiction/POV-of-an-object (Silk Road AI, Monopoly POV, game reel flopped).
+- Breakout finance Shorts: 20-40 s, comparison/question visible from frame 1, live counters or races, "which one are you?" endings, loopable.
+
+Rules for every future script:
+1. Seconds 2-8 are the strongest part: the most surprising fact comes right after the hook ("Here's the wild part..."), never setup or definitions.
+2. End with a spoken send line ("Send this to your friend who...") plus a one-word/easy question ("Which one are you?", "Pick one: A or B?").
+3. Every video carries one lesson worth saving.
+4. Aim for 30-40 s (about 100-130 words).
+5. Real names and real money situations; no fiction or object-POV on CashleyFinance.
+6. The comparison or question should be visible on screen from frame 1.
