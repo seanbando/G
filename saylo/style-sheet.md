@@ -150,6 +150,17 @@ Never use a transition inside the silent Jewell hold or on archival news clips.
 - Transitions: hard cuts; motion comes from the camera inside the clip (dolly, orbit, push through a door/window). White flash only on the blast. Fade to black only at the 2 biggest beats. Whips/zoom-throughs dropped.
 - Typewriter rule for text still applies (creator rule).
 
+**Visual mix from video 03 on (creator's brief, Dec 3, 2026; where it conflicts with the Retraced look above, this wins):**
+The viewer comes for how the case worked: the timeline, the places, the open questions. So the picture is built from three things, in this order of weight:
+1. **Where things were (maps).** Animated maps carry manhunts: zoom into the region, draw the route as it is narrated, mark checkpoints and search perimeters, move the subject over time. Only draw what the sources give (no invented boundaries).
+2. **Real evidence.** Archival photos, court filings and other public records (redacted where needed), courtroom sketches, body-cam, CCTV and news footage. This is the bulk of a long video. Research and the download list go after these first.
+3. **Clean explainers.** Timelines, relationship charts and highlighted text callouts whenever a sequence or a cast of people gets hard to follow.
+- **Atmosphere** (aerials, location shots, dark moody stills) only bridges between beats and under dense explanation.
+- **Recreations (3D or AI) fill gaps only**, where no real material exists. They are the exception, not the base of the video. (Same lesson as Frein: weak 3D got replaced by stills, real footage and cards.)
+- **Pace:** short cuts, often under a few seconds for news, surveillance and b-roll; the screen changes with every script beat.
+- **Motion on every still:** slow push, pan or small keyframed move on photos, maps and diagrams. Nothing sits frozen.
+- **Every shot has a job.** Split the script into beats (hook, timeline, clue, turning point) and give each beat a visual with a purpose. No decorative filler.
+
 Every script gets a shot list (`videos/NN-slug/shot-list.md`) before editing: one row per beat with visual, source, motion, transition and music cue.
 
 ## 9. WORKFLOW
