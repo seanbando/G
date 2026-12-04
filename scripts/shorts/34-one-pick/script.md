@@ -2,7 +2,7 @@
 
 Title: You Get ONE Stock Pick in 2021. Which One?
 
-Go back to 2021 with $1,000. You get one stock, and you can't sell for five years.
+Go back to the very start of 2021 with $1,000. You get one stock, and you can't sell for five years.
 
 The same $1,000 ended at $41 for one pick, and over $14,000 for another.
 
@@ -14,7 +14,7 @@ Sam doesn't pick. He buys the whole S&P 500.
 
 By the end of 2025, Jay's $1,000 is worth $41.
 
-Sam's is worth about $1,950.
+Sam's, with dividends reinvested, is worth about $1,950.
 
 And Maya's? Over $14,000.
 
