@@ -1,30 +1,36 @@
-# One Pick, Five Years (Jay, Maya & Sam, ~40 s at your pace, ~90 words; v1-long kept in script-v1-long.md)
+# One Pick, Five Years (Jay, Maya & Sam, ~55-58 s at your pace, ~120 words)
+
+MAIN version (matches the recording). Only the first two lines are new: re-record them and swap them in. Short 93-word cut: script-short.md
 
 Title: You Get ONE Stock Pick in 2021. Which One?
 
-Go back to the start of 2021 with $1,000. One stock, no selling for five years.
+This $1,000 turned into $41. This one turned into over $14,000.
 
-The same $1,000 ended at $41 for one pick, and over $14,000 for another.
+Same start of 2021, one stock each, no selling for five years.
 
-Jay picks Peloton. Maya picks Nvidia. Sam buys the whole S&P 500.
+Jay picks Peloton, because everyone's working out at home.
 
-By the end of 2025, Jay has $41.
+Maya picks Nvidia, the company that made gaming graphics cards.
 
-Sam, with dividends reinvested, has about $1,950.
+Sam doesn't pick. He buys the whole S&P 500.
 
-And Maya? Over $14,000.
+By the end of 2025, Jay's $1,000 is worth $41.
 
-Be honest. Would you have picked Nvidia or Peloton back then?
+Sam's, with dividends reinvested, is worth about $1,950.
 
-Can't tell? Buy the whole index.
+And Maya's? Over $14,000.
 
-Send this to your friend who's all in on one stock. Jay, Maya or Sam?
+But be honest. Back then, would you have picked Nvidia or Peloton?
+
+Can't tell the next Nvidia from the next Peloton? Buy the whole index, and you probably never end up at $41.
+
+Send this to your friend who's all in on one stock. Which one would you have been: Jay, Maya or Sam?
 
 ---
 
 Visual beats (frame 1 = the hook scene):
-- Frame 1: Jay, Maya and Sam side by side, each holding a sign (PELOTON / NVIDIA / S&P 500), a "$1,000" stack at their feet, "2021" on a wall calendar.
-- "$41 ... over $14,000": two counters slam in, red $41 vs green $14,000+.
+- Frame 1: split screen. Jay with a $1,000 stack and a red counter falling to $41; Maya with a $1,000 stack and a green counter rocketing past $14,000.
+- "Same start of 2021": all three in the JAN 2021 living room, signs flip to PELOTON / NVIDIA / S&P 500, padlocks slam on the cash.
 - Each pick line: that character steps forward; Jay on a home bike, Maya holding a gaming graphics card, Sam holding a giant "500" basket of tiny logos.
 - "End of 2025": calendar flips; three live counters race. Jay's falls to $41, Sam's climbs to ~$1,950, Maya's rockets past $14,000.
 - "Be honest": camera pushes into Nvidia vs Peloton signs, both with "?".
