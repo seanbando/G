@@ -11,4 +11,4 @@ All numbers reuse the checked data in ../16-pause-pick/fact-check.md (12/31/2020
 | Peloton "everyone's working out at home" | pandemic home-fitness boom, late 2020 / early 2021 | reason a buyer would pick it, not a claim about returns |
 | Nvidia "made gaming graphics cards" | GeForce gaming GPUs were a core product (and still are) | True; not saying gaming was its only business |
 
-Wording rules: no sentence starts with a number or year; "over $14,000" not "$14,313" at the start of a sentence; "Buy the whole index" is a lesson, not a promise (index can still fall, which is why it says "never end up at $41" rather than "always win").
+Wording rules: no sentence starts with a number or year; "over $14,000" not "$14,313" at the start of a sentence; "Buy the whole index" is a lesson, not a promise (index can still fall, which is why it says "never end up at $41" rather than "always win"; "probably" keeps it hedged).

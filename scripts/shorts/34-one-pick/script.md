@@ -20,7 +20,7 @@ And Maya's? Over $14,000.
 
 But be honest. Back then, would you have picked Nvidia or Peloton?
 
-Can't tell the next Nvidia from the next Peloton? Buy the whole index, and you never end up at $41.
+Can't tell the next Nvidia from the next Peloton? Buy the whole index, and you probably never end up at $41.
 
 Send this to your friend who's all in on one stock. Which one would you have been: Jay, Maya or Sam?
 
