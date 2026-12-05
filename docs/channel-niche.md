@@ -19,6 +19,6 @@ Animated, original basketball stories (history, rules, myths, players), no real 
 
 ## Two lanes only (Dec 2026)
 Every CashleyFinance short is one of these:
-1. RELATABLE VALUE: an everyday money situation for 18-34s (paycheck, rent, credit card, first job, savings) that teaches something useful they can act on.
+1. VALUE / EXPLAINER: teach a stock-market or investing concept to beginners (what the stock market is, candlesticks, bullish vs bearish, trends, support/resistance, patience, volume, dips, ETFs, etc.). Simple, visual, one concept per short.
 2. REAL STORY: a real person or company with a real money story (e.g. Jensen Huang, Buffett, Elon/Tesla), told with a lesson.
 If an idea is neither, skip it.
