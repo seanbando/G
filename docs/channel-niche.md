@@ -16,3 +16,9 @@ Check every new idea against this list before pitching it.
 
 ## Basketball channel (separate)
 Animated, original basketball stories (history, rules, myths, players), no real game footage or logos. Lives in scripts/hoops/.
+
+## Two lanes only (Dec 2026)
+Every CashleyFinance short is one of these:
+1. RELATABLE VALUE: an everyday money situation for 18-34s (paycheck, rent, credit card, first job, savings) that teaches something useful they can act on.
+2. REAL STORY: a real person or company with a real money story (e.g. Jensen Huang, Buffett, Elon/Tesla), told with a lesson.
+If an idea is neither, skip it.
