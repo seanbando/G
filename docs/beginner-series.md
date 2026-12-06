@@ -1,6 +1,6 @@
 # Beginner Stock Market Series (lesson by lesson)
 
-Each lesson: one concept, ends on a cheat-sheet frame + "save this" + easy question, and teases the next lesson.
+Each lesson: one concept, ends on a cheat-sheet frame (visual only, never say "save this") + send line + easy question, and teases the next lesson.
 
 1. What is the stock market (done: scripts/shorts/35-what-is-stock-market)
 2. Bullish vs bearish

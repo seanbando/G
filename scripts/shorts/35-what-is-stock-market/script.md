@@ -14,7 +14,7 @@ More buyers than sellers? The price goes up. More sellers? It goes down.
 
 You make money when the price rises, or when the company pays you part of its profits. That's called a dividend.
 
-Save this, and send it to your friend who thinks stocks are gambling.
+Send this to your friend who thinks stocks are gambling.
 
 Did you know this? Yes or no.
 

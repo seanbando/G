@@ -21,3 +21,4 @@ Rules for every future script:
    - 0-3 s: challenge a belief the viewer holds.
    - 3-7 s: back it with a stat, a real name or proof.
    - 7-10 s: open a new curiosity gap before the first one closes ("and there are only two ways it pays you...").
+8. Never say "save this" in the voiceover: viewers leave the moment they hear it. Earn saves with a cheat-sheet frame instead; keep the spoken send line.

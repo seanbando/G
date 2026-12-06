@@ -8,4 +8,4 @@
 | Bull market = +20% from a low; bear market = -20% from a high | Standard market definition (e.g. Investopedia, S&P Dow Jones Indices usage). | OK |
 | Bullish / bearish = expecting prices up / down | Standard definition. | OK |
 
-Rules check: no sentence starts with a number or year ("Since 1928" starts with "Since"); 10-second rocket hook (challenge, proof, curiosity gap); spoken save + send line; one-word question; cheat-sheet lesson; series teaser.
+Rules check: no sentence starts with a number or year ("Since 1928" starts with "Since"); 10-second rocket hook (challenge, proof, curiosity gap); spoken send line (no "save this"); one-word question; cheat-sheet lesson; series teaser.

@@ -15,7 +15,7 @@ A bear swipes its paws down. Bearish means you think prices are going down.
 
 When stocks climb 20% from a low, that's a bull market. When they fall 20% from a high, that's a bear market.
 
-Save this, and send it to your friend who sells every time the news says "bear market."
+Send this to your friend who sells every time the news says "bear market."
 
 Bull or bear right now?
 

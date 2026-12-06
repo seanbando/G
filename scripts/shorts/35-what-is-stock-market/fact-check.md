@@ -9,4 +9,4 @@
 | You make money from price gains or dividends | True. Wording says "or when the company pays you part of its profits", since not every company pays dividends. |
 | "stocks are gambling" | Framing for the send line, not a factual claim. |
 
-Rules check: no sentence starts with a number or year; hook in ~3 s; the surprising fact (15 billion pieces) lands in seconds 3-6; spoken save + send line; one-word question; one lesson worth saving (cheat sheet frame).
+Rules check: no sentence starts with a number or year; hook in ~3 s; the surprising fact (15 billion pieces) lands in seconds 3-6; spoken send line (no "save this"); one-word question; one lesson worth saving (cheat sheet frame).
