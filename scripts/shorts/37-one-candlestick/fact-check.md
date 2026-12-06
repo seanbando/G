@@ -13,3 +13,10 @@ Prices are pre-split (GameStop did a 4-for-1 split in July 2022). On screen: sma
 | Long wick = a fight, and whoever pushed the price back won | Standard beginner reading (upper wick = sellers pushed price back down from the high). Hedged as an interpretation. | OK |
 
 Rules check: hook in ~3 s with a real name; juiciest fact (483 -> crash -> 193) in seconds 3-8; no sentence starts with a number or year; spoken send line; no "save this".
+
+## Outside review (GPT), applied
+- Close is $193.60, not $193: script now says "$193.60".
+- Open $265, high $483, low $112.25 confirmed (StocksPriceHistory.com), so "crashed by more than half" holds.
+- Wick/body/colour explanation confirmed (Charles Schwab, "How to read stock charts").
+- "Whoever pushed the price back won" was interpretation; changed to "the price hit an extreme, then got pushed back before the close" (no claim of lasting control).
+- On-screen chart must use unadjusted pre-split prices to match the spoken numbers.
