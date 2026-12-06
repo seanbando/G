@@ -17,3 +17,7 @@ Rules for every future script:
 4. Aim for 30-40 s (about 100-130 words).
 5. Real names and real money situations; no fiction or object-POV on CashleyFinance.
 6. The comparison or question should be visible on screen from frame 1.
+7. Write a 10-second hook, not a 3-second one (3-stage rocket, matches our 2-8 s drop):
+   - 0-3 s: challenge a belief the viewer holds.
+   - 3-7 s: back it with a stat, a real name or proof.
+   - 7-10 s: open a new curiosity gap before the first one closes ("and there are only two ways it pays you...").
