@@ -20,3 +20,9 @@ Rules check: hook in ~3 s with a real name; juiciest fact (483 -> crash -> 193) 
 - Wick/body/colour explanation confirmed (Charles Schwab, "How to read stock charts").
 - "Whoever pushed the price back won" was interpretation; changed to "the price hit an extreme, then got pushed back before the close" (no claim of lasting control).
 - On-screen chart must use unadjusted pre-split prices to match the spoken numbers.
+
+## Full-explanation pass
+- Added "every candle is one stretch of time: a day, an hour, even a minute" (standard: each candle covers one chart period).
+- Added the low, $112.25 (confirmed by the outside review, StocksPriceHistory.com).
+- Body: red = opened at the top, closed at the bottom; green = opened at the bottom, closed at the top (Charles Schwab, "How to read stock charts"). Open $265 is above the $193.60 close, so the red reading matches this candle.
+- Send line and question removed at the user's request.
