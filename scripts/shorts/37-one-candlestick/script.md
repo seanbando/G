@@ -3,7 +3,7 @@ Hook lands in 2-3 s (back to our original format). Original angle: teach the can
 
 Title: The Candle From the Day Robinhood Blocked GameStop
 
-This candle is the day Robinhood stopped people from buying GameStop.
+This candle is the day Robinhood blocked GameStop.
 
 In one day, it shot up to $483, crashed by more than half, and closed at $193.
 
@@ -20,3 +20,9 @@ It's red because it closed lower than it opened. If it closes higher, it's green
 So a long wick means there was a huge fight, and whoever pushed the price back won.
 
 Send this to your friend who still holds GameStop.
+
+Did you own GameStop back then? Yes or no.
+
+---
+
+Frame 1 (already in motion): Jay's thumb slams BUY on his phone and the button greys out to "BLOCKED", with the giant red GameStop candle towering behind him.

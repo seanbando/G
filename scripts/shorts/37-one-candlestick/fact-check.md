@@ -4,7 +4,7 @@ Prices are pre-split (GameStop did a 4-for-1 split in July 2022). On screen: sma
 
 | Claim | Check | Status |
 |---|---|---|
-| Robinhood stopped people from buying GameStop that day | Robinhood (and TD Ameritrade, Interactive Brokers, Webull) restricted purchases of GME, AMC and others on Jan 28, 2021; selling was still allowed. Script says "stopped people from buying", which matches. | VERIFIED (AP, CBC, TechCrunch) |
+| Robinhood blocked GameStop that day | Robinhood (and TD Ameritrade, Interactive Brokers, Webull) restricted purchases of GME, AMC and others on Jan 28, 2021; selling was still allowed. Script says "blocked GameStop"; it blocked buying (selling was allowed), which the frame-1 BUY button shows. | VERIFIED (AP, CBC, TechCrunch) |
 | Shot up to $483 | Intraday high $483. | VERIFIED (multiple outlets) |
 | Closed at $193 | Close $193.60, down 44% on the day (prior close $347.51). | VERIFIED (AP, Fox Business) |
 | Crashed by more than half | From the $483 high to the intraday low. Reported lows differ ($112.25 in exchange data, $115 and $131 in news reports); every version is a drop of over 70% from the high, so "more than half" holds. Script avoids an exact low. | VERIFIED (safe wording) |
