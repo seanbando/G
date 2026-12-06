@@ -9,9 +9,10 @@ Since 1928, the average bear market lasted about ten months. The average bull ma
 
 And the animals tell you exactly what's happening.        <- 3. new curiosity gap (8-10 s)
 
-A bull attacks by thrusting its horns up. Bullish means you think prices are going up.
+A bull attacks by thrusting its horns up. A bear swipes its paws down.
 
-A bear swipes its paws down. Bearish means you think prices are going down.
+Bullish means you think prices are going up.
+Bearish means you think prices are going down.
 
 When stocks climb 20% from a low, that's a bull market. When they fall 20% from a high, that's a bear market.
 
