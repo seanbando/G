@@ -1,4 +1,4 @@
-# Bullish vs Bearish (beginner series lesson 2, ~105 words, ~50 s at your pace)
+# Bullish vs Bearish (beginner series lesson 2, ~85 words, ~40 s at your pace)
 First test of the 10-second rocket hook (retention rule 7).
 
 Title: Bullish vs Bearish Explained (Don't Panic)
@@ -15,11 +15,7 @@ A bear swipes its paws down. Bearish means you think prices are going down.
 
 When stocks climb 20% from a low, that's a bull market. When they fall 20% from a high, that's a bear market.
 
-Send this to your friend who sells every time the news says "bear market."
-
 Bull or bear right now?
-
-Next lesson: how to read a stock chart.
 
 ---
 
