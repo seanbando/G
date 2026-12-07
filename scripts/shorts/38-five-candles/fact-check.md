@@ -14,3 +14,7 @@
 
 Not used: exact open/high/low numbers for any of these days (sources didn't agree or weren't found). Draw candle shapes as described, not to exact scale, unless a price chart is checked first.
 Rules check: hook in ~3 s with a real event; juiciest fact (22.6% in one day) in seconds 3-6; new candle every ~5-7 s; no sentence starts with a number or year; no "save this"; LESSON 4 tag; ends on the last candle, no wind-down.
+
+## 10-second fix
+- Spoken line is now "The Dow fell 22.6% in a single day" (fixes the old "stocks fell 22.6%", which is the Dow figure, not the S&P's ~20.5%).
+- Date moved on screen; added "one of 5 candles" line by ~8 s as the reason to keep watching.
