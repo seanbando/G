@@ -7,7 +7,7 @@ Each lesson: one concept, ends on a cheat-sheet frame (visual only, never say "s
 3. How to read a stock chart (price, time, timeframes) - skipped for now; the candle video covered timeframes
 4. How to read one candlestick (done: 37-one-candlestick, GameStop Jan 28 2021)
 5. Green vs red candles + what long wicks mean (covered inside lesson 4)
-6. 5 candlesticks every beginner should know (cheat sheet) <- NEXT
+6. 5 candlesticks every beginner should know (written: 38-five-candles, posted as LESSON 4)
 7. Trends: uptrend, downtrend, sideways
 8. Support and resistance (floor and ceiling)
 9. Volume: why it matters
