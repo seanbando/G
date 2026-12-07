@@ -1,0 +1,615 @@
+{
+ "text": "This chart is NVIDIA's worst day ever. It lost 589 billion dollars in one day, a US record. But on the right chart, it's barely a dip. The side of a chart shows the price. The bottom shows the time. On a five-minute chart, every candle is five minutes, and that day looks like the end of the world. Switch to a daily chart, and every candle is one day. A weekly chart, one week. Zoom out to five years of weekly candles, and that record crash is a small dip. From the end of 2020 to the end of 2025, 1,000 dollars in NVIDIA still turned into over 14,000 dollars. Same stock, same day. A different chart tells a different story.",
+ "words": [
+  {
+   "text": "This",
+   "start": 0.06,
+   "end": 0.24
+  },
+  {
+   "text": "chart",
+   "start": 0.3,
+   "end": 0.58
+  },
+  {
+   "text": "is",
+   "start": 0.64,
+   "end": 0.74
+  },
+  {
+   "text": "NVIDIA's",
+   "start": 0.78,
+   "end": 1.22
+  },
+  {
+   "text": "worst",
+   "start": 1.4,
+   "end": 1.66
+  },
+  {
+   "text": "day",
+   "start": 1.72,
+   "end": 1.9
+  },
+  {
+   "text": "ever.",
+   "start": 2.06,
+   "end": 2.34
+  },
+  {
+   "text": "It",
+   "start": 2.52,
+   "end": 2.62
+  },
+  {
+   "text": "lost",
+   "start": 2.66,
+   "end": 2.96
+  },
+  {
+   "text": "589",
+   "start": 3.22,
+   "end": 4.04
+  },
+  {
+   "text": "billion",
+   "start": 4.16,
+   "end": 4.5
+  },
+  {
+   "text": "dollars",
+   "start": 4.58,
+   "end": 4.96
+  },
+  {
+   "text": "in",
+   "start": 5.02,
+   "end": 5.16
+  },
+  {
+   "text": "one",
+   "start": 5.28,
+   "end": 5.4
+  },
+  {
+   "text": "day,",
+   "start": 5.5,
+   "end": 5.74
+  },
+  {
+   "text": "a",
+   "start": 5.84,
+   "end": 5.9
+  },
+  {
+   "text": "US",
+   "start": 6.0,
+   "end": 6.24
+  },
+  {
+   "text": "record.",
+   "start": 6.34,
+   "end": 6.68
+  },
+  {
+   "text": "But",
+   "start": 6.84,
+   "end": 6.94
+  },
+  {
+   "text": "on",
+   "start": 7.0,
+   "end": 7.1
+  },
+  {
+   "text": "the",
+   "start": 7.14,
+   "end": 7.22
+  },
+  {
+   "text": "right",
+   "start": 7.3,
+   "end": 7.5
+  },
+  {
+   "text": "chart,",
+   "start": 7.56,
+   "end": 7.82
+  },
+  {
+   "text": "it's",
+   "start": 7.92,
+   "end": 8.119
+  },
+  {
+   "text": "barely",
+   "start": 8.18,
+   "end": 8.46
+  },
+  {
+   "text": "a",
+   "start": 8.52,
+   "end": 8.56
+  },
+  {
+   "text": "dip.",
+   "start": 8.66,
+   "end": 8.88
+  },
+  {
+   "text": "The",
+   "start": 9.0,
+   "end": 9.12
+  },
+  {
+   "text": "side",
+   "start": 9.18,
+   "end": 9.38
+  },
+  {
+   "text": "of",
+   "start": 9.42,
+   "end": 9.48
+  },
+  {
+   "text": "a",
+   "start": 9.54,
+   "end": 9.58
+  },
+  {
+   "text": "chart",
+   "start": 9.68,
+   "end": 10.0
+  },
+  {
+   "text": "shows",
+   "start": 10.06,
+   "end": 10.3
+  },
+  {
+   "text": "the",
+   "start": 10.36,
+   "end": 10.44
+  },
+  {
+   "text": "price.",
+   "start": 10.48,
+   "end": 10.88
+  },
+  {
+   "text": "The",
+   "start": 11.08,
+   "end": 11.16
+  },
+  {
+   "text": "bottom",
+   "start": 11.22,
+   "end": 11.58
+  },
+  {
+   "text": "shows",
+   "start": 11.72,
+   "end": 11.94
+  },
+  {
+   "text": "the",
+   "start": 11.98,
+   "end": 12.08
+  },
+  {
+   "text": "time.",
+   "start": 12.14,
+   "end": 12.48
+  },
+  {
+   "text": "On",
+   "start": 12.62,
+   "end": 12.7
+  },
+  {
+   "text": "a",
+   "start": 12.74,
+   "end": 12.84
+  },
+  {
+   "text": "five-minute",
+   "start": 12.92,
+   "end": 13.4
+  },
+  {
+   "text": "chart,",
+   "start": 13.46,
+   "end": 13.7
+  },
+  {
+   "text": "every",
+   "start": 13.82,
+   "end": 14.0
+  },
+  {
+   "text": "candle",
+   "start": 14.12,
+   "end": 14.42
+  },
+  {
+   "text": "is",
+   "start": 14.48,
+   "end": 14.68
+  },
+  {
+   "text": "five",
+   "start": 14.74,
+   "end": 14.94
+  },
+  {
+   "text": "minutes,",
+   "start": 15.02,
+   "end": 15.38
+  },
+  {
+   "text": "and",
+   "start": 15.52,
+   "end": 15.64
+  },
+  {
+   "text": "that",
+   "start": 15.7,
+   "end": 15.88
+  },
+  {
+   "text": "day",
+   "start": 15.92,
+   "end": 16.1
+  },
+  {
+   "text": "looks",
+   "start": 16.239,
+   "end": 16.4
+  },
+  {
+   "text": "like",
+   "start": 16.44,
+   "end": 16.56
+  },
+  {
+   "text": "the",
+   "start": 16.6,
+   "end": 16.76
+  },
+  {
+   "text": "end",
+   "start": 16.82,
+   "end": 16.98
+  },
+  {
+   "text": "of",
+   "start": 17.02,
+   "end": 17.1
+  },
+  {
+   "text": "the",
+   "start": 17.16,
+   "end": 17.24
+  },
+  {
+   "text": "world.",
+   "start": 17.34,
+   "end": 17.72
+  },
+  {
+   "text": "Switch",
+   "start": 17.92,
+   "end": 18.16
+  },
+  {
+   "text": "to",
+   "start": 18.22,
+   "end": 18.28
+  },
+  {
+   "text": "a",
+   "start": 18.34,
+   "end": 18.4
+  },
+  {
+   "text": "daily",
+   "start": 18.48,
+   "end": 18.72
+  },
+  {
+   "text": "chart,",
+   "start": 18.8,
+   "end": 19.04
+  },
+  {
+   "text": "and",
+   "start": 19.16,
+   "end": 19.32
+  },
+  {
+   "text": "every",
+   "start": 19.38,
+   "end": 19.56
+  },
+  {
+   "text": "candle",
+   "start": 19.66,
+   "end": 19.98
+  },
+  {
+   "text": "is",
+   "start": 20.04,
+   "end": 20.22
+  },
+  {
+   "text": "one",
+   "start": 20.3,
+   "end": 20.44
+  },
+  {
+   "text": "day.",
+   "start": 20.52,
+   "end": 20.76
+  },
+  {
+   "text": "A",
+   "start": 20.9,
+   "end": 20.96
+  },
+  {
+   "text": "weekly",
+   "start": 21.02,
+   "end": 21.26
+  },
+  {
+   "text": "chart,",
+   "start": 21.3,
+   "end": 21.52
+  },
+  {
+   "text": "one",
+   "start": 21.64,
+   "end": 21.76
+  },
+  {
+   "text": "week.",
+   "start": 21.84,
+   "end": 22.08
+  },
+  {
+   "text": "Zoom",
+   "start": 22.3,
+   "end": 22.46
+  },
+  {
+   "text": "out",
+   "start": 22.52,
+   "end": 22.62
+  },
+  {
+   "text": "to",
+   "start": 22.68,
+   "end": 22.86
+  },
+  {
+   "text": "five",
+   "start": 22.92,
+   "end": 23.18
+  },
+  {
+   "text": "years",
+   "start": 23.24,
+   "end": 23.44
+  },
+  {
+   "text": "of",
+   "start": 23.48,
+   "end": 23.58
+  },
+  {
+   "text": "weekly",
+   "start": 23.64,
+   "end": 23.9
+  },
+  {
+   "text": "candles,",
+   "start": 23.98,
+   "end": 24.46
+  },
+  {
+   "text": "and",
+   "start": 24.6,
+   "end": 24.7
+  },
+  {
+   "text": "that",
+   "start": 24.76,
+   "end": 24.96
+  },
+  {
+   "text": "record",
+   "start": 25.04,
+   "end": 25.32
+  },
+  {
+   "text": "crash",
+   "start": 25.4,
+   "end": 25.8
+  },
+  {
+   "text": "is",
+   "start": 25.86,
+   "end": 25.94
+  },
+  {
+   "text": "a",
+   "start": 26.0,
+   "end": 26.08
+  },
+  {
+   "text": "small",
+   "start": 26.18,
+   "end": 26.44
+  },
+  {
+   "text": "dip.",
+   "start": 26.52,
+   "end": 26.7
+  },
+  {
+   "text": "From",
+   "start": 26.88,
+   "end": 27.0
+  },
+  {
+   "text": "the",
+   "start": 27.06,
+   "end": 27.14
+  },
+  {
+   "text": "end",
+   "start": 27.2,
+   "end": 27.32
+  },
+  {
+   "text": "of",
+   "start": 27.34,
+   "end": 27.44
+  },
+  {
+   "text": "2020",
+   "start": 27.6,
+   "end": 28.12
+  },
+  {
+   "text": "to",
+   "start": 28.22,
+   "end": 28.3
+  },
+  {
+   "text": "the",
+   "start": 28.36,
+   "end": 28.46
+  },
+  {
+   "text": "end",
+   "start": 28.52,
+   "end": 28.64
+  },
+  {
+   "text": "of",
+   "start": 28.68,
+   "end": 28.78
+  },
+  {
+   "text": "2025,",
+   "start": 28.9,
+   "end": 29.72
+  },
+  {
+   "text": "1,000",
+   "start": 29.84,
+   "end": 30.3
+  },
+  {
+   "text": "dollars",
+   "start": 30.36,
+   "end": 30.66
+  },
+  {
+   "text": "in",
+   "start": 30.7,
+   "end": 30.76
+  },
+  {
+   "text": "NVIDIA",
+   "start": 30.8,
+   "end": 31.24
+  },
+  {
+   "text": "still",
+   "start": 31.58,
+   "end": 31.8
+  },
+  {
+   "text": "turned",
+   "start": 31.9,
+   "end": 32.08
+  },
+  {
+   "text": "into",
+   "start": 32.119,
+   "end": 32.34
+  },
+  {
+   "text": "over",
+   "start": 32.42,
+   "end": 32.58
+  },
+  {
+   "text": "14,000",
+   "start": 32.759,
+   "end": 33.68
+  },
+  {
+   "text": "dollars.",
+   "start": 33.72,
+   "end": 34.0
+  },
+  {
+   "text": "Same",
+   "start": 34.12,
+   "end": 34.3
+  },
+  {
+   "text": "stock,",
+   "start": 34.42,
+   "end": 34.72
+  },
+  {
+   "text": "same",
+   "start": 34.98,
+   "end": 35.18
+  },
+  {
+   "text": "day.",
+   "start": 35.26,
+   "end": 35.48
+  },
+  {
+   "text": "A",
+   "start": 35.62,
+   "end": 35.66
+  },
+  {
+   "text": "different",
+   "start": 35.76,
+   "end": 36.02
+  },
+  {
+   "text": "chart",
+   "start": 36.08,
+   "end": 36.42
+  },
+  {
+   "text": "tells",
+   "start": 36.48,
+   "end": 36.64
+  },
+  {
+   "text": "a",
+   "start": 36.7,
+   "end": 36.78
+  },
+  {
+   "text": "different",
+   "start": 36.82,
+   "end": 37.06
+  },
+  {
+   "text": "story.",
+   "start": 37.18,
+   "end": 37.52
+  }
+ ]
+}

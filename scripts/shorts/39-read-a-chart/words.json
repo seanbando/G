@@ -1,0 +1,774 @@
+{
+ "lines": [
+  {
+   "id": "VO-01",
+   "start": 0.06,
+   "end": 2.34,
+   "text": "This chart is Nvidia's worst day ever."
+  },
+  {
+   "id": "VO-02",
+   "start": 2.52,
+   "end": 6.68,
+   "text": "It lost $589 billion in one day, a U.S. record."
+  },
+  {
+   "id": "VO-03",
+   "start": 6.84,
+   "end": 8.88,
+   "text": "But on the right chart, it's barely a dip."
+  },
+  {
+   "id": "VO-04",
+   "start": 9.0,
+   "end": 12.48,
+   "text": "The side of a chart shows the price. The bottom shows the time."
+  },
+  {
+   "id": "VO-05",
+   "start": 12.62,
+   "end": 17.72,
+   "text": "On a 5-minute chart, every candle is five minutes, and that day looks like the end of the world."
+  },
+  {
+   "id": "VO-06",
+   "start": 17.92,
+   "end": 22.08,
+   "text": "Switch to a daily chart, and every candle is one day. A weekly chart? One week."
+  },
+  {
+   "id": "VO-07",
+   "start": 22.3,
+   "end": 26.7,
+   "text": "Zoom out to five years of weekly candles, and that record crash is a small dip."
+  },
+  {
+   "id": "VO-08",
+   "start": 26.88,
+   "end": 33.68,
+   "text": "From the end of 2020 to the end of 2025, $1,000 in Nvidia still turned into over $14,000."
+  },
+  {
+   "id": "VO-09",
+   "start": 34.12,
+   "end": 37.52,
+   "text": "Same stock, same day. A different chart tells a different story."
+  }
+ ],
+ "words": [
+  {
+   "text": "This",
+   "start": 0.06,
+   "end": 0.24,
+   "line": "VO-01"
+  },
+  {
+   "text": "chart",
+   "start": 0.3,
+   "end": 0.58,
+   "line": "VO-01"
+  },
+  {
+   "text": "is",
+   "start": 0.64,
+   "end": 0.74,
+   "line": "VO-01"
+  },
+  {
+   "text": "Nvidia's",
+   "start": 0.78,
+   "end": 1.22,
+   "line": "VO-01"
+  },
+  {
+   "text": "worst",
+   "start": 1.4,
+   "end": 1.66,
+   "line": "VO-01"
+  },
+  {
+   "text": "day",
+   "start": 1.72,
+   "end": 1.9,
+   "line": "VO-01"
+  },
+  {
+   "text": "ever.",
+   "start": 2.06,
+   "end": 2.34,
+   "line": "VO-01"
+  },
+  {
+   "text": "It",
+   "start": 2.52,
+   "end": 2.62,
+   "line": "VO-02"
+  },
+  {
+   "text": "lost",
+   "start": 2.66,
+   "end": 2.96,
+   "line": "VO-02"
+  },
+  {
+   "text": "$589",
+   "start": 3.22,
+   "end": 4.04,
+   "line": "VO-02"
+  },
+  {
+   "text": "billion",
+   "start": 4.16,
+   "end": 4.5,
+   "line": "VO-02"
+  },
+  {
+   "text": "in",
+   "start": 5.02,
+   "end": 5.16,
+   "line": "VO-02"
+  },
+  {
+   "text": "one",
+   "start": 5.28,
+   "end": 5.4,
+   "line": "VO-02"
+  },
+  {
+   "text": "day,",
+   "start": 5.5,
+   "end": 5.74,
+   "line": "VO-02"
+  },
+  {
+   "text": "a",
+   "start": 5.84,
+   "end": 5.9,
+   "line": "VO-02"
+  },
+  {
+   "text": "U.S.",
+   "start": 6.0,
+   "end": 6.24,
+   "line": "VO-02"
+  },
+  {
+   "text": "record.",
+   "start": 6.34,
+   "end": 6.68,
+   "line": "VO-02"
+  },
+  {
+   "text": "But",
+   "start": 6.84,
+   "end": 6.94,
+   "line": "VO-03"
+  },
+  {
+   "text": "on",
+   "start": 7.0,
+   "end": 7.1,
+   "line": "VO-03"
+  },
+  {
+   "text": "the",
+   "start": 7.14,
+   "end": 7.22,
+   "line": "VO-03"
+  },
+  {
+   "text": "right",
+   "start": 7.3,
+   "end": 7.5,
+   "line": "VO-03"
+  },
+  {
+   "text": "chart,",
+   "start": 7.56,
+   "end": 7.82,
+   "line": "VO-03"
+  },
+  {
+   "text": "it's",
+   "start": 7.92,
+   "end": 8.119,
+   "line": "VO-03"
+  },
+  {
+   "text": "barely",
+   "start": 8.18,
+   "end": 8.46,
+   "line": "VO-03"
+  },
+  {
+   "text": "a",
+   "start": 8.52,
+   "end": 8.56,
+   "line": "VO-03"
+  },
+  {
+   "text": "dip.",
+   "start": 8.66,
+   "end": 8.88,
+   "line": "VO-03"
+  },
+  {
+   "text": "The",
+   "start": 9.0,
+   "end": 9.12,
+   "line": "VO-04"
+  },
+  {
+   "text": "side",
+   "start": 9.18,
+   "end": 9.38,
+   "line": "VO-04"
+  },
+  {
+   "text": "of",
+   "start": 9.42,
+   "end": 9.48,
+   "line": "VO-04"
+  },
+  {
+   "text": "a",
+   "start": 9.54,
+   "end": 9.58,
+   "line": "VO-04"
+  },
+  {
+   "text": "chart",
+   "start": 9.68,
+   "end": 10.0,
+   "line": "VO-04"
+  },
+  {
+   "text": "shows",
+   "start": 10.06,
+   "end": 10.3,
+   "line": "VO-04"
+  },
+  {
+   "text": "the",
+   "start": 10.36,
+   "end": 10.44,
+   "line": "VO-04"
+  },
+  {
+   "text": "price.",
+   "start": 10.48,
+   "end": 10.88,
+   "line": "VO-04"
+  },
+  {
+   "text": "The",
+   "start": 11.08,
+   "end": 11.16,
+   "line": "VO-04"
+  },
+  {
+   "text": "bottom",
+   "start": 11.22,
+   "end": 11.58,
+   "line": "VO-04"
+  },
+  {
+   "text": "shows",
+   "start": 11.72,
+   "end": 11.94,
+   "line": "VO-04"
+  },
+  {
+   "text": "the",
+   "start": 11.98,
+   "end": 12.08,
+   "line": "VO-04"
+  },
+  {
+   "text": "time.",
+   "start": 12.14,
+   "end": 12.48,
+   "line": "VO-04"
+  },
+  {
+   "text": "On",
+   "start": 12.62,
+   "end": 12.7,
+   "line": "VO-05"
+  },
+  {
+   "text": "a",
+   "start": 12.74,
+   "end": 12.84,
+   "line": "VO-05"
+  },
+  {
+   "text": "5-minute",
+   "start": 12.84,
+   "end": 13.46,
+   "line": "VO-05"
+  },
+  {
+   "text": "chart,",
+   "start": 13.46,
+   "end": 13.7,
+   "line": "VO-05"
+  },
+  {
+   "text": "every",
+   "start": 13.82,
+   "end": 14.0,
+   "line": "VO-05"
+  },
+  {
+   "text": "candle",
+   "start": 14.12,
+   "end": 14.42,
+   "line": "VO-05"
+  },
+  {
+   "text": "is",
+   "start": 14.48,
+   "end": 14.68,
+   "line": "VO-05"
+  },
+  {
+   "text": "five",
+   "start": 14.74,
+   "end": 14.94,
+   "line": "VO-05"
+  },
+  {
+   "text": "minutes,",
+   "start": 15.02,
+   "end": 15.38,
+   "line": "VO-05"
+  },
+  {
+   "text": "and",
+   "start": 15.52,
+   "end": 15.64,
+   "line": "VO-05"
+  },
+  {
+   "text": "that",
+   "start": 15.7,
+   "end": 15.88,
+   "line": "VO-05"
+  },
+  {
+   "text": "day",
+   "start": 15.92,
+   "end": 16.1,
+   "line": "VO-05"
+  },
+  {
+   "text": "looks",
+   "start": 16.239,
+   "end": 16.4,
+   "line": "VO-05"
+  },
+  {
+   "text": "like",
+   "start": 16.44,
+   "end": 16.56,
+   "line": "VO-05"
+  },
+  {
+   "text": "the",
+   "start": 16.6,
+   "end": 16.76,
+   "line": "VO-05"
+  },
+  {
+   "text": "end",
+   "start": 16.82,
+   "end": 16.98,
+   "line": "VO-05"
+  },
+  {
+   "text": "of",
+   "start": 17.02,
+   "end": 17.1,
+   "line": "VO-05"
+  },
+  {
+   "text": "the",
+   "start": 17.16,
+   "end": 17.24,
+   "line": "VO-05"
+  },
+  {
+   "text": "world.",
+   "start": 17.34,
+   "end": 17.72,
+   "line": "VO-05"
+  },
+  {
+   "text": "Switch",
+   "start": 17.92,
+   "end": 18.16,
+   "line": "VO-06"
+  },
+  {
+   "text": "to",
+   "start": 18.22,
+   "end": 18.28,
+   "line": "VO-06"
+  },
+  {
+   "text": "a",
+   "start": 18.34,
+   "end": 18.4,
+   "line": "VO-06"
+  },
+  {
+   "text": "daily",
+   "start": 18.48,
+   "end": 18.72,
+   "line": "VO-06"
+  },
+  {
+   "text": "chart,",
+   "start": 18.8,
+   "end": 19.04,
+   "line": "VO-06"
+  },
+  {
+   "text": "and",
+   "start": 19.16,
+   "end": 19.32,
+   "line": "VO-06"
+  },
+  {
+   "text": "every",
+   "start": 19.38,
+   "end": 19.56,
+   "line": "VO-06"
+  },
+  {
+   "text": "candle",
+   "start": 19.66,
+   "end": 19.98,
+   "line": "VO-06"
+  },
+  {
+   "text": "is",
+   "start": 20.04,
+   "end": 20.22,
+   "line": "VO-06"
+  },
+  {
+   "text": "one",
+   "start": 20.3,
+   "end": 20.44,
+   "line": "VO-06"
+  },
+  {
+   "text": "day.",
+   "start": 20.52,
+   "end": 20.76,
+   "line": "VO-06"
+  },
+  {
+   "text": "A",
+   "start": 20.9,
+   "end": 20.96,
+   "line": "VO-06"
+  },
+  {
+   "text": "weekly",
+   "start": 21.02,
+   "end": 21.26,
+   "line": "VO-06"
+  },
+  {
+   "text": "chart?",
+   "start": 21.3,
+   "end": 21.52,
+   "line": "VO-06"
+  },
+  {
+   "text": "One",
+   "start": 21.64,
+   "end": 21.76,
+   "line": "VO-06"
+  },
+  {
+   "text": "week.",
+   "start": 21.84,
+   "end": 22.08,
+   "line": "VO-06"
+  },
+  {
+   "text": "Zoom",
+   "start": 22.3,
+   "end": 22.46,
+   "line": "VO-07"
+  },
+  {
+   "text": "out",
+   "start": 22.52,
+   "end": 22.62,
+   "line": "VO-07"
+  },
+  {
+   "text": "to",
+   "start": 22.68,
+   "end": 22.86,
+   "line": "VO-07"
+  },
+  {
+   "text": "five",
+   "start": 22.92,
+   "end": 23.18,
+   "line": "VO-07"
+  },
+  {
+   "text": "years",
+   "start": 23.24,
+   "end": 23.44,
+   "line": "VO-07"
+  },
+  {
+   "text": "of",
+   "start": 23.48,
+   "end": 23.58,
+   "line": "VO-07"
+  },
+  {
+   "text": "weekly",
+   "start": 23.64,
+   "end": 23.9,
+   "line": "VO-07"
+  },
+  {
+   "text": "candles,",
+   "start": 23.98,
+   "end": 24.46,
+   "line": "VO-07"
+  },
+  {
+   "text": "and",
+   "start": 24.6,
+   "end": 24.7,
+   "line": "VO-07"
+  },
+  {
+   "text": "that",
+   "start": 24.76,
+   "end": 24.96,
+   "line": "VO-07"
+  },
+  {
+   "text": "record",
+   "start": 25.04,
+   "end": 25.32,
+   "line": "VO-07"
+  },
+  {
+   "text": "crash",
+   "start": 25.4,
+   "end": 25.8,
+   "line": "VO-07"
+  },
+  {
+   "text": "is",
+   "start": 25.86,
+   "end": 25.94,
+   "line": "VO-07"
+  },
+  {
+   "text": "a",
+   "start": 26.0,
+   "end": 26.08,
+   "line": "VO-07"
+  },
+  {
+   "text": "small",
+   "start": 26.18,
+   "end": 26.44,
+   "line": "VO-07"
+  },
+  {
+   "text": "dip.",
+   "start": 26.52,
+   "end": 26.7,
+   "line": "VO-07"
+  },
+  {
+   "text": "From",
+   "start": 26.88,
+   "end": 27.0,
+   "line": "VO-08"
+  },
+  {
+   "text": "the",
+   "start": 27.06,
+   "end": 27.14,
+   "line": "VO-08"
+  },
+  {
+   "text": "end",
+   "start": 27.2,
+   "end": 27.32,
+   "line": "VO-08"
+  },
+  {
+   "text": "of",
+   "start": 27.34,
+   "end": 27.44,
+   "line": "VO-08"
+  },
+  {
+   "text": "2020",
+   "start": 27.6,
+   "end": 28.12,
+   "line": "VO-08"
+  },
+  {
+   "text": "to",
+   "start": 28.22,
+   "end": 28.3,
+   "line": "VO-08"
+  },
+  {
+   "text": "the",
+   "start": 28.36,
+   "end": 28.46,
+   "line": "VO-08"
+  },
+  {
+   "text": "end",
+   "start": 28.52,
+   "end": 28.64,
+   "line": "VO-08"
+  },
+  {
+   "text": "of",
+   "start": 28.68,
+   "end": 28.78,
+   "line": "VO-08"
+  },
+  {
+   "text": "2025,",
+   "start": 28.9,
+   "end": 29.72,
+   "line": "VO-08"
+  },
+  {
+   "text": "$1,000",
+   "start": 29.84,
+   "end": 30.3,
+   "line": "VO-08"
+  },
+  {
+   "text": "in",
+   "start": 30.7,
+   "end": 30.76,
+   "line": "VO-08"
+  },
+  {
+   "text": "Nvidia",
+   "start": 30.8,
+   "end": 31.24,
+   "line": "VO-08"
+  },
+  {
+   "text": "still",
+   "start": 31.58,
+   "end": 31.8,
+   "line": "VO-08"
+  },
+  {
+   "text": "turned",
+   "start": 31.9,
+   "end": 32.08,
+   "line": "VO-08"
+  },
+  {
+   "text": "into",
+   "start": 32.119,
+   "end": 32.34,
+   "line": "VO-08"
+  },
+  {
+   "text": "over",
+   "start": 32.42,
+   "end": 32.58,
+   "line": "VO-08"
+  },
+  {
+   "text": "$14,000.",
+   "start": 32.759,
+   "end": 33.68,
+   "line": "VO-08"
+  },
+  {
+   "text": "Same",
+   "start": 34.12,
+   "end": 34.3,
+   "line": "VO-09"
+  },
+  {
+   "text": "stock,",
+   "start": 34.42,
+   "end": 34.72,
+   "line": "VO-09"
+  },
+  {
+   "text": "same",
+   "start": 34.98,
+   "end": 35.18,
+   "line": "VO-09"
+  },
+  {
+   "text": "day.",
+   "start": 35.26,
+   "end": 35.48,
+   "line": "VO-09"
+  },
+  {
+   "text": "A",
+   "start": 35.62,
+   "end": 35.66,
+   "line": "VO-09"
+  },
+  {
+   "text": "different",
+   "start": 35.76,
+   "end": 36.02,
+   "line": "VO-09"
+  },
+  {
+   "text": "chart",
+   "start": 36.08,
+   "end": 36.42,
+   "line": "VO-09"
+  },
+  {
+   "text": "tells",
+   "start": 36.48,
+   "end": 36.64,
+   "line": "VO-09"
+  },
+  {
+   "text": "a",
+   "start": 36.7,
+   "end": 36.78,
+   "line": "VO-09"
+  },
+  {
+   "text": "different",
+   "start": 36.82,
+   "end": 37.06,
+   "line": "VO-09"
+  },
+  {
+   "text": "story.",
+   "start": 37.18,
+   "end": 37.52,
+   "line": "VO-09"
+  }
+ ]
+}
