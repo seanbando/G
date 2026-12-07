@@ -11,11 +11,11 @@ But that depends on which chart you look at.
 
 The side of a chart shows the price. The bottom shows the time.
 
-On the one-day chart, each candle is just a few minutes, and it looks like the end of the world.
+On a 5-minute chart, every candle is five minutes, and that day looks like the end of the world.
 
-Switch to five years, and each candle covers a week or more.
+Switch to a daily chart, and every candle is one day. A weekly chart? One week.
 
-Now that record crash is a small dip.
+Zoom out to five years of weekly candles, and that record crash is a small dip.
 
 From the end of 2020 to the end of 2025, $1,000 in Nvidia still turned into over $14,000.
 
@@ -24,4 +24,4 @@ Same stock, same day. A different chart tells a different story.
 ---
 
 Frame 1 (already in motion): a giant red Nvidia line plunging off a cliff edge, Jay grabbing the falling line, "JAN 27, 2025" on a phone screen.
-Caption question (not spoken): "Do you check the 1-day chart or the 5-year? 👇"
+Caption question (not spoken): "5-minute chart or weekly? Which do you check? 👇"
