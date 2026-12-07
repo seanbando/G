@@ -1,13 +1,14 @@
-# How to Read a Stock Chart (beginner series lesson 5, ~110 words)
+# How to Read a Stock Chart (beginner series lesson 5, ~100 words)
+Hook by 3 s, payoff by ~6 s, open question carries past 10 s. Date lives on the phone screen, not in the VO.
 Corner tag: "LESSON 5". Original angle: one real chart (Nvidia's record crash) read two ways.
 
 Title: Nvidia's Worst Day Ever Looks Different on This Chart
 
 This chart is Nvidia's worst day ever.
 
-January 27th, 2025: it lost $589 billion in one day, the biggest one-day loss for any company in U.S. stock market history.
+It lost $589 billion in one day, a U.S. record.
 
-But that depends on which chart you look at.
+But on the right chart, it's barely a dip.
 
 The side of a chart shows the price. The bottom shows the time.
 

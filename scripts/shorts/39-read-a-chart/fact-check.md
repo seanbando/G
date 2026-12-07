@@ -11,3 +11,5 @@
 | $1,000 in Nvidia, end of 2020 to end of 2025 -> over $14,000 | $14,313 with dividends reinvested (see 16-pause-pick/fact-check.md, chained total returns). Window includes Jan 27, 2025. | VERIFIED |
 
 Rules check: real-name hook in ~3 s; juiciest fact ($589B) in seconds 3-8; no sentence starts with a number or year ("January 27th" is a month); no "save this"; ends on the lesson line; LESSON 5 tag.
+
+- "a U.S. record": biggest one-day market-value loss for a company in U.S. stock market history (Bloomberg). "barely a dip" is about how it looks on five years of weekly candles (see the $14,313 line).
