@@ -23,3 +23,8 @@ Rules for every future script:
    - 3-7 s: back it with a stat, a real name or proof.
    - 7-10 s: open a new curiosity gap before the first one closes ("and there are only two ways it pays you...").
 8. Never say "save this" in the voiceover: viewers leave the moment they hear it. Earn saves with a cheat-sheet frame instead; keep the spoken send line.
+
+## Explainer series data (IG, Dec 7 2026)
+- Bull vs Bear (36 s, 10-second "challenge" hook): lost ~55% in the first ~5 s, then nearly flat (~40% -> ~25%). 18 likes, 1 comment, 1 share, 5 saves, 0 follows. Explainers earn saves without saying "save this".
+- Stock Market (31 s, Apple-share hook): ~70% still watching at 5 s (better hook), but a steady bleed through the definitions to ~33%. 35 likes, 0 comments, 2 shares, 2 saves, 0 follows.
+- Takeaways: a concrete real-name hook ("one share of Apple") beats an abstract belief-challenge hook; definitions back to back bleed viewers, so every 5-8 s needs a new visual payoff or a real number; 0 follows on both, so the series needs a visible LESSON tag + a reason to come back.
