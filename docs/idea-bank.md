@@ -7,3 +7,15 @@
 5. Why your savings account loses money (inflation; Jay's $1,000 over 5 years, shrinking grocery bag). Proof: 98K, 88x. Explainer.
 6. Buying the dip: 2020 COVID crash, Jay panic-sells vs Sam keeps buying, real S&P numbers. Proof: 211K, 152x. Series lesson 12.
 Skip: "same $200, start at 25 vs 35" race (too close to Race to $10K / three friends).
+
+## First lines that teach a next step (from the user, Dec 8 2026; fixed for our rules)
+1. Your first $1,000 probably shouldn't go into stocks. Here's where.
+2. Maya pays herself first. Here's the 3-account setup.
+3. Your credit score is a test. Here's how it's graded.
+4. Sam hasn't checked his portfolio in 3 years. He's probably beating you.
+5. A Roth IRA isn't an investment. Most people get this wrong.
+6. Same $200 a month, starting at 25 vs 35. The gap is brutal. (close to Race to $10K / $1M by 65; save for later)
+7. Jay bought the top. Here's the chart that warned him. (needs a real chart + date)
+8. Before your first trade, you need one number.
+9. Green candle, red candle. Here's who's in control.
+10. Pros don't ask how much they'll make. They ask this.
