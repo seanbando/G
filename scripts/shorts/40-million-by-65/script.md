@@ -3,7 +3,7 @@ Engine borrowed from the Elon video: ask "so why?" early, hold the answer to the
 
 Title: Same $1 Million. Why Does Sam Pay 4x More?
 
-Same goal: $1 million by 65.
+Here's what it takes to hit $1 million by 65.
 
 At 7% a year, Jay needs $305 a month. Sam needs $1,234.
 
