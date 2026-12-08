@@ -1,0 +1,625 @@
+{
+ "text": "Here's what it takes to hit 1 million dollars by 65. At 7% a year, Jay needs 305 dollars a month. Sam needs 1,234 dollars. Same million, so why does Sam pay four times more? Jay starts at 22. Maya starts at 30, and she needs 555 dollars a month. Sam waits until 40. Here's the wild part. Jay only puts in about 158,000 dollars of his own money. The other 840,000 dollars is growth. Sam puts in about 370,000 dollars, more than twice as much for the exact same million. The answer is time. Jay's money had 18 extra years to grow on itself. The most expensive thing in investing might not be a bad stock. It's waiting. What age did you start?",
+ "words": [
+  {
+   "text": "Here's",
+   "start": 0.1,
+   "end": 0.34
+  },
+  {
+   "text": "what",
+   "start": 0.38,
+   "end": 0.46
+  },
+  {
+   "text": "it",
+   "start": 0.48,
+   "end": 0.58
+  },
+  {
+   "text": "takes",
+   "start": 0.64,
+   "end": 0.9
+  },
+  {
+   "text": "to",
+   "start": 0.96,
+   "end": 1.02
+  },
+  {
+   "text": "hit",
+   "start": 1.08,
+   "end": 1.24
+  },
+  {
+   "text": "1",
+   "start": 1.44,
+   "end": 1.62
+  },
+  {
+   "text": "million",
+   "start": 1.68,
+   "end": 1.96
+  },
+  {
+   "text": "dollars",
+   "start": 2.04,
+   "end": 2.48
+  },
+  {
+   "text": "by",
+   "start": 2.56,
+   "end": 2.72
+  },
+  {
+   "text": "65.",
+   "start": 2.96,
+   "end": 3.56
+  },
+  {
+   "text": "At",
+   "start": 3.74,
+   "end": 3.86
+  },
+  {
+   "text": "7%",
+   "start": 3.96,
+   "end": 4.6
+  },
+  {
+   "text": "a",
+   "start": 4.64,
+   "end": 4.68
+  },
+  {
+   "text": "year,",
+   "start": 4.76,
+   "end": 5.0
+  },
+  {
+   "text": "Jay",
+   "start": 5.54,
+   "end": 5.7
+  },
+  {
+   "text": "needs",
+   "start": 5.76,
+   "end": 6.0
+  },
+  {
+   "text": "305",
+   "start": 6.08,
+   "end": 6.9
+  },
+  {
+   "text": "dollars",
+   "start": 6.96,
+   "end": 7.26
+  },
+  {
+   "text": "a",
+   "start": 7.3,
+   "end": 7.36
+  },
+  {
+   "text": "month.",
+   "start": 7.42,
+   "end": 7.74
+  },
+  {
+   "text": "Sam",
+   "start": 8.22,
+   "end": 8.46
+  },
+  {
+   "text": "needs",
+   "start": 8.52,
+   "end": 8.78
+  },
+  {
+   "text": "1,234",
+   "start": 8.92,
+   "end": 10.6
+  },
+  {
+   "text": "dollars.",
+   "start": 10.64,
+   "end": 11.1
+  },
+  {
+   "text": "Same",
+   "start": 11.74,
+   "end": 11.98
+  },
+  {
+   "text": "million,",
+   "start": 12.06,
+   "end": 12.5
+  },
+  {
+   "text": "so",
+   "start": 13.02,
+   "end": 13.12
+  },
+  {
+   "text": "why",
+   "start": 13.2,
+   "end": 13.34
+  },
+  {
+   "text": "does",
+   "start": 13.38,
+   "end": 13.52
+  },
+  {
+   "text": "Sam",
+   "start": 13.58,
+   "end": 13.8
+  },
+  {
+   "text": "pay",
+   "start": 13.88,
+   "end": 14.02
+  },
+  {
+   "text": "four",
+   "start": 14.18,
+   "end": 14.34
+  },
+  {
+   "text": "times",
+   "start": 14.44,
+   "end": 14.72
+  },
+  {
+   "text": "more?",
+   "start": 14.82,
+   "end": 15.12
+  },
+  {
+   "text": "Jay",
+   "start": 15.4,
+   "end": 15.56
+  },
+  {
+   "text": "starts",
+   "start": 15.68,
+   "end": 15.94
+  },
+  {
+   "text": "at",
+   "start": 16.0,
+   "end": 16.1
+  },
+  {
+   "text": "22.",
+   "start": 16.3,
+   "end": 16.84
+  },
+  {
+   "text": "Maya",
+   "start": 17.34,
+   "end": 17.6
+  },
+  {
+   "text": "starts",
+   "start": 17.68,
+   "end": 17.94
+  },
+  {
+   "text": "at",
+   "start": 17.98,
+   "end": 18.12
+  },
+  {
+   "text": "30,",
+   "start": 18.2,
+   "end": 18.58
+  },
+  {
+   "text": "and",
+   "start": 18.86,
+   "end": 18.96
+  },
+  {
+   "text": "she",
+   "start": 19.04,
+   "end": 19.14
+  },
+  {
+   "text": "needs",
+   "start": 19.2,
+   "end": 19.46
+  },
+  {
+   "text": "555",
+   "start": 19.76,
+   "end": 20.7
+  },
+  {
+   "text": "dollars",
+   "start": 20.76,
+   "end": 21.08
+  },
+  {
+   "text": "a",
+   "start": 21.12,
+   "end": 21.18
+  },
+  {
+   "text": "month.",
+   "start": 21.26,
+   "end": 21.58
+  },
+  {
+   "text": "Sam",
+   "start": 22.12,
+   "end": 22.36
+  },
+  {
+   "text": "waits",
+   "start": 22.42,
+   "end": 22.62
+  },
+  {
+   "text": "until",
+   "start": 22.66,
+   "end": 22.9
+  },
+  {
+   "text": "40.",
+   "start": 23.06,
+   "end": 23.44
+  },
+  {
+   "text": "Here's",
+   "start": 24.0,
+   "end": 24.22
+  },
+  {
+   "text": "the",
+   "start": 24.26,
+   "end": 24.34
+  },
+  {
+   "text": "wild",
+   "start": 24.44,
+   "end": 24.68
+  },
+  {
+   "text": "part.",
+   "start": 24.78,
+   "end": 25.06
+  },
+  {
+   "text": "Jay",
+   "start": 25.56,
+   "end": 25.74
+  },
+  {
+   "text": "only",
+   "start": 25.82,
+   "end": 26.02
+  },
+  {
+   "text": "puts",
+   "start": 26.08,
+   "end": 26.26
+  },
+  {
+   "text": "in",
+   "start": 26.3,
+   "end": 26.38
+  },
+  {
+   "text": "about",
+   "start": 26.44,
+   "end": 26.72
+  },
+  {
+   "text": "158,000",
+   "start": 26.84,
+   "end": 28.38
+  },
+  {
+   "text": "dollars",
+   "start": 28.46,
+   "end": 28.86
+  },
+  {
+   "text": "of",
+   "start": 28.96,
+   "end": 29.02
+  },
+  {
+   "text": "his",
+   "start": 29.04,
+   "end": 29.26
+  },
+  {
+   "text": "own",
+   "start": 29.34,
+   "end": 29.56
+  },
+  {
+   "text": "money.",
+   "start": 29.64,
+   "end": 29.92
+  },
+  {
+   "text": "The",
+   "start": 30.3,
+   "end": 30.4
+  },
+  {
+   "text": "other",
+   "start": 30.48,
+   "end": 30.7
+  },
+  {
+   "text": "840,000",
+   "start": 30.92,
+   "end": 31.84
+  },
+  {
+   "text": "dollars",
+   "start": 31.9,
+   "end": 32.32
+  },
+  {
+   "text": "is",
+   "start": 32.52,
+   "end": 32.68
+  },
+  {
+   "text": "growth.",
+   "start": 32.759,
+   "end": 33.16
+  },
+  {
+   "text": "Sam",
+   "start": 33.46,
+   "end": 33.66
+  },
+  {
+   "text": "puts",
+   "start": 33.74,
+   "end": 33.92
+  },
+  {
+   "text": "in",
+   "start": 33.96,
+   "end": 34.04
+  },
+  {
+   "text": "about",
+   "start": 34.1,
+   "end": 34.36
+  },
+  {
+   "text": "370,000",
+   "start": 35.08,
+   "end": 35.78
+  },
+  {
+   "text": "dollars,",
+   "start": 35.84,
+   "end": 36.3
+  },
+  {
+   "text": "more",
+   "start": 36.74,
+   "end": 36.84
+  },
+  {
+   "text": "than",
+   "start": 36.9,
+   "end": 37.04
+  },
+  {
+   "text": "twice",
+   "start": 37.12,
+   "end": 37.46
+  },
+  {
+   "text": "as",
+   "start": 37.52,
+   "end": 37.64
+  },
+  {
+   "text": "much",
+   "start": 37.7,
+   "end": 37.98
+  },
+  {
+   "text": "for",
+   "start": 38.34,
+   "end": 38.44
+  },
+  {
+   "text": "the",
+   "start": 38.48,
+   "end": 38.56
+  },
+  {
+   "text": "exact",
+   "start": 38.62,
+   "end": 39.18
+  },
+  {
+   "text": "same",
+   "start": 39.28,
+   "end": 39.54
+  },
+  {
+   "text": "million.",
+   "start": 39.6,
+   "end": 40.0
+  },
+  {
+   "text": "The",
+   "start": 40.22,
+   "end": 40.32
+  },
+  {
+   "text": "answer",
+   "start": 40.4,
+   "end": 40.76
+  },
+  {
+   "text": "is",
+   "start": 40.92,
+   "end": 41.08
+  },
+  {
+   "text": "time.",
+   "start": 41.18,
+   "end": 41.62
+  },
+  {
+   "text": "Jay's",
+   "start": 42.04,
+   "end": 42.3
+  },
+  {
+   "text": "money",
+   "start": 42.36,
+   "end": 42.6
+  },
+  {
+   "text": "had",
+   "start": 42.66,
+   "end": 42.92
+  },
+  {
+   "text": "18",
+   "start": 43.0,
+   "end": 43.4
+  },
+  {
+   "text": "extra",
+   "start": 43.52,
+   "end": 43.82
+  },
+  {
+   "text": "years",
+   "start": 43.92,
+   "end": 44.18
+  },
+  {
+   "text": "to",
+   "start": 44.22,
+   "end": 44.32
+  },
+  {
+   "text": "grow",
+   "start": 44.38,
+   "end": 44.58
+  },
+  {
+   "text": "on",
+   "start": 44.62,
+   "end": 44.7
+  },
+  {
+   "text": "itself.",
+   "start": 44.74,
+   "end": 45.22
+  },
+  {
+   "text": "The",
+   "start": 45.42,
+   "end": 45.5
+  },
+  {
+   "text": "most",
+   "start": 45.56,
+   "end": 45.74
+  },
+  {
+   "text": "expensive",
+   "start": 45.78,
+   "end": 46.4
+  },
+  {
+   "text": "thing",
+   "start": 46.44,
+   "end": 46.62
+  },
+  {
+   "text": "in",
+   "start": 46.66,
+   "end": 46.72
+  },
+  {
+   "text": "investing",
+   "start": 46.76,
+   "end": 47.38
+  },
+  {
+   "text": "might",
+   "start": 47.64,
+   "end": 47.82
+  },
+  {
+   "text": "not",
+   "start": 47.86,
+   "end": 48.0
+  },
+  {
+   "text": "be",
+   "start": 48.06,
+   "end": 48.12
+  },
+  {
+   "text": "a",
+   "start": 48.18,
+   "end": 48.24
+  },
+  {
+   "text": "bad",
+   "start": 48.28,
+   "end": 48.46
+  },
+  {
+   "text": "stock.",
+   "start": 48.58,
+   "end": 49.0
+  },
+  {
+   "text": "It's",
+   "start": 49.32,
+   "end": 49.54
+  },
+  {
+   "text": "waiting.",
+   "start": 49.62,
+   "end": 50.04
+  },
+  {
+   "text": "What",
+   "start": 50.3,
+   "end": 50.46
+  },
+  {
+   "text": "age",
+   "start": 50.56,
+   "end": 50.8
+  },
+  {
+   "text": "did",
+   "start": 50.84,
+   "end": 50.98
+  },
+  {
+   "text": "you",
+   "start": 51.02,
+   "end": 51.12
+  },
+  {
+   "text": "start?",
+   "start": 51.2,
+   "end": 51.56
+  }
+ ]
+}
