@@ -1,0 +1,768 @@
+{
+ "lines": [
+  {
+   "id": "VO-01",
+   "start": 0.06,
+   "end": 3.48,
+   "text": "Here's what it takes to hit $1 million by 65."
+  },
+  {
+   "id": "VO-02",
+   "start": 3.62,
+   "end": 9.82,
+   "text": "At 7% a year, Jay needs $305 a month. Sam needs $1,234."
+  },
+  {
+   "id": "VO-03",
+   "start": 10.26,
+   "end": 13.24,
+   "text": "Same million. So why does Sam pay four times more?"
+  },
+  {
+   "id": "VO-04",
+   "start": 13.42,
+   "end": 19.06,
+   "text": "Jay starts at 22. Maya starts at 30, and she needs $555 a month."
+  },
+  {
+   "id": "VO-05",
+   "start": 19.3,
+   "end": 20.6,
+   "text": "Sam waits until 40."
+  },
+  {
+   "id": "VO-06",
+   "start": 20.76,
+   "end": 29.26,
+   "text": "Here's the wild part: Jay only puts in about $158,000 of his own money. The other $840,000 is growth."
+  },
+  {
+   "id": "VO-07",
+   "start": 29.5,
+   "end": 35.2,
+   "text": "Sam puts in about $370,000, more than twice as much, for the exact same million."
+  },
+  {
+   "id": "VO-08",
+   "start": 35.36,
+   "end": 40.06,
+   "text": "The answer is time. Jay's money had 18 extra years to grow on itself."
+  },
+  {
+   "id": "VO-09",
+   "start": 40.2,
+   "end": 44.5,
+   "text": "The most expensive thing in investing might not be a bad stock. It's waiting."
+  },
+  {
+   "id": "VO-10",
+   "start": 44.66,
+   "end": 45.92,
+   "text": "What age did you start?"
+  }
+ ],
+ "words": [
+  {
+   "text": "Here's",
+   "start": 0.06,
+   "end": 0.3,
+   "line": "VO-01"
+  },
+  {
+   "text": "what",
+   "start": 0.34,
+   "end": 0.42,
+   "line": "VO-01"
+  },
+  {
+   "text": "it",
+   "start": 0.44,
+   "end": 0.54,
+   "line": "VO-01"
+  },
+  {
+   "text": "takes",
+   "start": 0.62,
+   "end": 0.86,
+   "line": "VO-01"
+  },
+  {
+   "text": "to",
+   "start": 0.92,
+   "end": 0.98,
+   "line": "VO-01"
+  },
+  {
+   "text": "hit",
+   "start": 1.04,
+   "end": 1.2,
+   "line": "VO-01"
+  },
+  {
+   "text": "$1",
+   "start": 1.4,
+   "end": 1.58,
+   "line": "VO-01"
+  },
+  {
+   "text": "million",
+   "start": 1.64,
+   "end": 1.92,
+   "line": "VO-01"
+  },
+  {
+   "text": "by",
+   "start": 2.5,
+   "end": 2.64,
+   "line": "VO-01"
+  },
+  {
+   "text": "65.",
+   "start": 2.88,
+   "end": 3.48,
+   "line": "VO-01"
+  },
+  {
+   "text": "At",
+   "start": 3.62,
+   "end": 3.78,
+   "line": "VO-02"
+  },
+  {
+   "text": "7%",
+   "start": 3.84,
+   "end": 4.48,
+   "line": "VO-02"
+  },
+  {
+   "text": "a",
+   "start": 4.54,
+   "end": 4.56,
+   "line": "VO-02"
+  },
+  {
+   "text": "year,",
+   "start": 4.64,
+   "end": 4.86,
+   "line": "VO-02"
+  },
+  {
+   "text": "Jay",
+   "start": 5.12,
+   "end": 5.28,
+   "line": "VO-02"
+  },
+  {
+   "text": "needs",
+   "start": 5.34,
+   "end": 5.56,
+   "line": "VO-02"
+  },
+  {
+   "text": "$305",
+   "start": 5.64,
+   "end": 6.46,
+   "line": "VO-02"
+  },
+  {
+   "text": "a",
+   "start": 6.86,
+   "end": 6.9,
+   "line": "VO-02"
+  },
+  {
+   "text": "month.",
+   "start": 6.98,
+   "end": 7.26,
+   "line": "VO-02"
+  },
+  {
+   "text": "Sam",
+   "start": 7.48,
+   "end": 7.72,
+   "line": "VO-02"
+  },
+  {
+   "text": "needs",
+   "start": 7.78,
+   "end": 8.06,
+   "line": "VO-02"
+  },
+  {
+   "text": "$1,234.",
+   "start": 8.14,
+   "end": 9.82,
+   "line": "VO-02"
+  },
+  {
+   "text": "Same",
+   "start": 10.26,
+   "end": 10.48,
+   "line": "VO-03"
+  },
+  {
+   "text": "million.",
+   "start": 10.56,
+   "end": 10.98,
+   "line": "VO-03"
+  },
+  {
+   "text": "So",
+   "start": 11.16,
+   "end": 11.26,
+   "line": "VO-03"
+  },
+  {
+   "text": "why",
+   "start": 11.34,
+   "end": 11.46,
+   "line": "VO-03"
+  },
+  {
+   "text": "does",
+   "start": 11.5,
+   "end": 11.66,
+   "line": "VO-03"
+  },
+  {
+   "text": "Sam",
+   "start": 11.72,
+   "end": 11.92,
+   "line": "VO-03"
+  },
+  {
+   "text": "pay",
+   "start": 12.02,
+   "end": 12.16,
+   "line": "VO-03"
+  },
+  {
+   "text": "four",
+   "start": 12.32,
+   "end": 12.48,
+   "line": "VO-03"
+  },
+  {
+   "text": "times",
+   "start": 12.58,
+   "end": 12.88,
+   "line": "VO-03"
+  },
+  {
+   "text": "more?",
+   "start": 12.96,
+   "end": 13.24,
+   "line": "VO-03"
+  },
+  {
+   "text": "Jay",
+   "start": 13.42,
+   "end": 13.56,
+   "line": "VO-04"
+  },
+  {
+   "text": "starts",
+   "start": 13.68,
+   "end": 13.96,
+   "line": "VO-04"
+  },
+  {
+   "text": "at",
+   "start": 14.0,
+   "end": 14.1,
+   "line": "VO-04"
+  },
+  {
+   "text": "22.",
+   "start": 14.3,
+   "end": 14.78,
+   "line": "VO-04"
+  },
+  {
+   "text": "Maya",
+   "start": 15.0,
+   "end": 15.26,
+   "line": "VO-04"
+  },
+  {
+   "text": "starts",
+   "start": 15.36,
+   "end": 15.6,
+   "line": "VO-04"
+  },
+  {
+   "text": "at",
+   "start": 15.64,
+   "end": 15.78,
+   "line": "VO-04"
+  },
+  {
+   "text": "30,",
+   "start": 15.86,
+   "end": 16.239,
+   "line": "VO-04"
+  },
+  {
+   "text": "and",
+   "start": 16.379,
+   "end": 16.46,
+   "line": "VO-04"
+  },
+  {
+   "text": "she",
+   "start": 16.54,
+   "end": 16.64,
+   "line": "VO-04"
+  },
+  {
+   "text": "needs",
+   "start": 16.68,
+   "end": 16.96,
+   "line": "VO-04"
+  },
+  {
+   "text": "$555",
+   "start": 17.26,
+   "end": 18.2,
+   "line": "VO-04"
+  },
+  {
+   "text": "a",
+   "start": 18.62,
+   "end": 18.66,
+   "line": "VO-04"
+  },
+  {
+   "text": "month.",
+   "start": 18.76,
+   "end": 19.06,
+   "line": "VO-04"
+  },
+  {
+   "text": "Sam",
+   "start": 19.3,
+   "end": 19.56,
+   "line": "VO-05"
+  },
+  {
+   "text": "waits",
+   "start": 19.62,
+   "end": 19.8,
+   "line": "VO-05"
+  },
+  {
+   "text": "until",
+   "start": 19.84,
+   "end": 20.08,
+   "line": "VO-05"
+  },
+  {
+   "text": "40.",
+   "start": 20.26,
+   "end": 20.6,
+   "line": "VO-05"
+  },
+  {
+   "text": "Here's",
+   "start": 20.76,
+   "end": 20.98,
+   "line": "VO-06"
+  },
+  {
+   "text": "the",
+   "start": 21.02,
+   "end": 21.1,
+   "line": "VO-06"
+  },
+  {
+   "text": "wild",
+   "start": 21.2,
+   "end": 21.44,
+   "line": "VO-06"
+  },
+  {
+   "text": "part:",
+   "start": 21.52,
+   "end": 21.74,
+   "line": "VO-06"
+  },
+  {
+   "text": "Jay",
+   "start": 21.94,
+   "end": 22.12,
+   "line": "VO-06"
+  },
+  {
+   "text": "only",
+   "start": 22.2,
+   "end": 22.4,
+   "line": "VO-06"
+  },
+  {
+   "text": "puts",
+   "start": 22.46,
+   "end": 22.64,
+   "line": "VO-06"
+  },
+  {
+   "text": "in",
+   "start": 22.68,
+   "end": 22.76,
+   "line": "VO-06"
+  },
+  {
+   "text": "about",
+   "start": 22.82,
+   "end": 23.1,
+   "line": "VO-06"
+  },
+  {
+   "text": "$158,000",
+   "start": 23.22,
+   "end": 24.76,
+   "line": "VO-06"
+  },
+  {
+   "text": "of",
+   "start": 25.34,
+   "end": 25.4,
+   "line": "VO-06"
+  },
+  {
+   "text": "his",
+   "start": 25.42,
+   "end": 25.64,
+   "line": "VO-06"
+  },
+  {
+   "text": "own",
+   "start": 25.72,
+   "end": 25.94,
+   "line": "VO-06"
+  },
+  {
+   "text": "money.",
+   "start": 26.02,
+   "end": 26.3,
+   "line": "VO-06"
+  },
+  {
+   "text": "The",
+   "start": 26.52,
+   "end": 26.62,
+   "line": "VO-06"
+  },
+  {
+   "text": "other",
+   "start": 26.7,
+   "end": 26.92,
+   "line": "VO-06"
+  },
+  {
+   "text": "$840,000",
+   "start": 27.14,
+   "end": 28.06,
+   "line": "VO-06"
+  },
+  {
+   "text": "is",
+   "start": 28.66,
+   "end": 28.8,
+   "line": "VO-06"
+  },
+  {
+   "text": "growth.",
+   "start": 28.88,
+   "end": 29.26,
+   "line": "VO-06"
+  },
+  {
+   "text": "Sam",
+   "start": 29.5,
+   "end": 29.7,
+   "line": "VO-07"
+  },
+  {
+   "text": "puts",
+   "start": 29.76,
+   "end": 29.96,
+   "line": "VO-07"
+  },
+  {
+   "text": "in",
+   "start": 30.0,
+   "end": 30.06,
+   "line": "VO-07"
+  },
+  {
+   "text": "about",
+   "start": 30.12,
+   "end": 30.38,
+   "line": "VO-07"
+  },
+  {
+   "text": "$370,000,",
+   "start": 31.1,
+   "end": 31.82,
+   "line": "VO-07"
+  },
+  {
+   "text": "more",
+   "start": 32.2,
+   "end": 32.32,
+   "line": "VO-07"
+  },
+  {
+   "text": "than",
+   "start": 32.36,
+   "end": 32.5,
+   "line": "VO-07"
+  },
+  {
+   "text": "twice",
+   "start": 32.58,
+   "end": 32.94,
+   "line": "VO-07"
+  },
+  {
+   "text": "as",
+   "start": 32.98,
+   "end": 33.1,
+   "line": "VO-07"
+  },
+  {
+   "text": "much,",
+   "start": 33.16,
+   "end": 33.42,
+   "line": "VO-07"
+  },
+  {
+   "text": "for",
+   "start": 33.56,
+   "end": 33.66,
+   "line": "VO-07"
+  },
+  {
+   "text": "the",
+   "start": 33.7,
+   "end": 33.78,
+   "line": "VO-07"
+  },
+  {
+   "text": "exact",
+   "start": 33.84,
+   "end": 34.4,
+   "line": "VO-07"
+  },
+  {
+   "text": "same",
+   "start": 34.52,
+   "end": 34.76,
+   "line": "VO-07"
+  },
+  {
+   "text": "million.",
+   "start": 34.82,
+   "end": 35.2,
+   "line": "VO-07"
+  },
+  {
+   "text": "The",
+   "start": 35.36,
+   "end": 35.46,
+   "line": "VO-08"
+  },
+  {
+   "text": "answer",
+   "start": 35.52,
+   "end": 35.88,
+   "line": "VO-08"
+  },
+  {
+   "text": "is",
+   "start": 36.06,
+   "end": 36.22,
+   "line": "VO-08"
+  },
+  {
+   "text": "time.",
+   "start": 36.3,
+   "end": 36.72,
+   "line": "VO-08"
+  },
+  {
+   "text": "Jay's",
+   "start": 36.88,
+   "end": 37.14,
+   "line": "VO-08"
+  },
+  {
+   "text": "money",
+   "start": 37.2,
+   "end": 37.44,
+   "line": "VO-08"
+  },
+  {
+   "text": "had",
+   "start": 37.5,
+   "end": 37.76,
+   "line": "VO-08"
+  },
+  {
+   "text": "18",
+   "start": 37.84,
+   "end": 38.24,
+   "line": "VO-08"
+  },
+  {
+   "text": "extra",
+   "start": 38.36,
+   "end": 38.66,
+   "line": "VO-08"
+  },
+  {
+   "text": "years",
+   "start": 38.76,
+   "end": 39.02,
+   "line": "VO-08"
+  },
+  {
+   "text": "to",
+   "start": 39.08,
+   "end": 39.16,
+   "line": "VO-08"
+  },
+  {
+   "text": "grow",
+   "start": 39.22,
+   "end": 39.42,
+   "line": "VO-08"
+  },
+  {
+   "text": "on",
+   "start": 39.46,
+   "end": 39.54,
+   "line": "VO-08"
+  },
+  {
+   "text": "itself.",
+   "start": 39.58,
+   "end": 40.06,
+   "line": "VO-08"
+  },
+  {
+   "text": "The",
+   "start": 40.2,
+   "end": 40.28,
+   "line": "VO-09"
+  },
+  {
+   "text": "most",
+   "start": 40.34,
+   "end": 40.52,
+   "line": "VO-09"
+  },
+  {
+   "text": "expensive",
+   "start": 40.56,
+   "end": 41.16,
+   "line": "VO-09"
+  },
+  {
+   "text": "thing",
+   "start": 41.22,
+   "end": 41.4,
+   "line": "VO-09"
+  },
+  {
+   "text": "in",
+   "start": 41.44,
+   "end": 41.5,
+   "line": "VO-09"
+  },
+  {
+   "text": "investing",
+   "start": 41.54,
+   "end": 42.14,
+   "line": "VO-09"
+  },
+  {
+   "text": "might",
+   "start": 42.32,
+   "end": 42.48,
+   "line": "VO-09"
+  },
+  {
+   "text": "not",
+   "start": 42.54,
+   "end": 42.68,
+   "line": "VO-09"
+  },
+  {
+   "text": "be",
+   "start": 42.72,
+   "end": 42.8,
+   "line": "VO-09"
+  },
+  {
+   "text": "a",
+   "start": 42.86,
+   "end": 42.92,
+   "line": "VO-09"
+  },
+  {
+   "text": "bad",
+   "start": 42.96,
+   "end": 43.14,
+   "line": "VO-09"
+  },
+  {
+   "text": "stock.",
+   "start": 43.26,
+   "end": 43.66,
+   "line": "VO-09"
+  },
+  {
+   "text": "It's",
+   "start": 43.8,
+   "end": 43.96,
+   "line": "VO-09"
+  },
+  {
+   "text": "waiting.",
+   "start": 44.1,
+   "end": 44.5,
+   "line": "VO-09"
+  },
+  {
+   "text": "What",
+   "start": 44.66,
+   "end": 44.84,
+   "line": "VO-10"
+  },
+  {
+   "text": "age",
+   "start": 44.94,
+   "end": 45.16,
+   "line": "VO-10"
+  },
+  {
+   "text": "did",
+   "start": 45.22,
+   "end": 45.34,
+   "line": "VO-10"
+  },
+  {
+   "text": "you",
+   "start": 45.38,
+   "end": 45.48,
+   "line": "VO-10"
+  },
+  {
+   "text": "start?",
+   "start": 45.56,
+   "end": 45.92,
+   "line": "VO-10"
+  }
+ ]
+}
