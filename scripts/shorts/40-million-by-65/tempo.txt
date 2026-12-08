@@ -1,0 +1,11 @@
+# Auto tempo: every line brought to about 195 words a minute.
+VO-01 1.100  # NARRATOR: 167 wpm as recorded (capped at 1.1)
+VO-02 1.100  # NARRATOR: 89 wpm as recorded (capped at 1.1)
+VO-03 1.100  # NARRATOR: 164 wpm as recorded (capped at 1.1)
+VO-04 1.100  # NARRATOR: 119 wpm as recorded (capped at 1.1)
+VO-05 1.100  # NARRATOR: 120 wpm as recorded (capped at 1.1)
+VO-06 1.100  # NARRATOR: 118 wpm as recorded (capped at 1.1)
+VO-07 1.100  # NARRATOR: 133 wpm as recorded (capped at 1.1)
+VO-08 1.100  # NARRATOR: 157 wpm as recorded (capped at 1.1)
+VO-09 1.100  # NARRATOR: 171 wpm as recorded (capped at 1.1)
+VO-10 1.000  # NARRATOR: 208 wpm as recorded
