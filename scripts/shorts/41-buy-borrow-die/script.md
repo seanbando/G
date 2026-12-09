@@ -1,20 +1,20 @@
 # Buy, Borrow, Die (REAL STORY lane) — FINAL (v1 steps + option B question and ending)
 
-Billionaires get millions in cash without selling a single share. It's called buy, borrow, die.
+Billionaires get millions without selling a single share. It's called buy, borrow, die.
 
-In 2018, Elon Musk paid zero dollars in federal income tax. Jeff Bezos paid zero in 2007 and 2011.
+In 2018, Elon Musk paid zero federal income tax. Jeff Bezos paid zero in 2007 and 2011.
 
 So why can't you do the same?
 
-Step one: buy. They hold stock that keeps going up, and a gain isn't taxed until you sell.
+Step one: buy. Their stock keeps going up, and gains aren't taxed until you sell.
 
-Step two: borrow. Instead of selling, they take loans against their shares. Larry Ellison has pledged 413 million Oracle shares to back personal loans.
+Step two: borrow. They take loans against their shares. Larry Ellison has pledged 413 million Oracle shares for personal loans.
 
-A loan isn't income, so there's no income tax on it. They pay interest, but that's often cheaper than the up to 23.8% tax on selling.
+Loans aren't income, so no income tax. The interest is often cheaper than the up to 23.8% tax on selling.
 
-Step three: die. Their heirs get the stock at its value on the day they die, and the tax on a lifetime of gains disappears.
+Step three: die. Heirs get the stock at that day's value, and a lifetime of gains is never taxed.
 
-That's why the rich don't sell. They borrow against stock, while your paycheck gets taxed before you ever see it.
+That's why the rich don't sell. Meanwhile, your paycheck gets taxed before you ever see it.
 
 ---
 Optional ending (your call): Send this to your friend who thinks billionaires live off a salary.
