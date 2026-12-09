@@ -1,0 +1,679 @@
+{
+"words": [
+{
+"text": "Billionaires",
+"start": 0.0,
+"end": 0.6
+},
+{
+"text": "get",
+"start": 0.6,
+"end": 0.84
+},
+{
+"text": "millions",
+"start": 0.84,
+"end": 1.32
+},
+{
+"text": "without",
+"start": 1.32,
+"end": 1.74
+},
+{
+"text": "selling",
+"start": 1.74,
+"end": 2.08
+},
+{
+"text": "a",
+"start": 2.08,
+"end": 2.26
+},
+{
+"text": "single",
+"start": 2.26,
+"end": 2.68
+},
+{
+"text": "share.",
+"start": 2.68,
+"end": 3.1
+},
+{
+"text": "It's",
+"start": 3.49,
+"end": 3.57
+},
+{
+"text": "called",
+"start": 3.57,
+"end": 3.81
+},
+{
+"text": "buy,",
+"start": 3.81,
+"end": 4.23
+},
+{
+"text": "borrow,",
+"start": 4.57,
+"end": 4.81
+},
+{
+"text": "die.",
+"start": 5.26,
+"end": 5.56
+},
+{
+"text": "In",
+"start": 5.86,
+"end": 5.92
+},
+{
+"text": "2018,",
+"start": 5.92,
+"end": 6.6
+},
+{
+"text": "Elon",
+"start": 7.12,
+"end": 7.28
+},
+{
+"text": "Musk",
+"start": 7.28,
+"end": 7.62
+},
+{
+"text": "paid",
+"start": 7.62,
+"end": 7.9
+},
+{
+"text": "zero",
+"start": 7.9,
+"end": 8.36
+},
+{
+"text": "federal",
+"start": 8.36,
+"end": 8.72
+},
+{
+"text": "income",
+"start": 8.72,
+"end": 9.1
+},
+{
+"text": "tax.",
+"start": 9.1,
+"end": 9.5
+},
+{
+"text": "Jeff",
+"start": 10.04,
+"end": 10.08
+},
+{
+"text": "Bezos",
+"start": 10.08,
+"end": 10.48
+},
+{
+"text": "paid",
+"start": 10.48,
+"end": 10.82
+},
+{
+"text": "zero",
+"start": 10.82,
+"end": 11.28
+},
+{
+"text": "in",
+"start": 11.28,
+"end": 11.48
+},
+{
+"text": "2007",
+"start": 11.48,
+"end": 12.16
+},
+{
+"text": "and",
+"start": 12.16,
+"end": 12.78
+},
+{
+"text": "2011.",
+"start": 12.78,
+"end": 13.34
+},
+{
+"text": "So",
+"start": 13.78,
+"end": 13.98
+},
+{
+"text": "why",
+"start": 13.98,
+"end": 14.38
+},
+{
+"text": "can't",
+"start": 14.38,
+"end": 14.64
+},
+{
+"text": "you",
+"start": 14.64,
+"end": 14.76
+},
+{
+"text": "do",
+"start": 14.76,
+"end": 14.9
+},
+{
+"text": "the",
+"start": 14.9,
+"end": 15.06
+},
+{
+"text": "same?",
+"start": 15.06,
+"end": 15.32
+},
+{
+"text": "Step",
+"start": 15.78,
+"end": 15.8
+},
+{
+"text": "1.",
+"start": 15.8,
+"end": 16.14
+},
+{
+"text": "Buy.",
+"start": 16.52,
+"end": 16.7
+},
+{
+"text": "Their",
+"start": 17.07,
+"end": 17.15
+},
+{
+"text": "stock",
+"start": 17.15,
+"end": 17.45
+},
+{
+"text": "keeps",
+"start": 17.45,
+"end": 17.67
+},
+{
+"text": "going",
+"start": 17.67,
+"end": 17.99
+},
+{
+"text": "up,",
+"start": 17.99,
+"end": 18.31
+},
+{
+"text": "and",
+"start": 18.57,
+"end": 18.75
+},
+{
+"text": "gains",
+"start": 18.75,
+"end": 19.05
+},
+{
+"text": "aren't",
+"start": 19.05,
+"end": 19.45
+},
+{
+"text": "taxed",
+"start": 19.45,
+"end": 19.77
+},
+{
+"text": "until",
+"start": 19.77,
+"end": 20.03
+},
+{
+"text": "you",
+"start": 20.03,
+"end": 20.21
+},
+{
+"text": "sell.",
+"start": 20.21,
+"end": 20.45
+},
+{
+"text": "Step",
+"start": 21.0,
+"end": 21.02
+},
+{
+"text": "2.",
+"start": 21.02,
+"end": 21.38
+},
+{
+"text": "Borrow.",
+"start": 21.82,
+"end": 21.96
+},
+{
+"text": "They",
+"start": 22.37,
+"end": 22.47
+},
+{
+"text": "take",
+"start": 22.47,
+"end": 22.71
+},
+{
+"text": "loans",
+"start": 22.71,
+"end": 23.03
+},
+{
+"text": "against",
+"start": 23.03,
+"end": 23.33
+},
+{
+"text": "their",
+"start": 23.33,
+"end": 23.61
+},
+{
+"text": "shares.",
+"start": 23.61,
+"end": 23.89
+},
+{
+"text": "Larry",
+"start": 23.89,
+"end": 24.58
+},
+{
+"text": "Ellison",
+"start": 24.58,
+"end": 24.98
+},
+{
+"text": "has",
+"start": 24.98,
+"end": 25.28
+},
+{
+"text": "pledged",
+"start": 25.28,
+"end": 25.56
+},
+{
+"text": "413",
+"start": 25.56,
+"end": 26.38
+},
+{
+"text": "million",
+"start": 26.38,
+"end": 27.22
+},
+{
+"text": "Oracle",
+"start": 27.22,
+"end": 27.72
+},
+{
+"text": "shares",
+"start": 27.72,
+"end": 28.0
+},
+{
+"text": "for",
+"start": 28.0,
+"end": 28.3
+},
+{
+"text": "personal",
+"start": 28.3,
+"end": 28.7
+},
+{
+"text": "loans.",
+"start": 28.7,
+"end": 29.1
+},
+{
+"text": "Loans",
+"start": 29.62,
+"end": 29.62
+},
+{
+"text": "aren't",
+"start": 29.62,
+"end": 29.92
+},
+{
+"text": "income,",
+"start": 29.92,
+"end": 30.26
+},
+{
+"text": "so",
+"start": 30.5,
+"end": 30.8
+},
+{
+"text": "no",
+"start": 30.8,
+"end": 31.16
+},
+{
+"text": "income",
+"start": 31.16,
+"end": 31.4
+},
+{
+"text": "tax.",
+"start": 31.4,
+"end": 31.68
+},
+{
+"text": "They",
+"start": 32.11,
+"end": 32.21
+},
+{
+"text": "pay",
+"start": 32.21,
+"end": 32.39
+},
+{
+"text": "interest",
+"start": 32.39,
+"end": 32.85
+},
+{
+"text": "instead",
+"start": 32.85,
+"end": 33.31
+},
+{
+"text": "of",
+"start": 33.31,
+"end": 33.63
+},
+{
+"text": "up",
+"start": 33.63,
+"end": 33.75
+},
+{
+"text": "to",
+"start": 33.75,
+"end": 33.91
+},
+{
+"text": "23",
+"start": 33.91,
+"end": 34.45
+},
+{
+"text": ".8",
+"start": 34.45,
+"end": 35.01
+},
+{
+"text": "%",
+"start": 35.01,
+"end": 35.31
+},
+{
+"text": "tax",
+"start": 35.31,
+"end": 35.63
+},
+{
+"text": "on",
+"start": 35.63,
+"end": 35.83
+},
+{
+"text": "the",
+"start": 35.83,
+"end": 35.97
+},
+{
+"text": "gain.",
+"start": 35.97,
+"end": 36.19
+},
+{
+"text": "Step",
+"start": 36.7,
+"end": 36.7
+},
+{
+"text": "3.",
+"start": 36.7,
+"end": 37.1
+},
+{
+"text": "Die.",
+"start": 37.3,
+"end": 37.72
+},
+{
+"text": "Airs",
+"start": 38.18,
+"end": 38.34
+},
+{
+"text": "get",
+"start": 38.34,
+"end": 38.42
+},
+{
+"text": "the",
+"start": 38.42,
+"end": 38.58
+},
+{
+"text": "stock",
+"start": 38.58,
+"end": 38.86
+},
+{
+"text": "at",
+"start": 38.86,
+"end": 39.08
+},
+{
+"text": "that",
+"start": 39.08,
+"end": 39.28
+},
+{
+"text": "day's",
+"start": 39.28,
+"end": 39.6
+},
+{
+"text": "value,",
+"start": 39.6,
+"end": 39.94
+},
+{
+"text": "and",
+"start": 40.14,
+"end": 40.32
+},
+{
+"text": "a",
+"start": 40.32,
+"end": 40.46
+},
+{
+"text": "lifetime",
+"start": 40.46,
+"end": 40.78
+},
+{
+"text": "of",
+"start": 40.78,
+"end": 41.06
+},
+{
+"text": "gains",
+"start": 41.06,
+"end": 41.34
+},
+{
+"text": "never",
+"start": 41.34,
+"end": 41.76
+},
+{
+"text": "gets",
+"start": 41.76,
+"end": 42.04
+},
+{
+"text": "hit",
+"start": 42.04,
+"end": 42.26
+},
+{
+"text": "with",
+"start": 42.26,
+"end": 42.44
+},
+{
+"text": "capital",
+"start": 42.44,
+"end": 42.72
+},
+{
+"text": "gains",
+"start": 42.72,
+"end": 43.02
+},
+{
+"text": "tax.",
+"start": 43.02,
+"end": 43.38
+},
+{
+"text": "That's",
+"start": 43.71,
+"end": 43.95
+},
+{
+"text": "why",
+"start": 43.95,
+"end": 44.07
+},
+{
+"text": "the",
+"start": 44.07,
+"end": 44.23
+},
+{
+"text": "rich",
+"start": 44.23,
+"end": 44.41
+},
+{
+"text": "don't",
+"start": 44.41,
+"end": 44.77
+},
+{
+"text": "always",
+"start": 44.77,
+"end": 45.05
+},
+{
+"text": "need",
+"start": 45.05,
+"end": 45.27
+},
+{
+"text": "to",
+"start": 45.27,
+"end": 45.45
+},
+{
+"text": "sell.",
+"start": 45.45,
+"end": 45.71
+},
+{
+"text": "Meanwhile,",
+"start": 45.71,
+"end": 46.35
+},
+{
+"text": "your",
+"start": 46.79,
+"end": 46.99
+},
+{
+"text": "paycheck",
+"start": 46.99,
+"end": 47.33
+},
+{
+"text": "gets",
+"start": 47.33,
+"end": 47.67
+},
+{
+"text": "taxed",
+"start": 47.67,
+"end": 48.03
+},
+{
+"text": "before",
+"start": 48.03,
+"end": 48.39
+},
+{
+"text": "you",
+"start": 48.39,
+"end": 48.63
+},
+{
+"text": "ever",
+"start": 48.63,
+"end": 48.91
+},
+{
+"text": "see",
+"start": 48.91,
+"end": 49.23
+},
+{
+"text": "it.",
+"start": 49.23,
+"end": 49.41
+}
+]
+}
