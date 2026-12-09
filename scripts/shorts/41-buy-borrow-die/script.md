@@ -10,11 +10,11 @@ Step one: buy. Their stock keeps going up, and gains aren't taxed until you sell
 
 Step two: borrow. They take loans against their shares. Larry Ellison has pledged 413 million Oracle shares for personal loans.
 
-Loans aren't income, so no income tax. The interest is often cheaper than the up to 23.8% tax on selling.
+Loans aren't income, so no income tax. They pay interest instead of up to 23.8% tax on the gain.
 
-Step three: die. Heirs get the stock at that day's value, and a lifetime of gains is never taxed.
+Step three: die. Heirs get the stock at that day's value, and a lifetime of gains never gets hit with capital gains tax.
 
-That's why the rich don't sell. Meanwhile, your paycheck gets taxed before you ever see it.
+That's why the rich don't always need to sell. Meanwhile, your paycheck gets taxed before you ever see it.
 
 ---
 Optional ending (your call): Send this to your friend who thinks billionaires live off a salary.

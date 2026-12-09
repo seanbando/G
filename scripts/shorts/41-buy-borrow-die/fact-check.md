@@ -16,3 +16,9 @@ Deliberately NOT said:
 - That Musk's or Bezos's $0 years came only from borrowing (losses and low salary also played a part), so the script says "pay so little", not "pay nothing", and doesn't claim a direct cause.
 - A dollar value for Ellison's pledge (it moves with the stock; about $56B at $137.10).
 - Exact interest rates (they vary), so it says "often cheaper".
+
+## GPT review (Dec 9 2026), applied to final script.md
+- Interest vs 23.8%: "often cheaper" compared yearly interest with a one-time tax on the gain; interest over years can exceed it. Now: "They pay interest instead of up to 23.8% tax on the gain." (23.8% = top federal long-term rate incl. NIIT; state tax can add more. IRS Topic 409: https://www.irs.gov/taxtopics/tc409)
+- "A lifetime of gains is never taxed" -> "never gets hit with capital gains tax" (basis resets; estate tax may still apply, on screen. IRS: https://www.irs.gov/faqs/interest-dividends-other-types-of-income/gifts-inheritances/gifts-inheritances)
+- "The rich don't sell" -> "don't always need to sell" (they do sell; e.g. Bezos's disclosed Amazon selling plan, https://www.sec.gov/Archives/edgar/data/1018724/000101872425000036/R17.htm)
+- Confirmed: Musk 2018 / Bezos 2007, 2011 $0 (ProPublica); Ellison 413M pledged (Oracle 2026 proxy, as of Sept 21 2026). Script does not claim borrowing caused the $0 years.
