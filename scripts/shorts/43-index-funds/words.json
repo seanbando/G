@@ -8,11 +8,11 @@
 {
 "text": "have",
 "start": 0.14,
-"end": 0.32
+"end": 0.34
 },
 {
 "text": "$1",
-"start": 0.32,
+"start": 0.34,
 "end": 0.66
 },
 {
@@ -68,11 +68,11 @@
 {
 "text": "best",
 "start": 3.4,
-"end": 3.7
+"end": 3.68
 },
 {
 "text": "this",
-"start": 3.7,
+"start": 3.68,
 "end": 3.94
 },
 {
@@ -188,11 +188,11 @@
 {
 "text": "of",
 "start": 10.18,
-"end": 10.38
+"end": 10.4
 },
 {
 "text": "every",
-"start": 10.38,
+"start": 10.4,
 "end": 10.74
 },
 {
@@ -212,7 +212,7 @@
 },
 {
 "text": "Some",
-"start": 12.12,
+"start": 12.14,
 "end": 12.34
 },
 {
@@ -222,7 +222,7 @@
 },
 {
 "text": "some",
-"start": 13.08,
+"start": 13.1,
 "end": 13.32
 },
 {
@@ -293,11 +293,11 @@
 {
 "text": "says",
 "start": 16.44,
-"end": 16.7
+"end": 16.68
 },
 {
 "text": "he",
-"start": 16.7,
+"start": 16.68,
 "end": 16.86
 },
 {
@@ -462,7 +462,7 @@
 },
 {
 "text": "That's",
-"start": 26.46,
+"start": 26.44,
 "end": 26.66
 },
 {
@@ -473,21 +473,21 @@
 {
 "text": "index",
 "start": 26.76,
-"end": 27.1
+"end": 27.12
 },
 {
 "text": "fund.",
-"start": 27.1,
+"start": 27.12,
 "end": 27.48
 },
 {
 "text": "Instead",
 "start": 27.48,
-"end": 27.9
+"end": 27.92
 },
 {
 "text": "of",
-"start": 27.9,
+"start": 27.92,
 "end": 28.2
 },
 {
@@ -543,11 +543,11 @@
 {
 "text": "America's",
 "start": 31.52,
-"end": 32.08
+"end": 32.14
 },
 {
 "text": "biggest",
-"start": 32.08,
+"start": 32.14,
 "end": 32.34
 },
 {
@@ -623,11 +623,11 @@
 {
 "text": "buy",
 "start": 36.8,
-"end": 37.0
+"end": 36.98
 },
 {
 "text": "in",
-"start": 37.0,
+"start": 36.98,
 "end": 37.12
 },
 {
@@ -638,122 +638,7 @@
 {
 "text": "app.",
 "start": 37.22,
-"end": 37.5
-},
-{
-"text": "The",
-"start": 37.78,
-"end": 37.86
-},
-{
-"text": "fee",
-"start": 37.86,
-"end": 38.0
-},
-{
-"text": "to",
-"start": 38.0,
-"end": 38.12
-},
-{
-"text": "hold",
-"start": 38.12,
-"end": 38.3
-},
-{
-"text": "it?",
-"start": 38.3,
-"end": 38.46
-},
-{
-"text": "As",
-"start": 38.66,
-"end": 38.78
-},
-{
-"text": "little",
-"start": 38.78,
-"end": 38.96
-},
-{
-"text": "as",
-"start": 38.96,
-"end": 39.2
-},
-{
-"text": "30",
-"start": 39.2,
-"end": 39.48
-},
-{
-"text": "cents",
-"start": 39.48,
-"end": 39.7
-},
-{
-"text": "a",
-"start": 39.7,
-"end": 39.9
-},
-{
-"text": "year",
-"start": 39.9,
-"end": 40.1
-},
-{
-"text": "for",
-"start": 40.1,
-"end": 40.36
-},
-{
-"text": "every",
-"start": 40.36,
-"end": 40.62
-},
-{
-"text": "$1",
-"start": 40.62,
-"end": 40.92
-},
-{
-"text": ",000",
-"start": 40.92,
-"end": 41.3
-},
-{
-"text": "you",
-"start": 41.3,
-"end": 41.66
-},
-{
-"text": "put",
-"start": 41.66,
-"end": 41.86
-},
-{
-"text": "in.",
-"start": 41.86,
-"end": 42.1
-},
-{
-"text": "Less",
-"start": 42.42,
-"end": 42.6
-},
-{
-"text": "than",
-"start": 42.6,
-"end": 42.82
-},
-{
-"text": "Jay's",
-"start": 42.82,
-"end": 43.12
-},
-{
-"text": "burger.",
-"start": 43.12,
-"end": 43.32
+"end": 37.44
 }
 ]
 }

@@ -12,6 +12,4 @@ Turns out, that guy usually loses. Last year, 8 out of 10 pros picking big stock
 
 That's an index fund. Instead of restaurants, you own a tiny piece of about 500 of America's biggest companies.
 
-And an ETF is that whole basket packed into one stock you can buy in your app. The fee to hold it? As little as 30 cents a year for every $1,000 you put in.
-
-Less than Jay's burger.
+And an ETF is that whole basket packed into one stock you can buy in your app.
