@@ -11,3 +11,4 @@
 
 Not said: that index funds can't lose money (on-screen note says they can); no return promises.
 - Dec 10 2026 rewrite: "Last year, 79% of the pros who pick big stocks for a living did worse than just owning everything" = SPIVA year-end 2025 (2025 is last year as of Dec 2026), active large-cap U.S. funds vs S&P 500. "ETF is that whole basket packed into one stock you can buy in your app" = simplification of an exchange-traded fund; fine for beginners.
+- Dec 10 2026: "8 out of 10 pros picking big stocks lost to Maya's plan" = SPIVA 2025, 79% of active large-cap funds trailed the S&P 500 (rounded to 8 in 10). "The fee to hold it? As little as 30 cents a year for every $1,000 you put in" = 0.03% expense ratio (yearly fee, separate from the money invested). "Less than Jay's burger": true for any burger.

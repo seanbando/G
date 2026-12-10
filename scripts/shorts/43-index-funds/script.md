@@ -8,11 +8,13 @@ Maya doesn't pick. She buys a tiny piece of every restaurant in town.
 
 Some close, some boom, and she still comes out ahead. Then a guy in a suit says he can beat her, for a fee.
 
-Turns out, that guy usually loses. Last year, 79% of the pros who pick big stocks for a living did worse than just owning everything. Maya's move has a name.
+Turns out, that guy usually loses. Last year, 8 out of 10 pros picking big stocks lost to Maya's plan. And her plan has a name.
 
 That's an index fund. Instead of restaurants, you own a tiny piece of about 500 of America's biggest companies.
 
-And an ETF is that whole basket packed into one stock you can buy in your app. Some charge just 30 cents a year for every $1,000.
+And an ETF is that whole basket packed into one stock you can buy in your app. The fee to hold it? As little as 30 cents a year for every $1,000 you put in.
+
+Less than Jay's burger.
 
 ---
 Caption / pinned comment (not spoken, rule 11): "Are you Jay or Maya?"
