@@ -24,3 +24,5 @@ Rules check: hook in ~3 s with a real event; juiciest fact (22.6% in one day) in
 - "The Dow, 30 giant U.S. companies": the Dow Jones Industrial Average tracks 30 large U.S. companies.
 - On-screen logos must be 1987 members: Coca-Cola, IBM and McDonald's (added 1985) were in the Dow in 1987. Apple (2015) and Disney (1991) were not.
 - Rehook lines ("confuses almost everyone", "looks like a crash and isn't", "same shape, opposite warning") make no factual claims.
+
+- Tariff pause: April 9 2025, S&P 500 +9.5% (spoken as "after Trump paused tariffs in 2025").

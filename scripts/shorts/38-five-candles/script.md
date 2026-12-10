@@ -1,4 +1,4 @@
-# 5 Candlesticks Every Beginner Should Know (beginner series lesson 4, ~125 words, ~45 s at your last pace)
+# 5 Candlesticks Every Beginner Should Know (beginner series lesson 4, ~155 words, ~52 s at your last pace)
 Corner tag the whole video: "LESSON 4". Caption starts "Lesson 4 of the beginner stock market series."
 
 Title: The Worst Day in Stock Market History Is a Candle. Here Are 5 You Need to Know
@@ -9,9 +9,9 @@ The Dow, 30 giant U.S. companies, fell 22.6% in a single day.
 
 And it's one of 5 candles every beginner should know. The last one confuses almost everyone.
 
-A big red body means it opened high and closed way lower.
+That crash is candle one, a big red: it opened high and closed way lower.
 
-Big green is the opposite, like the day the S&P 500 jumped 9.5% after the tariff pause.
+Big green is the opposite, like the day the S&P 500 jumped 9.5% after Trump paused tariffs in 2025.
 
 But the most useful one looks like a crash and isn't.
 
@@ -21,7 +21,7 @@ Long bottom wick, small body on top.
 
 Flip it upside down, and that's a shooting star: it spikes up, then falls back. Same shape, opposite warning.
 
-And if it opens and closes at almost the same price, that's a doji. Nobody won the day.
+And the one that confuses everyone: the doji. It opens and closes at almost the same price, so it's not bullish or bearish. Nobody won the day.
 
 ---
 
