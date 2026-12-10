@@ -33,3 +33,6 @@ Rules for every future script:
 
 ## Rule 10: rehook the middle (Dec 10 2026)
 Every 8-10 s, close a mini-question and open the next one, so the middle never rides on a single loop. The middle is where our explainers bleed (Stock Market reel: 70% at 5 s down to 33%). Example: 5 candles opens "the last one confuses almost everyone" at 6 s and pays it off at the doji.
+
+## Rule 11: end on the payoff (Dec 10 2026)
+The last spoken line is the payoff (the held-back answer). Nothing after it: no send line, no question, no "follow for more". Those go in the caption or a pinned comment. Delay the big answer, not the value: small payoffs every 5-8 s, the big answer last, then the loop.

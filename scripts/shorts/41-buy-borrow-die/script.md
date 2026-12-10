@@ -17,6 +17,6 @@ Step three: die. Heirs get the stock at that day's value, and a lifetime of gain
 That's why the rich don't always need to sell. Meanwhile, your paycheck gets taxed before you ever see it.
 
 ---
-Optional ending (your call): Send this to your friend who thinks billionaires live off a salary.
+Caption / pinned comment (not spoken, rule 11): Send this to your friend who thinks billionaires live off a salary.
 
 On-screen only (not spoken): "$0 FEDERAL INCOME TAX: MUSK 2018 / BEZOS 2007, 2011" | "413,000,000 SHARES PLEDGED" | step tags BUY / BORROW / DIE | small text at "die": "estate tax can still apply"
