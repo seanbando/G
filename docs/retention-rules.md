@@ -28,7 +28,7 @@ Rules for every future script:
 - Bull vs Bear (36 s, 10-second "challenge" hook): lost ~55% in the first ~5 s, then nearly flat (~40% -> ~25%). 18 likes, 1 comment, 1 share, 5 saves, 0 follows. Explainers earn saves without saying "save this".
 - Stock Market (31 s, Apple-share hook): ~70% still watching at 5 s (better hook), but a steady bleed through the definitions to ~33%. 35 likes, 0 comments, 2 shares, 2 saves, 0 follows.
 - Takeaways: a concrete real-name hook ("one share of Apple") beats an abstract belief-challenge hook; definitions back to back bleed viewers, so every 5-8 s needs a new visual payoff or a real number; 0 follows on both, so the series needs a visible LESSON tag + a reason to come back.
-9. Say what the video is about in the FIRST line (topic word in the first ~5 words + a promise: "Here's where / here's how it's graded"). Viewers must know the topic by ~2 s; the candlestick video didn't name its topic until 3-4 s. Then the juicy fact, then the held-back question.
+9. Say what the video is about in the FIRST line (topic word in the first ~5 words + a promise: "Here's where / here's how it's graded"). Viewers must know the topic by ~2 s; the candlestick video didn't name its topic until 3-4 s. Then the juicy fact, then the held-back question. EXCEPTION (Dec 10 2026, analogy videos): line 1 may instead drop the viewer into an everyday money situation they get instantly ("You give your mom $1,000 to keep safe"), with the real term revealed at the end. The test is the same: nobody is confused about what they're watching by ~2 s.
 
 
 ## Rule 10: rehook the middle (Dec 10 2026)
