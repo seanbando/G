@@ -5,9 +5,9 @@ Title: The Worst Day in Stock Market History Is a Candle. Here Are 5 You Need to
 
 This red candle is the worst day in U.S. stock market history.
 
-The Dow, 30 giant U.S. companies, opened high and closed 22.6% lower.
+It's one of 5 candles every beginner should know, and the last one confuses almost everyone.
 
-That's a big red candle, the first of 5 every beginner should know. The last one confuses almost everyone.
+A big red candle means it opened high and closed way lower. That day, stocks fell over 20%.
 
 Big green is the opposite, like the day the S&P 500 jumped 9.5% after Trump paused tariffs in 2025.
 
@@ -23,7 +23,7 @@ And the one that confuses everyone: the doji. It opens and closes at almost the 
 
 ---
 
-Frame 1 (already in motion): a giant red candle crashing down through a trading floor like a falling pillar, Jay diving out of the way, a "BLACK MONDAY, OCT 19, 1987" calendar page flying past (the date lives on screen, not in the VO). On "30 giant U.S. companies": Coca-Cola, IBM and McDonald's logos (all in the Dow in 1987) flash beside the candle.
+Frame 1 (already in motion): a giant red candle crashing down through a trading floor like a falling pillar, Jay diving out of the way, a "BLACK MONDAY, OCT 19, 1987" calendar page flying past (the date lives on screen, not in the VO).
 On screen during the list: a row of 5 empty candle slots that fill in one by one (1/5 ... 5/5), so viewers know how many are left.
 Last frame: the doji (a thin cross) fills the screen, then the cheat sheet of all 5 shapes flashes for the loop (visual only, nothing spoken).
 On-screen cheat sheet: BIG RED = opened high, closed low | BIG GREEN = opened low, closed high | HAMMER = long bottom wick | SHOOTING STAR = long top wick | DOJI = open about equals close.

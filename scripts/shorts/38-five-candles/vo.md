@@ -2,9 +2,9 @@
 
 This red candle is the worst day in U.S. stock market history.
 
-The Dow, 30 giant U.S. companies, opened high and closed 22.6% lower.
+It's one of 5 candles every beginner should know, and the last one confuses almost everyone.
 
-That's a big red candle, the first of 5 every beginner should know. The last one confuses almost everyone.
+A big red candle means it opened high and closed way lower. That day, stocks fell over 20%.
 
 Big green is the opposite, like the day the S&P 500 jumped 9.5% after Trump paused tariffs in 2025.
 

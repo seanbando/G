@@ -27,3 +27,4 @@ Rules check: hook in ~3 s with a real event; juiciest fact (22.6% in one day) in
 
 - Tariff pause: April 9 2025, S&P 500 +9.5% (spoken as "after Trump paused tariffs in 2025").
 - "Opened high and closed 22.6% lower" (Dec 10 2026 hook merge): on Oct 19 1987 the Dow opened essentially at the prior close (about 2,246.7) and closed at 1,738.74, so the open-to-close drop is about the same as the 22.6% close-to-close drop.
+- Dec 10 2026: Dow mention removed from the hook. Spoken now: "That day, stocks fell over 20%." True for both the Dow (-22.6%) and the S&P 500 (-20.5%) on Oct 19 1987. Logo flash removed.
