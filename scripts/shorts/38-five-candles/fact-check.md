@@ -18,3 +18,9 @@ Rules check: hook in ~3 s with a real event; juiciest fact (22.6% in one day) in
 ## 10-second fix
 - Spoken line is now "The Dow fell 22.6% in a single day" (fixes the old "stocks fell 22.6%", which is the Dow figure, not the S&P's ~20.5%).
 - Date moved on screen; added "one of 5 candles" line by ~8 s as the reason to keep watching.
+
+## Dec 10 2026 update (hook + rehooks)
+- "Worst day in U.S. stock market history": Black Monday, Oct 19 1987, is the largest one-day percentage drop for both the Dow (-22.6%) and the S&P 500 (-20.5%). The 22.6% is spoken as the Dow's figure.
+- "The Dow, 30 giant U.S. companies": the Dow Jones Industrial Average tracks 30 large U.S. companies.
+- On-screen logos must be 1987 members: Coca-Cola, IBM and McDonald's (added 1985) were in the Dow in 1987. Apple (2015) and Disney (1991) were not.
+- Rehook lines ("confuses almost everyone", "looks like a crash and isn't", "same shape, opposite warning") make no factual claims.

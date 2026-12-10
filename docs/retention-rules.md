@@ -29,3 +29,7 @@ Rules for every future script:
 - Stock Market (31 s, Apple-share hook): ~70% still watching at 5 s (better hook), but a steady bleed through the definitions to ~33%. 35 likes, 0 comments, 2 shares, 2 saves, 0 follows.
 - Takeaways: a concrete real-name hook ("one share of Apple") beats an abstract belief-challenge hook; definitions back to back bleed viewers, so every 5-8 s needs a new visual payoff or a real number; 0 follows on both, so the series needs a visible LESSON tag + a reason to come back.
 9. Say what the video is about in the FIRST line (topic word in the first ~5 words + a promise: "Here's where / here's how it's graded"). Viewers must know the topic by ~2 s; the candlestick video didn't name its topic until 3-4 s. Then the juicy fact, then the held-back question.
+
+
+## Rule 10: rehook the middle (Dec 10 2026)
+Every 8-10 s, close a mini-question and open the next one, so the middle never rides on a single loop. The middle is where our explainers bleed (Stock Market reel: 70% at 5 s down to 33%). Example: 5 candles opens "the last one confuses almost everyone" at 6 s and pays it off at the doji.
