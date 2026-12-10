@@ -6,11 +6,9 @@ Jay bets it all on the new burger spot. It closes in March.
 
 Maya doesn't pick. She buys a tiny piece of every restaurant in town.
 
-Some close, some boom, and the winners carry the losers.
+Some close, some boom, and she still comes out ahead. Then a guy in a suit says he can beat her, for a fee.
 
-Then a guy in a suit offers to pick the best ones for her, for a fee.
-
-In real life, that guy usually loses. Last year, 79% of the pros who pick big stocks for a living did worse than just owning everything.
+In real life, that guy usually loses. Last year, 79% of the pros who pick big stocks for a living did worse than just owning everything. Maya's move has a name.
 
 That's an index fund. Instead of restaurants, you own a tiny piece of about 500 of America's biggest companies.
 
