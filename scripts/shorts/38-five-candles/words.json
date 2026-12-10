@@ -1,0 +1,824 @@
+{
+"words": [
+{
+"text": "This",
+"start": 0.0,
+"end": 0.26
+},
+{
+"text": "red",
+"start": 0.26,
+"end": 0.54
+},
+{
+"text": "candle",
+"start": 0.54,
+"end": 0.92
+},
+{
+"text": "is",
+"start": 0.92,
+"end": 1.26
+},
+{
+"text": "the",
+"start": 1.26,
+"end": 1.5
+},
+{
+"text": "worst",
+"start": 1.5,
+"end": 1.84
+},
+{
+"text": "day",
+"start": 1.84,
+"end": 2.2
+},
+{
+"text": "in",
+"start": 2.2,
+"end": 2.48
+},
+{
+"text": "US",
+"start": 2.48,
+"end": 2.72
+},
+{
+"text": "stock",
+"start": 2.72,
+"end": 3.04
+},
+{
+"text": "market",
+"start": 3.04,
+"end": 3.36
+},
+{
+"text": "history.",
+"start": 3.36,
+"end": 3.92
+},
+{
+"text": "The",
+"start": 4.22,
+"end": 4.42
+},
+{
+"text": "Dow,",
+"start": 4.42,
+"end": 4.74
+},
+{
+"text": "30",
+"start": 5.3,
+"end": 5.56
+},
+{
+"text": "giant",
+"start": 5.56,
+"end": 6.04
+},
+{
+"text": "US",
+"start": 6.04,
+"end": 6.38
+},
+{
+"text": "companies,",
+"start": 6.38,
+"end": 6.88
+},
+{
+"text": "fell",
+"start": 7.32,
+"end": 7.5
+},
+{
+"text": "22",
+"start": 7.5,
+"end": 8.14
+},
+{
+"text": ".6",
+"start": 8.14,
+"end": 8.84
+},
+{
+"text": "%",
+"start": 8.84,
+"end": 9.22
+},
+{
+"text": "in",
+"start": 9.22,
+"end": 9.48
+},
+{
+"text": "a",
+"start": 9.48,
+"end": 9.66
+},
+{
+"text": "single",
+"start": 9.66,
+"end": 9.94
+},
+{
+"text": "day.",
+"start": 9.94,
+"end": 10.32
+},
+{
+"text": "And",
+"start": 10.54,
+"end": 10.62
+},
+{
+"text": "it's",
+"start": 10.62,
+"end": 10.82
+},
+{
+"text": "one",
+"start": 10.82,
+"end": 10.98
+},
+{
+"text": "of",
+"start": 10.98,
+"end": 11.12
+},
+{
+"text": "5",
+"start": 11.12,
+"end": 11.46
+},
+{
+"text": "candles",
+"start": 11.46,
+"end": 11.9
+},
+{
+"text": "every",
+"start": 11.9,
+"end": 12.38
+},
+{
+"text": "beginner",
+"start": 12.38,
+"end": 12.7
+},
+{
+"text": "should",
+"start": 12.7,
+"end": 12.98
+},
+{
+"text": "know.",
+"start": 12.98,
+"end": 13.28
+},
+{
+"text": "The",
+"start": 13.56,
+"end": 13.68
+},
+{
+"text": "last",
+"start": 13.68,
+"end": 13.92
+},
+{
+"text": "one",
+"start": 13.92,
+"end": 14.18
+},
+{
+"text": "confuses",
+"start": 14.18,
+"end": 14.72
+},
+{
+"text": "almost",
+"start": 14.72,
+"end": 15.1
+},
+{
+"text": "everyone.",
+"start": 15.1,
+"end": 15.78
+},
+{
+"text": "That",
+"start": 16.16,
+"end": 16.28
+},
+{
+"text": "crash",
+"start": 16.28,
+"end": 16.64
+},
+{
+"text": "is",
+"start": 16.64,
+"end": 16.98
+},
+{
+"text": "candle",
+"start": 16.98,
+"end": 17.24
+},
+{
+"text": "1,",
+"start": 17.24,
+"end": 17.66
+},
+{
+"text": "a",
+"start": 17.98,
+"end": 18.14
+},
+{
+"text": "big",
+"start": 18.14,
+"end": 18.42
+},
+{
+"text": "red.",
+"start": 18.42,
+"end": 18.76
+},
+{
+"text": "It",
+"start": 19.12,
+"end": 19.24
+},
+{
+"text": "opened",
+"start": 19.24,
+"end": 19.52
+},
+{
+"text": "high",
+"start": 19.52,
+"end": 19.88
+},
+{
+"text": "and",
+"start": 19.88,
+"end": 20.2
+},
+{
+"text": "closed",
+"start": 20.2,
+"end": 20.52
+},
+{
+"text": "way",
+"start": 20.52,
+"end": 20.94
+},
+{
+"text": "lower.",
+"start": 20.94,
+"end": 21.34
+},
+{
+"text": "Big",
+"start": 21.66,
+"end": 21.78
+},
+{
+"text": "green",
+"start": 21.78,
+"end": 22.08
+},
+{
+"text": "is",
+"start": 22.08,
+"end": 22.32
+},
+{
+"text": "the",
+"start": 22.32,
+"end": 22.5
+},
+{
+"text": "opposite.",
+"start": 22.5,
+"end": 22.84
+},
+{
+"text": "Like",
+"start": 23.26,
+"end": 23.4
+},
+{
+"text": "the",
+"start": 23.4,
+"end": 23.54
+},
+{
+"text": "day",
+"start": 23.54,
+"end": 23.72
+},
+{
+"text": "the",
+"start": 23.72,
+"end": 23.86
+},
+{
+"text": "S",
+"start": 23.86,
+"end": 24.08
+},
+{
+"text": "&P",
+"start": 24.08,
+"end": 24.4
+},
+{
+"text": "500",
+"start": 24.4,
+"end": 24.9
+},
+{
+"text": "jumped",
+"start": 24.9,
+"end": 25.4
+},
+{
+"text": "9",
+"start": 25.4,
+"end": 25.82
+},
+{
+"text": ".5",
+"start": 25.82,
+"end": 26.42
+},
+{
+"text": "%",
+"start": 26.42,
+"end": 26.8
+},
+{
+"text": "after",
+"start": 26.8,
+"end": 27.4
+},
+{
+"text": "Trump",
+"start": 27.4,
+"end": 27.68
+},
+{
+"text": "paused",
+"start": 27.68,
+"end": 28.0
+},
+{
+"text": "tariffs",
+"start": 28.0,
+"end": 28.4
+},
+{
+"text": "in",
+"start": 28.4,
+"end": 28.64
+},
+{
+"text": "2025.",
+"start": 28.64,
+"end": 29.22
+},
+{
+"text": "But",
+"start": 29.58,
+"end": 29.88
+},
+{
+"text": "the",
+"start": 29.88,
+"end": 30.04
+},
+{
+"text": "most",
+"start": 30.04,
+"end": 30.28
+},
+{
+"text": "useful",
+"start": 30.28,
+"end": 30.72
+},
+{
+"text": "one",
+"start": 30.72,
+"end": 31.12
+},
+{
+"text": "looks",
+"start": 31.12,
+"end": 31.46
+},
+{
+"text": "like",
+"start": 31.46,
+"end": 31.68
+},
+{
+"text": "a",
+"start": 31.68,
+"end": 31.9
+},
+{
+"text": "crash",
+"start": 31.9,
+"end": 32.26
+},
+{
+"text": "and",
+"start": 32.26,
+"end": 32.62
+},
+{
+"text": "isn't.",
+"start": 32.62,
+"end": 33.16
+},
+{
+"text": "The",
+"start": 33.42,
+"end": 33.42
+},
+{
+"text": "hammer.",
+"start": 33.42,
+"end": 33.74
+},
+{
+"text": "In",
+"start": 34.18,
+"end": 34.2
+},
+{
+"text": "the",
+"start": 34.2,
+"end": 34.34
+},
+{
+"text": "2010",
+"start": 34.34,
+"end": 34.82
+},
+{
+"text": "flash",
+"start": 34.82,
+"end": 35.2
+},
+{
+"text": "crash,",
+"start": 35.2,
+"end": 35.7
+},
+{
+"text": "the",
+"start": 36.04,
+"end": 36.12
+},
+{
+"text": "Dow",
+"start": 36.12,
+"end": 36.34
+},
+{
+"text": "dropped",
+"start": 36.34,
+"end": 36.72
+},
+{
+"text": "almost",
+"start": 36.72,
+"end": 37.06
+},
+{
+"text": "1000",
+"start": 37.06,
+"end": 37.82
+},
+{
+"text": "points",
+"start": 37.82,
+"end": 38.3
+},
+{
+"text": "in",
+"start": 38.3,
+"end": 38.58
+},
+{
+"text": "minutes.",
+"start": 38.58,
+"end": 38.98
+},
+{
+"text": "Then",
+"start": 39.38,
+"end": 39.56
+},
+{
+"text": "most",
+"start": 39.56,
+"end": 39.76
+},
+{
+"text": "of",
+"start": 39.76,
+"end": 39.94
+},
+{
+"text": "it",
+"start": 39.94,
+"end": 40.08
+},
+{
+"text": "came",
+"start": 40.08,
+"end": 40.24
+},
+{
+"text": "back.",
+"start": 40.24,
+"end": 40.6
+},
+{
+"text": "Long",
+"start": 40.82,
+"end": 41.0
+},
+{
+"text": "bottom",
+"start": 41.0,
+"end": 41.32
+},
+{
+"text": "wick,",
+"start": 41.32,
+"end": 41.74
+},
+{
+"text": "small",
+"start": 42.12,
+"end": 42.34
+},
+{
+"text": "body",
+"start": 42.34,
+"end": 42.64
+},
+{
+"text": "on",
+"start": 42.64,
+"end": 42.84
+},
+{
+"text": "top.",
+"start": 42.84,
+"end": 43.1
+},
+{
+"text": "Flip",
+"start": 43.36,
+"end": 43.52
+},
+{
+"text": "it",
+"start": 43.52,
+"end": 43.66
+},
+{
+"text": "upside",
+"start": 43.66,
+"end": 43.94
+},
+{
+"text": "down",
+"start": 43.94,
+"end": 44.38
+},
+{
+"text": "and",
+"start": 44.38,
+"end": 44.76
+},
+{
+"text": "that's",
+"start": 44.76,
+"end": 45.04
+},
+{
+"text": "a",
+"start": 45.04,
+"end": 45.14
+},
+{
+"text": "shooting",
+"start": 45.14,
+"end": 45.4
+},
+{
+"text": "star.",
+"start": 45.4,
+"end": 45.82
+},
+{
+"text": "It",
+"start": 46.14,
+"end": 46.26
+},
+{
+"text": "spikes",
+"start": 46.26,
+"end": 46.56
+},
+{
+"text": "up,",
+"start": 46.56,
+"end": 46.92
+},
+{
+"text": "then",
+"start": 47.2,
+"end": 47.38
+},
+{
+"text": "falls",
+"start": 47.38,
+"end": 47.66
+},
+{
+"text": "back.",
+"start": 47.66,
+"end": 48.06
+},
+{
+"text": "Same",
+"start": 48.5,
+"end": 48.64
+},
+{
+"text": "shape,",
+"start": 48.64,
+"end": 49.04
+},
+{
+"text": "opposite",
+"start": 49.4,
+"end": 49.58
+},
+{
+"text": "warning.",
+"start": 49.58,
+"end": 50.1
+},
+{
+"text": "And",
+"start": 50.4,
+"end": 50.54
+},
+{
+"text": "the",
+"start": 50.54,
+"end": 50.68
+},
+{
+"text": "one",
+"start": 50.68,
+"end": 50.86
+},
+{
+"text": "that",
+"start": 50.86,
+"end": 51.06
+},
+{
+"text": "confuses",
+"start": 51.06,
+"end": 51.58
+},
+{
+"text": "everyone.",
+"start": 51.58,
+"end": 52.22
+},
+{
+"text": "The",
+"start": 52.46,
+"end": 52.66
+},
+{
+"text": "doji.",
+"start": 52.66,
+"end": 53.06
+},
+{
+"text": "It",
+"start": 53.4,
+"end": 53.52
+},
+{
+"text": "opens",
+"start": 53.52,
+"end": 53.92
+},
+{
+"text": "and",
+"start": 53.92,
+"end": 54.2
+},
+{
+"text": "closes",
+"start": 54.2,
+"end": 54.54
+},
+{
+"text": "at",
+"start": 54.54,
+"end": 54.86
+},
+{
+"text": "almost",
+"start": 54.86,
+"end": 55.24
+},
+{
+"text": "the",
+"start": 55.24,
+"end": 55.48
+},
+{
+"text": "same",
+"start": 55.48,
+"end": 55.68
+},
+{
+"text": "price.",
+"start": 55.68,
+"end": 56.04
+},
+{
+"text": "So",
+"start": 56.38,
+"end": 56.58
+},
+{
+"text": "it's",
+"start": 56.58,
+"end": 56.76
+},
+{
+"text": "not",
+"start": 56.76,
+"end": 56.92
+},
+{
+"text": "bullish",
+"start": 56.92,
+"end": 57.3
+},
+{
+"text": "or",
+"start": 57.3,
+"end": 57.72
+},
+{
+"text": "bearish.",
+"start": 57.72,
+"end": 58.24
+},
+{
+"text": "Nobody",
+"start": 58.24,
+"end": 58.88
+},
+{
+"text": "won",
+"start": 58.88,
+"end": 59.22
+},
+{
+"text": "the",
+"start": 59.22,
+"end": 59.38
+},
+{
+"text": "day.",
+"start": 59.38,
+"end": 59.58
+}
+]
+}
