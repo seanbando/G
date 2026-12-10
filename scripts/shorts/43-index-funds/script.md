@@ -10,11 +10,11 @@ Some close, some boom, and the winners carry the losers.
 
 Then a guy in a suit offers to pick the best ones for her, for a fee.
 
-In real life, 79% of pro fund managers picking big U.S. stocks did worse than just owning the whole market in 2025.
+In real life, that guy usually loses. Last year, 79% of the pros who pick big stocks for a living did worse than just owning everything.
 
 That's an index fund. Instead of restaurants, you own a tiny piece of about 500 of America's biggest companies.
 
-Buy it as an ETF, and it trades like one stock. Some charge just 30 cents a year for every $1,000.
+And an ETF is that whole basket packed into one stock you can buy in your app. Some charge just 30 cents a year for every $1,000.
 
 ---
 Caption / pinned comment (not spoken, rule 11): "Are you Jay or Maya?"
