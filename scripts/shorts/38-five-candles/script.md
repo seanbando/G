@@ -1,15 +1,13 @@
-# 5 Candlesticks Every Beginner Should Know (beginner series lesson 4, ~155 words, ~52 s at your last pace)
+# 5 Candlesticks Every Beginner Should Know (beginner series lesson 4, ~150 words, ~52 s fast at your last pace)
 Corner tag the whole video: "LESSON 4". Caption starts "Lesson 4 of the beginner stock market series."
 
 Title: The Worst Day in Stock Market History Is a Candle. Here Are 5 You Need to Know
 
 This red candle is the worst day in U.S. stock market history.
 
-The Dow, 30 giant U.S. companies, fell 22.6% in a single day.
+The Dow, 30 giant U.S. companies, opened high and closed 22.6% lower.
 
-And it's one of 5 candles every beginner should know. The last one confuses almost everyone.
-
-That crash is candle one, a big red: it opened high and closed way lower.
+That's a big red candle, the first of 5 every beginner should know. The last one confuses almost everyone.
 
 Big green is the opposite, like the day the S&P 500 jumped 9.5% after Trump paused tariffs in 2025.
 

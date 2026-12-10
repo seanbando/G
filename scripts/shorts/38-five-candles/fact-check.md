@@ -26,3 +26,4 @@ Rules check: hook in ~3 s with a real event; juiciest fact (22.6% in one day) in
 - Rehook lines ("confuses almost everyone", "looks like a crash and isn't", "same shape, opposite warning") make no factual claims.
 
 - Tariff pause: April 9 2025, S&P 500 +9.5% (spoken as "after Trump paused tariffs in 2025").
+- "Opened high and closed 22.6% lower" (Dec 10 2026 hook merge): on Oct 19 1987 the Dow opened essentially at the prior close (about 2,246.7) and closed at 1,738.74, so the open-to-close drop is about the same as the 22.6% close-to-close drop.

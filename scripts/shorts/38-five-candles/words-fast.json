@@ -18,11 +18,11 @@
 {
 "text": "is",
 "start": 0.84,
-"end": 1.16
+"end": 1.14
 },
 {
 "text": "the",
-"start": 1.16,
+"start": 1.14,
 "end": 1.36
 },
 {
@@ -62,763 +62,703 @@
 },
 {
 "text": "The",
-"start": 3.88,
+"start": 3.96,
 "end": 4.02
 },
 {
 "text": "Dow,",
 "start": 4.02,
-"end": 4.34
+"end": 4.32
 },
 {
 "text": "30",
-"start": 4.88,
-"end": 5.1
+"start": 4.86,
+"end": 5.06
 },
 {
 "text": "giant",
-"start": 5.1,
-"end": 5.52
+"start": 5.06,
+"end": 5.48
 },
 {
 "text": "US",
-"start": 5.52,
-"end": 5.82
+"start": 5.48,
+"end": 5.78
 },
 {
-"text": "companies,",
-"start": 5.82,
-"end": 6.3
-},
-{
-"text": "fell",
-"start": 6.68,
-"end": 6.88
-},
-{
-"text": "22",
-"start": 6.88,
-"end": 7.44
-},
-{
-"text": ".6",
-"start": 7.44,
-"end": 8.06
-},
-{
-"text": "%",
-"start": 8.06,
-"end": 8.44
-},
-{
-"text": "in",
-"start": 8.44,
-"end": 8.64
-},
-{
-"text": "a",
-"start": 8.64,
-"end": 8.82
-},
-{
-"text": "single",
-"start": 8.82,
-"end": 9.08
-},
-{
-"text": "day.",
-"start": 9.08,
-"end": 9.42
-},
-{
-"text": "And",
-"start": 9.62,
-"end": 9.7
-},
-{
-"text": "it's",
-"start": 9.7,
-"end": 9.88
-},
-{
-"text": "one",
-"start": 9.88,
-"end": 10.02
-},
-{
-"text": "of",
-"start": 10.02,
-"end": 10.2
-},
-{
-"text": "five",
-"start": 10.2,
-"end": 10.46
-},
-{
-"text": "candles",
-"start": 10.46,
-"end": 10.86
-},
-{
-"text": "every",
-"start": 10.86,
-"end": 11.3
-},
-{
-"text": "beginner",
-"start": 11.3,
-"end": 11.6
-},
-{
-"text": "should",
-"start": 11.6,
-"end": 11.86
-},
-{
-"text": "know.",
-"start": 11.86,
-"end": 12.12
-},
-{
-"text": "The",
-"start": 12.38,
-"end": 12.5
-},
-{
-"text": "last",
-"start": 12.5,
-"end": 12.74
-},
-{
-"text": "one",
-"start": 12.74,
-"end": 12.98
-},
-{
-"text": "confuses",
-"start": 12.98,
-"end": 13.46
-},
-{
-"text": "almost",
-"start": 13.46,
-"end": 13.8
-},
-{
-"text": "everyone.",
-"start": 13.8,
-"end": 14.44
-},
-{
-"text": "That",
-"start": 14.88,
-"end": 14.88
-},
-{
-"text": "crash",
-"start": 14.88,
-"end": 15.22
-},
-{
-"text": "is",
-"start": 15.22,
-"end": 15.52
-},
-{
-"text": "candle",
-"start": 15.52,
-"end": 15.78
-},
-{
-"text": "one,",
-"start": 15.78,
-"end": 16.14
-},
-{
-"text": "a",
-"start": 16.48,
-"end": 16.6
-},
-{
-"text": "big",
-"start": 16.6,
-"end": 16.88
-},
-{
-"text": "red.",
-"start": 16.88,
-"end": 17.18
-},
-{
-"text": "It",
-"start": 17.56,
-"end": 17.62
+"text": "companies",
+"start": 5.78,
+"end": 6.24
 },
 {
 "text": "opened",
-"start": 17.62,
-"end": 17.88
+"start": 6.24,
+"end": 6.9
 },
 {
 "text": "high",
-"start": 17.88,
-"end": 18.22
+"start": 6.9,
+"end": 7.24
 },
 {
 "text": "and",
-"start": 18.22,
-"end": 18.52
+"start": 7.24,
+"end": 7.48
 },
 {
 "text": "closed",
-"start": 18.52,
-"end": 18.8
+"start": 7.48,
+"end": 7.74
 },
 {
-"text": "way",
-"start": 18.8,
-"end": 19.18
+"text": "22",
+"start": 7.74,
+"end": 8.32
+},
+{
+"text": ".6",
+"start": 8.32,
+"end": 8.92
+},
+{
+"text": "%",
+"start": 8.92,
+"end": 9.28
 },
 {
 "text": "lower.",
-"start": 19.18,
-"end": 19.54
+"start": 9.28,
+"end": 9.62
 },
 {
-"text": "Big",
-"start": 19.84,
-"end": 19.94
+"text": "That's",
+"start": 9.9,
+"end": 10.12
 },
 {
-"text": "green",
-"start": 19.94,
-"end": 20.22
+"text": "a",
+"start": 10.12,
+"end": 10.3
 },
 {
-"text": "is",
-"start": 20.22,
-"end": 20.44
+"text": "big",
+"start": 10.3,
+"end": 10.5
+},
+{
+"text": "red",
+"start": 10.5,
+"end": 10.78
+},
+{
+"text": "candle,",
+"start": 10.78,
+"end": 11.18
 },
 {
 "text": "the",
-"start": 20.44,
-"end": 20.62
+"start": 11.48,
+"end": 11.6
+},
+{
+"text": "first",
+"start": 11.6,
+"end": 11.82
+},
+{
+"text": "of",
+"start": 11.82,
+"end": 12.0
+},
+{
+"text": "5",
+"start": 12.0,
+"end": 12.34
+},
+{
+"text": "every",
+"start": 12.34,
+"end": 12.74
+},
+{
+"text": "beginner",
+"start": 12.74,
+"end": 13.0
+},
+{
+"text": "should",
+"start": 13.0,
+"end": 13.26
+},
+{
+"text": "know.",
+"start": 13.26,
+"end": 13.52
+},
+{
+"text": "The",
+"start": 13.78,
+"end": 13.88
+},
+{
+"text": "last",
+"start": 13.88,
+"end": 14.1
+},
+{
+"text": "one",
+"start": 14.1,
+"end": 14.36
+},
+{
+"text": "confuses",
+"start": 14.36,
+"end": 14.9
+},
+{
+"text": "almost",
+"start": 14.9,
+"end": 15.28
+},
+{
+"text": "everyone.",
+"start": 15.28,
+"end": 15.94
+},
+{
+"text": "Big",
+"start": 16.32,
+"end": 16.38
+},
+{
+"text": "green",
+"start": 16.38,
+"end": 16.66
+},
+{
+"text": "is",
+"start": 16.66,
+"end": 16.88
+},
+{
+"text": "the",
+"start": 16.88,
+"end": 17.06
 },
 {
 "text": "opposite,",
+"start": 17.06,
+"end": 17.42
+},
+{
+"text": "like",
+"start": 17.7,
+"end": 17.84
+},
+{
+"text": "the",
+"start": 17.84,
+"end": 18.0
+},
+{
+"text": "day",
+"start": 18.0,
+"end": 18.14
+},
+{
+"text": "the",
+"start": 18.14,
+"end": 18.3
+},
+{
+"text": "S",
+"start": 18.3,
+"end": 18.5
+},
+{
+"text": "&P",
+"start": 18.5,
+"end": 18.8
+},
+{
+"text": "500",
+"start": 18.8,
+"end": 19.22
+},
+{
+"text": "jumped",
+"start": 19.22,
+"end": 19.7
+},
+{
+"text": "9",
+"start": 19.7,
+"end": 20.08
+},
+{
+"text": ".5",
+"start": 20.08,
+"end": 20.62
+},
+{
+"text": "%",
 "start": 20.62,
 "end": 20.98
 },
 {
-"text": "like",
-"start": 21.26,
-"end": 21.42
-},
-{
-"text": "the",
-"start": 21.42,
-"end": 21.56
-},
-{
-"text": "day",
-"start": 21.56,
-"end": 21.72
-},
-{
-"text": "the",
-"start": 21.72,
-"end": 21.86
-},
-{
-"text": "S",
-"start": 21.86,
-"end": 22.06
-},
-{
-"text": "&P",
-"start": 22.06,
-"end": 22.34
-},
-{
-"text": "500",
-"start": 22.34,
-"end": 22.8
-},
-{
-"text": "jumped",
-"start": 22.8,
-"end": 23.28
-},
-{
-"text": "9",
-"start": 23.28,
-"end": 23.64
-},
-{
-"text": ".5",
-"start": 23.64,
-"end": 24.18
-},
-{
-"text": "%",
-"start": 24.18,
-"end": 24.56
-},
-{
 "text": "after",
-"start": 24.56,
-"end": 25.06
+"start": 20.98,
+"end": 21.5
 },
 {
 "text": "Trump",
-"start": 25.06,
-"end": 25.32
+"start": 21.5,
+"end": 21.76
 },
 {
 "text": "paused",
-"start": 25.32,
-"end": 25.6
+"start": 21.76,
+"end": 22.06
 },
 {
 "text": "tariffs",
-"start": 25.6,
-"end": 25.98
+"start": 22.06,
+"end": 22.42
 },
 {
 "text": "in",
-"start": 25.98,
-"end": 26.18
+"start": 22.42,
+"end": 22.62
 },
 {
 "text": "2025.",
-"start": 26.18,
-"end": 26.78
+"start": 22.62,
+"end": 23.18
 },
 {
 "text": "But",
-"start": 27.06,
-"end": 27.32
+"start": 23.62,
+"end": 23.78
 },
 {
 "text": "the",
-"start": 27.32,
-"end": 27.5
+"start": 23.78,
+"end": 23.94
 },
 {
 "text": "most",
-"start": 27.5,
-"end": 27.74
+"start": 23.94,
+"end": 24.14
 },
 {
 "text": "useful",
-"start": 27.74,
-"end": 28.16
+"start": 24.14,
+"end": 24.62
 },
 {
 "text": "one",
-"start": 28.16,
-"end": 28.54
+"start": 24.62,
+"end": 24.98
 },
 {
 "text": "looks",
-"start": 28.54,
-"end": 28.9
+"start": 24.98,
+"end": 25.34
 },
 {
 "text": "like",
-"start": 28.9,
-"end": 29.12
+"start": 25.34,
+"end": 25.54
 },
 {
 "text": "a",
-"start": 29.12,
-"end": 29.28
+"start": 25.54,
+"end": 25.7
 },
 {
 "text": "crash",
-"start": 29.28,
-"end": 29.64
+"start": 25.7,
+"end": 26.08
 },
 {
 "text": "and",
-"start": 29.64,
-"end": 30.02
+"start": 26.08,
+"end": 26.48
 },
 {
 "text": "isn't.",
-"start": 30.02,
-"end": 30.58
+"start": 26.48,
+"end": 27.0
 },
 {
 "text": "The",
-"start": 30.82,
-"end": 30.84
+"start": 27.0,
+"end": 27.28
 },
 {
-"text": "hammer.",
-"start": 30.84,
-"end": 31.1
-},
-{
-"text": "In",
-"start": 31.46,
-"end": 31.56
-},
-{
-"text": "the",
-"start": 31.56,
-"end": 31.68
-},
-{
-"text": "2010",
-"start": 31.68,
-"end": 32.12
-},
-{
-"text": "flash",
-"start": 32.12,
-"end": 32.46
-},
-{
-"text": "crash,",
-"start": 32.46,
-"end": 32.92
-},
-{
-"text": "the",
-"start": 33.22,
-"end": 33.3
-},
-{
-"text": "Dow",
-"start": 33.3,
-"end": 33.48
-},
-{
-"text": "dropped",
-"start": 33.48,
-"end": 33.84
-},
-{
-"text": "almost",
-"start": 33.84,
-"end": 34.16
-},
-{
-"text": "1000",
-"start": 34.16,
-"end": 34.84
-},
-{
-"text": "points",
-"start": 34.84,
-"end": 35.26
+"text": "hammer,",
+"start": 27.28,
+"end": 27.58
 },
 {
 "text": "in",
-"start": 35.26,
-"end": 35.54
-},
-{
-"text": "minutes.",
-"start": 35.54,
-"end": 35.9
-},
-{
-"text": "Then",
-"start": 36.28,
-"end": 36.46
-},
-{
-"text": "most",
-"start": 36.46,
-"end": 36.64
-},
-{
-"text": "of",
-"start": 36.64,
-"end": 36.82
-},
-{
-"text": "it",
-"start": 36.82,
-"end": 36.94
-},
-{
-"text": "came",
-"start": 36.94,
-"end": 37.08
-},
-{
-"text": "back.",
-"start": 37.08,
-"end": 37.4
-},
-{
-"text": "Long",
-"start": 37.62,
-"end": 37.76
-},
-{
-"text": "bottom",
-"start": 37.76,
-"end": 38.08
-},
-{
-"text": "wick,",
-"start": 38.08,
-"end": 38.42
-},
-{
-"text": "small",
-"start": 38.8,
-"end": 38.98
-},
-{
-"text": "body",
-"start": 38.98,
-"end": 39.26
-},
-{
-"text": "on",
-"start": 39.26,
-"end": 39.46
-},
-{
-"text": "top.",
-"start": 39.46,
-"end": 39.68
-},
-{
-"text": "Flip",
-"start": 39.92,
-"end": 40.08
-},
-{
-"text": "it",
-"start": 40.08,
-"end": 40.22
-},
-{
-"text": "upside",
-"start": 40.22,
-"end": 40.48
-},
-{
-"text": "down,",
-"start": 40.48,
-"end": 40.86
-},
-{
-"text": "and",
-"start": 41.08,
-"end": 41.22
-},
-{
-"text": "that's",
-"start": 41.22,
-"end": 41.46
-},
-{
-"text": "a",
-"start": 41.46,
-"end": 41.56
-},
-{
-"text": "shooting",
-"start": 41.56,
-"end": 41.78
-},
-{
-"text": "star.",
-"start": 41.78,
-"end": 42.16
-},
-{
-"text": "It",
-"start": 42.46,
-"end": 42.58
-},
-{
-"text": "spikes",
-"start": 42.58,
-"end": 42.86
-},
-{
-"text": "up,",
-"start": 42.86,
-"end": 43.2
-},
-{
-"text": "then",
-"start": 43.38,
-"end": 43.6
-},
-{
-"text": "falls",
-"start": 43.6,
-"end": 43.86
-},
-{
-"text": "back.",
-"start": 43.86,
-"end": 44.22
-},
-{
-"text": "Same",
-"start": 44.66,
-"end": 44.78
-},
-{
-"text": "shape,",
-"start": 44.78,
-"end": 45.12
-},
-{
-"text": "opposite",
-"start": 45.6,
-"end": 45.66
-},
-{
-"text": "warning.",
-"start": 45.66,
-"end": 46.12
-},
-{
-"text": "And",
-"start": 46.4,
-"end": 46.54
+"start": 27.86,
+"end": 27.98
 },
 {
 "text": "the",
-"start": 46.54,
-"end": 46.66
+"start": 27.98,
+"end": 28.12
 },
 {
-"text": "one",
-"start": 46.66,
-"end": 46.82
+"text": "2010",
+"start": 28.12,
+"end": 28.56
 },
 {
-"text": "that",
-"start": 46.82,
-"end": 47.0
+"text": "flash",
+"start": 28.56,
+"end": 28.9
 },
 {
-"text": "confuses",
-"start": 47.0,
-"end": 47.46
+"text": "crash,",
+"start": 28.9,
+"end": 29.36
 },
 {
-"text": "everyone.",
-"start": 47.46,
-"end": 48.06
+"text": "the",
+"start": 29.68,
+"end": 29.74
 },
 {
-"text": "The",
-"start": 48.32,
-"end": 48.5
+"text": "Dow",
+"start": 29.74,
+"end": 29.92
 },
 {
-"text": "doji.",
-"start": 48.5,
-"end": 48.86
-},
-{
-"text": "It",
-"start": 49.18,
-"end": 49.28
-},
-{
-"text": "opens",
-"start": 49.28,
-"end": 49.66
-},
-{
-"text": "and",
-"start": 49.66,
-"end": 49.9
-},
-{
-"text": "closes",
-"start": 49.9,
-"end": 50.22
-},
-{
-"text": "at",
-"start": 50.22,
-"end": 50.5
+"text": "dropped",
+"start": 29.92,
+"end": 30.28
 },
 {
 "text": "almost",
-"start": 50.5,
-"end": 50.84
+"start": 30.28,
+"end": 30.6
+},
+{
+"text": "1000",
+"start": 30.6,
+"end": 31.26
+},
+{
+"text": "points",
+"start": 31.26,
+"end": 31.72
+},
+{
+"text": "in",
+"start": 31.72,
+"end": 31.98
+},
+{
+"text": "minutes,",
+"start": 31.98,
+"end": 32.38
+},
+{
+"text": "then",
+"start": 32.68,
+"end": 32.9
+},
+{
+"text": "most",
+"start": 32.9,
+"end": 33.08
+},
+{
+"text": "of",
+"start": 33.08,
+"end": 33.24
+},
+{
+"text": "it",
+"start": 33.24,
+"end": 33.38
+},
+{
+"text": "came",
+"start": 33.38,
+"end": 33.52
+},
+{
+"text": "back.",
+"start": 33.52,
+"end": 33.84
+},
+{
+"text": "Long",
+"start": 34.08,
+"end": 34.2
+},
+{
+"text": "bottom",
+"start": 34.2,
+"end": 34.5
+},
+{
+"text": "wick,",
+"start": 34.5,
+"end": 34.88
+},
+{
+"text": "small",
+"start": 35.18,
+"end": 35.42
+},
+{
+"text": "body",
+"start": 35.42,
+"end": 35.7
+},
+{
+"text": "on",
+"start": 35.7,
+"end": 35.88
+},
+{
+"text": "top.",
+"start": 35.88,
+"end": 36.12
+},
+{
+"text": "Flip",
+"start": 36.38,
+"end": 36.52
+},
+{
+"text": "it",
+"start": 36.52,
+"end": 36.64
+},
+{
+"text": "upside",
+"start": 36.64,
+"end": 36.92
+},
+{
+"text": "down",
+"start": 36.92,
+"end": 37.28
+},
+{
+"text": "and",
+"start": 37.28,
+"end": 37.66
+},
+{
+"text": "that's",
+"start": 37.66,
+"end": 37.9
+},
+{
+"text": "a",
+"start": 37.9,
+"end": 38.0
+},
+{
+"text": "shooting",
+"start": 38.0,
+"end": 38.22
+},
+{
+"text": "star.",
+"start": 38.22,
+"end": 38.6
+},
+{
+"text": "It",
+"start": 38.92,
+"end": 39.02
+},
+{
+"text": "spikes",
+"start": 39.02,
+"end": 39.26
+},
+{
+"text": "up,",
+"start": 39.26,
+"end": 39.64
+},
+{
+"text": "then",
+"start": 39.94,
+"end": 40.04
+},
+{
+"text": "falls",
+"start": 40.04,
+"end": 40.3
+},
+{
+"text": "back.",
+"start": 40.3,
+"end": 40.66
+},
+{
+"text": "Same",
+"start": 41.1,
+"end": 41.2
+},
+{
+"text": "shape,",
+"start": 41.2,
+"end": 41.56
+},
+{
+"text": "opposite",
+"start": 41.88,
+"end": 42.1
+},
+{
+"text": "warning.",
+"start": 42.1,
+"end": 42.58
+},
+{
+"text": "And",
+"start": 42.88,
+"end": 42.98
 },
 {
 "text": "the",
-"start": 50.84,
-"end": 51.08
+"start": 42.98,
+"end": 43.1
+},
+{
+"text": "one",
+"start": 43.1,
+"end": 43.26
+},
+{
+"text": "that",
+"start": 43.26,
+"end": 43.44
+},
+{
+"text": "confuses",
+"start": 43.44,
+"end": 43.92
+},
+{
+"text": "everyone,",
+"start": 43.92,
+"end": 44.48
+},
+{
+"text": "the",
+"start": 44.84,
+"end": 44.92
+},
+{
+"text": "doji.",
+"start": 44.92,
+"end": 45.3
+},
+{
+"text": "It",
+"start": 45.6,
+"end": 45.72
+},
+{
+"text": "opens",
+"start": 45.72,
+"end": 46.08
+},
+{
+"text": "and",
+"start": 46.08,
+"end": 46.34
+},
+{
+"text": "closes",
+"start": 46.34,
+"end": 46.64
+},
+{
+"text": "at",
+"start": 46.64,
+"end": 46.96
+},
+{
+"text": "almost",
+"start": 46.96,
+"end": 47.28
+},
+{
+"text": "the",
+"start": 47.28,
+"end": 47.52
 },
 {
 "text": "same",
-"start": 51.08,
-"end": 51.26
+"start": 47.52,
+"end": 47.7
 },
 {
 "text": "price,",
-"start": 51.26,
-"end": 51.58
+"start": 47.7,
+"end": 48.0
 },
 {
 "text": "so",
-"start": 51.88,
-"end": 52.1
+"start": 48.3,
+"end": 48.54
 },
 {
 "text": "it's",
-"start": 52.1,
-"end": 52.26
+"start": 48.54,
+"end": 48.7
 },
 {
 "text": "not",
-"start": 52.26,
-"end": 52.44
+"start": 48.7,
+"end": 48.88
 },
 {
 "text": "bullish",
-"start": 52.44,
-"end": 52.74
+"start": 48.88,
+"end": 49.2
 },
 {
 "text": "or",
-"start": 52.74,
-"end": 53.12
+"start": 49.2,
+"end": 49.56
 },
 {
 "text": "bearish.",
-"start": 53.12,
-"end": 53.66
+"start": 49.56,
+"end": 50.1
 },
 {
 "text": "Nobody",
-"start": 54.04,
-"end": 54.22
+"start": 50.48,
+"end": 50.62
 },
 {
 "text": "won",
-"start": 54.22,
-"end": 54.54
+"start": 50.62,
+"end": 50.98
 },
 {
 "text": "the",
-"start": 54.54,
-"end": 54.68
+"start": 50.98,
+"end": 51.12
 },
 {
 "text": "day.",
-"start": 54.68,
-"end": 54.86
+"start": 51.12,
+"end": 51.3
 }
 ]
 }
