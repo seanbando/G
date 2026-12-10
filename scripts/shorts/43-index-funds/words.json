@@ -1,0 +1,724 @@
+{
+"words": [
+{
+"text": "You",
+"start": 0.0,
+"end": 0.14
+},
+{
+"text": "have",
+"start": 0.14,
+"end": 0.34
+},
+{
+"text": "$1",
+"start": 0.34,
+"end": 0.66
+},
+{
+"text": ",000",
+"start": 0.66,
+"end": 1.02
+},
+{
+"text": "to",
+"start": 1.02,
+"end": 1.52
+},
+{
+"text": "bet",
+"start": 1.52,
+"end": 1.66
+},
+{
+"text": "on",
+"start": 1.66,
+"end": 1.82
+},
+{
+"text": "which",
+"start": 1.82,
+"end": 2.1
+},
+{
+"text": "restaurant",
+"start": 2.1,
+"end": 2.56
+},
+{
+"text": "in",
+"start": 2.56,
+"end": 2.76
+},
+{
+"text": "your",
+"start": 2.76,
+"end": 2.88
+},
+{
+"text": "town",
+"start": 2.88,
+"end": 3.16
+},
+{
+"text": "does",
+"start": 3.16,
+"end": 3.4
+},
+{
+"text": "best",
+"start": 3.4,
+"end": 3.68
+},
+{
+"text": "this",
+"start": 3.68,
+"end": 3.94
+},
+{
+"text": "year.",
+"start": 3.94,
+"end": 4.2
+},
+{
+"text": "Jay",
+"start": 4.56,
+"end": 4.6
+},
+{
+"text": "bets",
+"start": 4.6,
+"end": 4.84
+},
+{
+"text": "it",
+"start": 4.84,
+"end": 5.02
+},
+{
+"text": "all",
+"start": 5.02,
+"end": 5.3
+},
+{
+"text": "on",
+"start": 5.3,
+"end": 5.5
+},
+{
+"text": "the",
+"start": 5.5,
+"end": 5.6
+},
+{
+"text": "new",
+"start": 5.6,
+"end": 5.76
+},
+{
+"text": "burger",
+"start": 5.76,
+"end": 5.98
+},
+{
+"text": "spot.",
+"start": 5.98,
+"end": 6.38
+},
+{
+"text": "It",
+"start": 6.7,
+"end": 6.7
+},
+{
+"text": "closes",
+"start": 6.7,
+"end": 6.94
+},
+{
+"text": "in",
+"start": 6.94,
+"end": 7.18
+},
+{
+"text": "March.",
+"start": 7.18,
+"end": 7.48
+},
+{
+"text": "Maya",
+"start": 8.1,
+"end": 8.1
+},
+{
+"text": "doesn't",
+"start": 8.1,
+"end": 8.54
+},
+{
+"text": "pick.",
+"start": 8.54,
+"end": 8.76
+},
+{
+"text": "She",
+"start": 9.1,
+"end": 9.2
+},
+{
+"text": "buys",
+"start": 9.2,
+"end": 9.38
+},
+{
+"text": "a",
+"start": 9.38,
+"end": 9.58
+},
+{
+"text": "tiny",
+"start": 9.58,
+"end": 9.86
+},
+{
+"text": "piece",
+"start": 9.86,
+"end": 10.2
+},
+{
+"text": "of",
+"start": 10.2,
+"end": 10.4
+},
+{
+"text": "every",
+"start": 10.4,
+"end": 10.74
+},
+{
+"text": "restaurant",
+"start": 10.74,
+"end": 11.1
+},
+{
+"text": "in",
+"start": 11.1,
+"end": 11.34
+},
+{
+"text": "town.",
+"start": 11.34,
+"end": 11.6
+},
+{
+"text": "Some",
+"start": 12.12,
+"end": 12.36
+},
+{
+"text": "close,",
+"start": 12.36,
+"end": 12.72
+},
+{
+"text": "some",
+"start": 13.12,
+"end": 13.34
+},
+{
+"text": "boom,",
+"start": 13.34,
+"end": 13.68
+},
+{
+"text": "and",
+"start": 14.04,
+"end": 14.2
+},
+{
+"text": "she",
+"start": 14.2,
+"end": 14.36
+},
+{
+"text": "still",
+"start": 14.36,
+"end": 14.64
+},
+{
+"text": "comes",
+"start": 14.64,
+"end": 14.88
+},
+{
+"text": "out",
+"start": 14.88,
+"end": 15.06
+},
+{
+"text": "ahead.",
+"start": 15.06,
+"end": 15.36
+},
+{
+"text": "Then",
+"start": 15.64,
+"end": 15.74
+},
+{
+"text": "a",
+"start": 15.74,
+"end": 15.86
+},
+{
+"text": "guy",
+"start": 15.86,
+"end": 15.98
+},
+{
+"text": "in",
+"start": 15.98,
+"end": 16.12
+},
+{
+"text": "a",
+"start": 16.12,
+"end": 16.18
+},
+{
+"text": "suit",
+"start": 16.18,
+"end": 16.44
+},
+{
+"text": "says",
+"start": 16.44,
+"end": 16.68
+},
+{
+"text": "he",
+"start": 16.68,
+"end": 16.86
+},
+{
+"text": "can",
+"start": 16.86,
+"end": 17.0
+},
+{
+"text": "beat",
+"start": 17.0,
+"end": 17.18
+},
+{
+"text": "her",
+"start": 17.18,
+"end": 17.42
+},
+{
+"text": "for",
+"start": 17.42,
+"end": 17.84
+},
+{
+"text": "a",
+"start": 17.84,
+"end": 18.0
+},
+{
+"text": "fee.",
+"start": 18.0,
+"end": 18.2
+},
+{
+"text": "Turns",
+"start": 18.48,
+"end": 18.58
+},
+{
+"text": "out,",
+"start": 18.58,
+"end": 18.98
+},
+{
+"text": "that",
+"start": 19.16,
+"end": 19.4
+},
+{
+"text": "guy",
+"start": 19.4,
+"end": 19.58
+},
+{
+"text": "usually",
+"start": 19.58,
+"end": 19.96
+},
+{
+"text": "loses.",
+"start": 19.96,
+"end": 20.44
+},
+{
+"text": "Last",
+"start": 20.92,
+"end": 21.1
+},
+{
+"text": "year,",
+"start": 21.1,
+"end": 21.42
+},
+{
+"text": "79",
+"start": 21.8,
+"end": 22.16
+},
+{
+"text": "%",
+"start": 22.16,
+"end": 22.5
+},
+{
+"text": "of",
+"start": 22.5,
+"end": 22.76
+},
+{
+"text": "the",
+"start": 22.76,
+"end": 22.9
+},
+{
+"text": "pros",
+"start": 22.9,
+"end": 23.16
+},
+{
+"text": "who",
+"start": 23.16,
+"end": 23.4
+},
+{
+"text": "picked",
+"start": 23.4,
+"end": 23.6
+},
+{
+"text": "big",
+"start": 23.6,
+"end": 23.84
+},
+{
+"text": "stocks",
+"start": 23.84,
+"end": 24.16
+},
+{
+"text": "for",
+"start": 24.16,
+"end": 24.4
+},
+{
+"text": "a",
+"start": 24.4,
+"end": 24.5
+},
+{
+"text": "living",
+"start": 24.5,
+"end": 24.74
+},
+{
+"text": "did",
+"start": 24.74,
+"end": 25.16
+},
+{
+"text": "worse",
+"start": 25.16,
+"end": 25.5
+},
+{
+"text": "than",
+"start": 25.5,
+"end": 25.74
+},
+{
+"text": "just",
+"start": 25.74,
+"end": 25.88
+},
+{
+"text": "owning",
+"start": 25.88,
+"end": 26.22
+},
+{
+"text": "everything.",
+"start": 26.22,
+"end": 26.74
+},
+{
+"text": "Maya's",
+"start": 27.24,
+"end": 27.46
+},
+{
+"text": "move",
+"start": 27.46,
+"end": 27.58
+},
+{
+"text": "has",
+"start": 27.58,
+"end": 27.84
+},
+{
+"text": "a",
+"start": 27.84,
+"end": 27.98
+},
+{
+"text": "name.",
+"start": 27.98,
+"end": 28.24
+},
+{
+"text": "That's",
+"start": 28.42,
+"end": 28.7
+},
+{
+"text": "an",
+"start": 28.7,
+"end": 28.78
+},
+{
+"text": "index",
+"start": 28.78,
+"end": 29.16
+},
+{
+"text": "fund.",
+"start": 29.16,
+"end": 29.48
+},
+{
+"text": "Instead",
+"start": 29.48,
+"end": 29.94
+},
+{
+"text": "of",
+"start": 29.94,
+"end": 30.22
+},
+{
+"text": "restaurants,",
+"start": 30.22,
+"end": 30.68
+},
+{
+"text": "you",
+"start": 31.14,
+"end": 31.18
+},
+{
+"text": "own",
+"start": 31.18,
+"end": 31.32
+},
+{
+"text": "a",
+"start": 31.32,
+"end": 31.54
+},
+{
+"text": "tiny",
+"start": 31.54,
+"end": 31.78
+},
+{
+"text": "piece",
+"start": 31.78,
+"end": 32.14
+},
+{
+"text": "of",
+"start": 32.14,
+"end": 32.38
+},
+{
+"text": "about",
+"start": 32.38,
+"end": 32.6
+},
+{
+"text": "500",
+"start": 32.6,
+"end": 33.18
+},
+{
+"text": "of",
+"start": 33.18,
+"end": 33.56
+},
+{
+"text": "America's",
+"start": 33.56,
+"end": 34.14
+},
+{
+"text": "biggest",
+"start": 34.14,
+"end": 34.36
+},
+{
+"text": "companies.",
+"start": 34.36,
+"end": 34.92
+},
+{
+"text": "And",
+"start": 35.4,
+"end": 35.42
+},
+{
+"text": "an",
+"start": 35.42,
+"end": 35.58
+},
+{
+"text": "ETF",
+"start": 35.58,
+"end": 35.96
+},
+{
+"text": "is",
+"start": 35.96,
+"end": 36.46
+},
+{
+"text": "that",
+"start": 36.46,
+"end": 36.64
+},
+{
+"text": "whole",
+"start": 36.64,
+"end": 36.98
+},
+{
+"text": "basket",
+"start": 36.98,
+"end": 37.42
+},
+{
+"text": "packed",
+"start": 37.42,
+"end": 37.74
+},
+{
+"text": "into",
+"start": 37.74,
+"end": 38.0
+},
+{
+"text": "one",
+"start": 38.0,
+"end": 38.3
+},
+{
+"text": "stock",
+"start": 38.3,
+"end": 38.62
+},
+{
+"text": "you",
+"start": 38.62,
+"end": 38.82
+},
+{
+"text": "can",
+"start": 38.82,
+"end": 38.96
+},
+{
+"text": "buy",
+"start": 38.96,
+"end": 39.16
+},
+{
+"text": "in",
+"start": 39.16,
+"end": 39.28
+},
+{
+"text": "your",
+"start": 39.28,
+"end": 39.38
+},
+{
+"text": "app.",
+"start": 39.38,
+"end": 39.66
+},
+{
+"text": "Some",
+"start": 39.96,
+"end": 40.1
+},
+{
+"text": "charge",
+"start": 40.1,
+"end": 40.38
+},
+{
+"text": "just",
+"start": 40.38,
+"end": 40.66
+},
+{
+"text": "30",
+"start": 40.66,
+"end": 41.0
+},
+{
+"text": "cents",
+"start": 41.0,
+"end": 41.2
+},
+{
+"text": "a",
+"start": 41.2,
+"end": 41.38
+},
+{
+"text": "year",
+"start": 41.38,
+"end": 41.58
+},
+{
+"text": "for",
+"start": 41.58,
+"end": 41.84
+},
+{
+"text": "every",
+"start": 41.84,
+"end": 42.18
+},
+{
+"text": "$1",
+"start": 42.18,
+"end": 42.46
+},
+{
+"text": ",000.",
+"start": 42.46,
+"end": 42.82
+}
+]
+}
