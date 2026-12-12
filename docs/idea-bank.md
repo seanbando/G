@@ -19,3 +19,11 @@ Skip: "same $200, start at 25 vs 35" race (too close to Race to $10K / three fri
 8. Before your first trade, you need one number.
 9. Green candle, red candle. Here's who's in control.
 10. Pros don't ask how much they'll make. They ask this.
+
+## Rivalry / irony stories (Dec 12 2026, Shaq-style formula: famous name, rivalry or irony, callback twist)
+- **SAVED FOR NEXT (user asked to remember): Ronald Wayne** — owned 10% of Apple in 1976, sold it within days for $800. Hook: "He owned 10% of Apple… and sold it for $800." Verify numbers before writing.
+- Ferrari vs Lamborghini — WRITING as 45-ferrari-lamborghini.
+- Blockbuster passed on buying Netflix for $50M (2000).
+- 10,000 bitcoin for two pizzas (May 22 2010).
+- Kodak invented the digital camera (1975) and went bankrupt (2012).
+Topic rotation rule: max one "index funds / S&P 500 wins" video per 10 posts (One Pick, $1M by 65, Index Funds, Buffett already used it).
