@@ -60,7 +60,9 @@ Drive now has the Dec 11 uploads: subfolders "Clips - downloaded (witnesses and 
 - Clips: P15-B "It sucks" (Malika Andrews, July 2024), P14-B "superpowers", P09-C "slipped up", P04-F Barkley on TNT.
 - Screenshots: P09-A Durant tweets, P14-C Draymond "my mans" story, P04-E Barkley shirt photo.
 - Footage: P02-A/B wide threes (2014-15 and recent), P03-C picks 1-6, P03-D Davidson, P03-E ankle, P04-A/C/D 2015 title run, P05-A 402 montage, P06-B/P07-A OKC game (may be inside P06-A2, check), P08-E 2017/18 clinchers, P09-D Durant on the Nets, P10-A hand injury, P12-A Ray Allen threes, P15-A Splash montage, P17-B traps, P19-A Seven Seconds Suns, P19-B Harden step-backs, P20-B kids from the logo.
-- Unlabelled, unchecked: `set curry journey .mp4`, `Kobe Gives Curry Respect After Draining Long Three.mp4`, `kobe and curry .avif`.
+- Unlabelled videos, still unchecked (no transcript in Drive, over 10 MB): `set curry journey .mp4` (12 MB, probably P14-E Seth's story), `curry ai luka vid v2.mp4` (19 MB, probably P18-C), `Kobe Gives Curry Respect After Draining Long Three.mp4` (10 MB, a Kobe moment for P23).
+- Exact duplicates (same byte size): the 7 original-name files in "Clips - downloaded" are the same files as P02-C, P03-A, P08-D, P09-B, P19-C, W-06 and W-07. The coded copies are the ones to use.
+- More stills checked 2026-12-12: P04-B (2014-15 MVP plaque, team behind him, AP) good; P10-B (hand splint at the Chase Center podium, 2019) good; T-A ("night night", Paris, USA No. 4) good, the best thumbnail; T-B (Curry's ring-finger point on the Boston parquet, 2022 Finals) good; `kobe and curry .avif` (1800x1198, Curry and Kobe smiling postgame at Staples, Kobe in a towel) good for P23 and better than the game-action Kobe photo for the "calmness" beat.
 
 **Next**: on the PC, download the Drive folder as a zip to Downloads, then check every video (resolution, game, jersey, score bug, date) and transcribe the clip-slot quotes by ear (Mark Jackson, Popovich, the witnesses), and adjust the script to the exact words. Voiceover only after that, with the creator's OK.
 
