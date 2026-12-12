@@ -36,3 +36,8 @@ Every 8-10 s, close a mini-question and open the next one, so the middle never r
 
 ## Rule 11: end on the payoff (Dec 10 2026)
 The last spoken line is the payoff (the held-back answer). Nothing after it: no send line, no question, no "follow for more". Those go in the caption or a pinned comment. Delay the big answer, not the value: small payoffs every 5-8 s, the big answer last, then the loop.
+
+## Rule 12: the "so why?" question goes in line 1 (Dec 12 2026, from IG retention graphs)
+Line 1 = a surprising claim about something people already know (famous name, famous company, a number that sounds wrong) + the held-back question, both within ~3 s. The cover text repeats the question. No "every beginner should know" / syllabus openers.
+Evidence: Tesla board ("Tesla's board can legally fire Elon Musk tomorrow. So why haven't they?", question at ~3 s) kept ~72% at 8 s and got 5.4K. $1M by 65 (question at ~10 s), Buy Borrow Die (~13 s) and 5 Candles (no question) kept ~40-50% at 8 s and stalled at ~1.5K. Their middles were flat (holding fine); the leak was the opening.
+Also: frame 1 is motion, never the title card. The title card is the cover only.
