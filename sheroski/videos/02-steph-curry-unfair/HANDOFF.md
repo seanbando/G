@@ -77,6 +77,7 @@ Drive now has the Dec 11 uploads: subfolders "Clips - downloaded (witnesses and 
 
 ## Creator's standing rules
 - Real footage fills the screen; graphics only if official-looking or quick, then back to basketball.
+- Whatever the narrator says, the screen shows that exact thing, or the closest real thing, so viewers can follow. The line-by-line picks live in `shots.tsv`; `storyboard.md` is built from it.
 - Plays run whole under commentary; no auto freezes, jumps or circles.
 - Footage is muted under the voice; only clip slots play their own sound.
 - Players' real cursing stays in, no bleeps. The narrator stays clean.
