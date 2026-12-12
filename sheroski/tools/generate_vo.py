@@ -195,11 +195,11 @@ def build(video, lines, clips=None):
     for ln in lines:
         words = len(ln["text"].split())
         m = {}
-        for take in TAKES:
+        for take in [t for t in "ab" if os.path.exists(os.path.join(vo, f"L{ln['id']}-{t}.mp3"))]:
             wav = os.path.join(tmp, f"{ln['id']}-{take}.wav")
             to_trimmed_wav(os.path.join(vo, f"L{ln['id']}-{take}.mp3"), wav)
             m[take] = measure(wav, words)
-        win, why = pick(m["a"], m["b"]) if len(m) == 2 else (TAKES[0], "single take")
+        win, why = pick(m["a"], m["b"]) if len(m) == 2 else (next(iter(m)), "single take")
         wav = os.path.join(tmp, f"{ln['id']}-{win}.wav")
         tighten(wav)
         if ln["id"] in SPEED:  # vo-speed.json: {"001": 1.1} speeds a line up, pitch kept
