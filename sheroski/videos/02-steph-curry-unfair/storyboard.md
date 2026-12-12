@@ -319,7 +319,7 @@ Footage is muted under the voice. Only clip slots play their own sound. Plays ru
 |---|---|---|---|
 | 13:40.47 | L123 | Now the defense gets its turn. | "THE DEFENSE" title card |
 | 13:42.51 | L124 | The three-point boom had help. | `N-02 bref league averages 2005-2027.png` |
-| 13:44.54 | L125 | In two thousand four, the league banned hand-checking, so perimeter defenders couldn't ride ball handlers anymore. | NEED: 2003-04 hand-checking footage (a defender riding a ball handler) |
+| 13:44.54 | L125 | In two thousand four, the league banned hand-checking, so perimeter defenders couldn't ride ball handlers anymore. | `Merlin_33537.jpg`: Gary Payton riding Michael Jordan (1996 Finals, hand-check era), slow push in, small "2004: HAND-CHECKING BANNED" tag |
 | 13:50.89 | L126 | Teams went from sixteen three-point attempts a game in oh-five, oh-six to eighteen by oh-seven, oh-eight, while Curry was still at Davidson. | `N-02` chart, push in on 2005-08, then `P03-D davidson 2008 tournament` |
 | 13:58.99 | L127 | In the two thousands, Mike D'Antoni's Phoenix Suns played fast and spread the floor with shooters. | `P19-A suns 7 seconds or less`, `P19-A2 nash top 13 suns` |
 | 14:04.75 | L128 | Front offices hired analysts, and the analysts kept pointing at the same math: a three at a decent percentage is worth more than a long two. | Quick graphic: "3 > long 2" |
@@ -400,7 +400,6 @@ Footage is muted under the voice. Only clip slots play their own sound. Plays ru
 ## Still missing or not exact
 
 - L089: `P14-G draymond dunk 2017.jpg` (his fire on the floor). OPTIONAL: P14-B "superpowers" clip
-- L125: NEED: 2003-04 hand-checking footage (a defender riding a ball handler)
 - L132: `P19-F popovich sideline 2010.jpg`. OPTIONAL: Spurs title-era corner threes
 
 ## Totals
