@@ -154,7 +154,7 @@ Footage first and the sound off under the voice, as in video 1. Graphics only if
 | 17 | P4, "what he thought of jump-shooting teams" | 6 s | Barkley on Inside the NBA, 2015 (`P04-F barkley inside the nba 2015 1080p`). Find the line by ear |
 | 18 | P9, "gave his own review" | 6 s | Durant at TechCrunch Disrupt 2017 calling the tweets childish (`P09-B durant techcrunch 2017 720p`) |
 | 19 | P9, "given up the second accounts" | 6 s | Durant on All The Smoke, Feb 2020: the burner question and "I just slipped up that one time" (`kd recording .mp4`) |
-| 20 | P14, "Seth tells it better than anybody" | 10 s | Seth Curry on Greatest of Their Era (iHeart), Aug 2025, telling the 2019 West finals story with the game footage (`P14 warriorstalk x video 1280p`). Skip the glitchy frames around 0:15-0:21 |
+| 20 | P14, "Seth tells it better than anybody" | 17 s | Seth Curry on Greatest of Their Era (iHeart), Aug 2025 (`P14 warriorstalk x video 1280p`). IN 0:04.5 "I'm at the free throw line" → OUT 0:22 "It was kind of awkward." Real words (transcribed and checked against the burned-in captions): "He's like, 'Why you talking? You a journeyman. You've been on every team in the league.' It was funny because Steph was right there." Cover the glitchy picture at 0:16-0:19 with `draymond and seth curry .jpg` (same 2019 West finals in Portland); keep the audio |
 | 21 | P14, "put Gobert in a headlock" | 5 s | Warriors at Timberwolves, Nov 14, 2023: Draymond's headlock on Gobert, crowd sound (`Draymond Green headlocks Rudy Gobert…_1080p`) |
 
 Clips 2, 9, 7 and 17-21 follow the creator's rule: the narrator sets up or follows the clip and never says the quote himself.
