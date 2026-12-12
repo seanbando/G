@@ -290,7 +290,7 @@ Footage is muted under the voice. Only clip slots play their own sound. Plays ru
 | 12:24.35 | L112 | That season, at thirty-six, Curry still took as many threes per game as anybody in the league, eleven point two a night. | `P17-B2 warriors lakers apr 2025` threes, overlay "11.2" |
 | 12:31.88 | L113 | Defenses had spent ten years trying to decide where to pick him up. | `P17-B spurs trap curry` |
 | 12:35.78 | L114 | A lot of them started sending two defenders at him far from the basket, sometimes before he'd crossed half court, because leaving him alone for a second meant watching him shoot. | `P17-B` double teams far from the basket |
-| 12:45.09 | L115 | Austin Reaves chased him through the twenty twenty-three playoffs, when the Lakers knocked the Warriors out, and he still won't sugarcoat it. | `W-04 austin reaves all the smoke` muted lead-in, then CLIP 13. NEAREST MATCH: no 2023 Lakers series footage yet |
+| 12:45.09 | L115 | Austin Reaves chased him through the twenty twenty-three playoffs, when the Lakers knocked the Warriors out, and he still won't sugarcoat it. | Reaves guarding Curry in the 2023 playoffs at Chase Center: `tcfttavf9ybdxeyaswdo.avif` (#6 patch season, gold playoff crowd), then `USATSI_20639848…jpg` (Reaves contesting his three); then CLIP 13 |
 | **12:51.72** | **CLIP 13** | **Voice pauses 6 s.** Austin Reaves on All The Smoke, July 2023: "It's honestly hell… the way he moves without the ball is the worst part" | clip fills the screen with its own sound |
 
 ## P18  ·  VO 11:08.14–11:50.05  ·  final from 12:58.14
@@ -357,7 +357,7 @@ Footage is muted under the voice. Only clip slots play their own sound. Plays ru
 | Final | Line | Voice | On screen |
 |---|---|---|---|
 | 15:33.50 | L142 | The final exhibit is from December seventh, twenty twenty-six. | Exhibit card "FINAL EXHIBIT", `P21-A Curry 47 vs Pelicans` part 01 |
-| 15:37.24 | L143 | Curry had missed nine games with an oblique injury, and the Warriors lost six of them. | NEAREST MATCH: Curry on the bench in street clothes. NEED if none |
+| 15:37.24 | L143 | Curry had missed nine games with an oblique injury, and the Warriors lost six of them. | `Steph Curry heads to locker room… vs. Rockets  NBA on ESPN.mp4` (Nov 11, 2026, muted) |
 | 15:41.95 | L144 | He came back against New Orleans, played thirty-one minutes, and scored forty-seven points. | `P21-A` part 01, overlay "47" |
 | 15:47.23 | L145 | He shot fourteen of twenty-one from the field, nine of twelve from three, and ten of eleven at the line. | `P21-B Warriors Pelicans box score.png`, "14-21 · 9-12 · 10-11" |
 | 15:53.45 | L146 | Golden State won one twenty to one nineteen, so the Warriors needed every one of those points. | `P21-A` part 02, overlay "120-119" |
@@ -400,10 +400,8 @@ Footage is muted under the voice. Only clip slots play their own sound. Plays ru
 ## Still missing or not exact
 
 - L089: `P14-G draymond dunk 2017.jpg` (his fire on the floor). OPTIONAL: P14-B "superpowers" clip
-- L115: `W-04 austin reaves all the smoke` muted lead-in, then CLIP 13. NEAREST MATCH: no 2023 Lakers series footage yet
 - L125: NEED: 2003-04 hand-checking footage (a defender riding a ball handler)
 - L132: `P19-F popovich sideline 2010.jpg`. OPTIONAL: Spurs title-era corner threes
-- L143: NEAREST MATCH: Curry on the bench in street clothes. NEED if none
 
 ## Totals
 
