@@ -103,8 +103,14 @@ def main():
     ap.add_argument("--model", default=MODEL, help="ElevenLabs model ID")
     ap.add_argument("--split", action="store_true", help="cut long lines into smaller pieces")
     ap.add_argument("--speeds", help="per-line speed sheet; replaces the default speeds")
+    ap.add_argument("--stability", type=float, help="override stability (lower = more expressive, default 0.4)")
+    ap.add_argument("--style", type=float, help="override style exaggeration (higher = more attitude, default 0.2)")
     args = ap.parse_args()
     speed_map = load_speeds(args.speeds) if args.speeds else SPEED
+    if args.stability is not None:
+        SETTINGS["stability"] = args.stability
+    if args.style is not None:
+        SETTINGS["style"] = args.style
 
     _, lines = parse(args.script)
     only = set(args.only.split(",")) if args.only else None

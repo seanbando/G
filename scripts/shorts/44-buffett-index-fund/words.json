@@ -1,0 +1,664 @@
+{
+"words": [
+{
+"text": "Warren",
+"start": 0.0,
+"end": 0.36
+},
+{
+"text": "Buffett",
+"start": 0.36,
+"end": 0.74
+},
+{
+"text": "told",
+"start": 0.74,
+"end": 1.06
+},
+{
+"text": "all",
+"start": 1.06,
+"end": 1.5
+},
+{
+"text": "of",
+"start": 1.5,
+"end": 1.72
+},
+{
+"text": "Wall",
+"start": 1.72,
+"end": 1.9
+},
+{
+"text": "Street",
+"start": 1.9,
+"end": 2.24
+},
+{
+"text": "that",
+"start": 2.24,
+"end": 2.8
+},
+{
+"text": "a",
+"start": 2.8,
+"end": 2.94
+},
+{
+"text": "boring",
+"start": 2.94,
+"end": 3.26
+},
+{
+"text": "fund",
+"start": 3.26,
+"end": 3.6
+},
+{
+"text": "your",
+"start": 3.6,
+"end": 3.8
+},
+{
+"text": "grandma",
+"start": 3.8,
+"end": 4.16
+},
+{
+"text": "could",
+"start": 4.16,
+"end": 4.42
+},
+{
+"text": "buy",
+"start": 4.42,
+"end": 4.76
+},
+{
+"text": "would",
+"start": 4.76,
+"end": 5.08
+},
+{
+"text": "beat",
+"start": 5.08,
+"end": 5.34
+},
+{
+"text": "their",
+"start": 5.34,
+"end": 5.52
+},
+{
+"text": "best",
+"start": 5.52,
+"end": 5.88
+},
+{
+"text": "players.",
+"start": 5.88,
+"end": 6.34
+},
+{
+"text": "And",
+"start": 6.84,
+"end": 6.86
+},
+{
+"text": "one",
+"start": 6.86,
+"end": 7.12
+},
+{
+"text": "hedge",
+"start": 7.12,
+"end": 7.36
+},
+{
+"text": "fund",
+"start": 7.36,
+"end": 7.62
+},
+{
+"text": "guy",
+"start": 7.62,
+"end": 7.88
+},
+{
+"text": "said,",
+"start": 7.88,
+"end": 8.32
+},
+{
+"text": "Bet.",
+"start": 8.94,
+"end": 8.96
+},
+{
+"text": "Ten",
+"start": 9.38,
+"end": 9.4
+},
+{
+"text": "years.",
+"start": 9.4,
+"end": 9.72
+},
+{
+"text": "One",
+"start": 10.38,
+"end": 10.56
+},
+{
+"text": "million",
+"start": 10.56,
+"end": 10.76
+},
+{
+"text": "dollars",
+"start": 10.76,
+"end": 11.12
+},
+{
+"text": "to",
+"start": 11.12,
+"end": 11.38
+},
+{
+"text": "charity.",
+"start": 11.38,
+"end": 11.66
+},
+{
+"text": "It",
+"start": 12.0,
+"end": 12.14
+},
+{
+"text": "went",
+"start": 12.14,
+"end": 12.36
+},
+{
+"text": "so",
+"start": 12.36,
+"end": 12.84
+},
+{
+"text": "badly.",
+"start": 12.84,
+"end": 13.36
+},
+{
+"text": "He",
+"start": 13.96,
+"end": 14.06
+},
+{
+"text": "gave",
+"start": 14.06,
+"end": 14.26
+},
+{
+"text": "up",
+"start": 14.26,
+"end": 14.5
+},
+{
+"text": "before",
+"start": 14.5,
+"end": 14.76
+},
+{
+"text": "the",
+"start": 14.76,
+"end": 14.92
+},
+{
+"text": "ten",
+"start": 14.92,
+"end": 15.16
+},
+{
+"text": "years",
+"start": 15.16,
+"end": 15.44
+},
+{
+"text": "were",
+"start": 15.44,
+"end": 15.6
+},
+{
+"text": "even",
+"start": 15.6,
+"end": 15.86
+},
+{
+"text": "over.",
+"start": 15.86,
+"end": 16.26
+},
+{
+"text": "He",
+"start": 16.62,
+"end": 16.7
+},
+{
+"text": "picked",
+"start": 16.7,
+"end": 16.94
+},
+{
+"text": "five",
+"start": 16.94,
+"end": 17.34
+},
+{
+"text": "funds,",
+"start": 17.34,
+"end": 17.88
+},
+{
+"text": "each",
+"start": 18.24,
+"end": 18.48
+},
+{
+"text": "packed",
+"start": 18.48,
+"end": 18.82
+},
+{
+"text": "with",
+"start": 18.82,
+"end": 19.04
+},
+{
+"text": "hand",
+"start": 19.04,
+"end": 19.42
+},
+{
+"text": "-picked",
+"start": 19.42,
+"end": 19.64
+},
+{
+"text": "hedge",
+"start": 19.64,
+"end": 19.94
+},
+{
+"text": "funds.",
+"start": 19.94,
+"end": 20.36
+},
+{
+"text": "Wall",
+"start": 20.96,
+"end": 21.06
+},
+{
+"text": "Street's",
+"start": 21.06,
+"end": 21.58
+},
+{
+"text": "finest.",
+"start": 21.58,
+"end": 21.9
+},
+{
+"text": "Buffett",
+"start": 22.44,
+"end": 22.64
+},
+{
+"text": "picked",
+"start": 22.64,
+"end": 23.12
+},
+{
+"text": "a",
+"start": 23.12,
+"end": 23.84
+},
+{
+"text": "plain",
+"start": 23.84,
+"end": 24.24
+},
+{
+"text": "index",
+"start": 24.24,
+"end": 24.68
+},
+{
+"text": "fund.",
+"start": 24.68,
+"end": 25.1
+},
+{
+"text": "America's",
+"start": 25.66,
+"end": 26.08
+},
+{
+"text": "500",
+"start": 26.08,
+"end": 26.56
+},
+{
+"text": "biggest",
+"start": 26.56,
+"end": 27.08
+},
+{
+"text": "companies.",
+"start": 27.08,
+"end": 27.62
+},
+{
+"text": "No",
+"start": 28.28,
+"end": 28.4
+},
+{
+"text": "picking",
+"start": 28.4,
+"end": 28.62
+},
+{
+"text": "at",
+"start": 28.62,
+"end": 28.86
+},
+{
+"text": "all.",
+"start": 28.86,
+"end": 29.16
+},
+{
+"text": "Lazy.",
+"start": 29.16,
+"end": 30.06
+},
+{
+"text": "Ten",
+"start": 30.3,
+"end": 30.56
+},
+{
+"text": "years",
+"start": 30.56,
+"end": 30.76
+},
+{
+"text": "later,",
+"start": 30.76,
+"end": 31.2
+},
+{
+"text": "the",
+"start": 31.66,
+"end": 31.7
+},
+{
+"text": "hedge",
+"start": 31.7,
+"end": 31.88
+},
+{
+"text": "funds",
+"start": 31.88,
+"end": 32.16
+},
+{
+"text": "averaged",
+"start": 32.16,
+"end": 32.56
+},
+{
+"text": "2",
+"start": 32.56,
+"end": 32.98
+},
+{
+"text": ".2",
+"start": 32.98,
+"end": 33.52
+},
+{
+"text": "percent",
+"start": 33.52,
+"end": 33.8
+},
+{
+"text": "a",
+"start": 33.8,
+"end": 33.98
+},
+{
+"text": "year.",
+"start": 33.98,
+"end": 34.2
+},
+{
+"text": "The",
+"start": 34.64,
+"end": 34.74
+},
+{
+"text": "lazy",
+"start": 34.74,
+"end": 35.0
+},
+{
+"text": "fund?",
+"start": 35.0,
+"end": 35.34
+},
+{
+"text": "7",
+"start": 35.88,
+"end": 36.16
+},
+{
+"text": ".1",
+"start": 36.16,
+"end": 36.74
+},
+{
+"text": "percent.",
+"start": 36.74,
+"end": 37.12
+},
+{
+"text": "But",
+"start": 37.4,
+"end": 37.42
+},
+{
+"text": "here's",
+"start": 37.42,
+"end": 37.74
+},
+{
+"text": "the",
+"start": 37.74,
+"end": 37.86
+},
+{
+"text": "part",
+"start": 37.86,
+"end": 38.08
+},
+{
+"text": "nobody",
+"start": 38.08,
+"end": 38.54
+},
+{
+"text": "talks",
+"start": 38.54,
+"end": 38.94
+},
+{
+"text": "about.",
+"start": 38.94,
+"end": 39.34
+},
+{
+"text": "Buffett's",
+"start": 39.76,
+"end": 39.96
+},
+{
+"text": "own",
+"start": 39.96,
+"end": 40.22
+},
+{
+"text": "will",
+"start": 40.22,
+"end": 40.52
+},
+{
+"text": "says",
+"start": 40.52,
+"end": 40.82
+},
+{
+"text": "to",
+"start": 40.82,
+"end": 41.02
+},
+{
+"text": "put",
+"start": 41.02,
+"end": 41.18
+},
+{
+"text": "90",
+"start": 41.18,
+"end": 41.6
+},
+{
+"text": "percent",
+"start": 41.6,
+"end": 41.96
+},
+{
+"text": "of",
+"start": 41.96,
+"end": 42.12
+},
+{
+"text": "his",
+"start": 42.12,
+"end": 42.26
+},
+{
+"text": "wife's",
+"start": 42.26,
+"end": 42.72
+},
+{
+"text": "money",
+"start": 42.72,
+"end": 42.92
+},
+{
+"text": "in",
+"start": 42.92,
+"end": 43.5
+},
+{
+"text": "that",
+"start": 43.5,
+"end": 43.66
+},
+{
+"text": "same",
+"start": 43.66,
+"end": 44.02
+},
+{
+"text": "kind",
+"start": 44.02,
+"end": 44.3
+},
+{
+"text": "of",
+"start": 44.3,
+"end": 44.48
+},
+{
+"text": "boring",
+"start": 44.48,
+"end": 44.78
+},
+{
+"text": "fund.",
+"start": 44.78,
+"end": 45.22
+},
+{
+"text": "Turns",
+"start": 45.7,
+"end": 45.76
+},
+{
+"text": "out",
+"start": 45.76,
+"end": 46.06
+},
+{
+"text": "the",
+"start": 46.06,
+"end": 46.24
+},
+{
+"text": "grandma",
+"start": 46.24,
+"end": 46.6
+},
+{
+"text": "fund",
+"start": 46.6,
+"end": 47.1
+},
+{
+"text": "was",
+"start": 47.1,
+"end": 47.62
+},
+{
+"text": "good",
+"start": 47.62,
+"end": 47.82
+},
+{
+"text": "enough",
+"start": 47.82,
+"end": 48.08
+},
+{
+"text": "for",
+"start": 48.08,
+"end": 48.32
+},
+{
+"text": "Mrs.",
+"start": 48.32,
+"end": 48.58
+},
+{
+"text": "Buffett.",
+"start": 48.84,
+"end": 48.94
+}
+]
+}
