@@ -1,4 +1,4 @@
-# Normal speed; expressive settings (stability 0.3, style 0.45)
+# All lines at normal speed (default voice settings)
 VO-01 1.0
 VO-02 1.0
 VO-03 1.0
