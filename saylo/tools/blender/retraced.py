@@ -18,9 +18,8 @@ import bpy
 import blender_kit as kit
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-_CLAY = os.path.normpath(os.path.join(_HERE, "..", "..", "videos", "01-olympic-bomber", "build", "blender"))
-if _CLAY not in sys.path:
-    sys.path.insert(0, _CLAY)
+if _HERE not in sys.path:                           # clay.py sits next to this file (shared by every Saylo video)
+    sys.path.insert(0, _HERE)
 import clay  # noqa: E402  (shared clay look: box/cyl/sphere, streetlight, AMBER)
 
 AMBER = clay.AMBER                 # route lines, labels, the lit key place

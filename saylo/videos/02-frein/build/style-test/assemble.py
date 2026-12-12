@@ -13,7 +13,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 VID = os.path.normpath(os.path.join(HERE, "..", ".."))
 REPO = os.path.normpath(os.path.join(VID, "..", "..", ".."))
-OB = os.path.join(REPO, "saylo", "videos", "01-olympic-bomber")
+OB = os.path.join(REPO, "saylo", "assets")                       # shared channel sound: assets/sound/music, assets/sound/sfx
 TAGS = os.path.join(REPO, "saylo", "assets", "source-tags")
 cfg = json.load(open(os.path.join(HERE, sys.argv[1] if len(sys.argv) > 1 else "shots.json"), encoding="utf-8"))
 ONLY_PICTURE = "--picture" in sys.argv
