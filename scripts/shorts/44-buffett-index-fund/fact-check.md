@@ -10,3 +10,4 @@
 | "Don't try to pick winners. Own a slice of everything." | Paraphrase of the 2013 letter: "The goal of the non-professional should not be to pick winners... but should rather be to own a cross-section of businesses" | Berkshire 2013 letter |
 
 Avoided: "alive" (no claim about his current status), "best investor ever" (opinion). "Most famous stock picker in the world" is a fair description.
+- Plain-words pass (Dec 12 2026): "will says to put 90% of his wife's money" = the instruction to the trustee for her share; "index fund of America's 500 biggest companies" = S&P 500 index fund; "safe government bonds" = short-term government bonds; "bet Wall Street pros" = Protégé Partners, a hedge fund firm.

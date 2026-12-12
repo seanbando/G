@@ -1,10 +1,11 @@
 # Buffett's Will: 90% Index Fund (famous-name + belief flip, rule 12 opener)
+Plain-words test: every line followable by someone who has never opened a brokerage app.
 
-Warren Buffett told his wife's trustee to put 90% of her money in an index fund. So why didn't he invest that way himself?
+Warren Buffett's will says to put 90% of his wife's money in an index fund. So why didn't he invest that way himself?
 
-It's in his will: 90% in a cheap S&P 500 index fund, 10% in short-term government bonds.
+90% in a cheap index fund of America's 500 biggest companies, 10% in safe government bonds.
 
-And he proved it. In 2008, he bet a hedge fund $1 million that a plain index fund would beat their hand-picked funds over ten years.
+And he proved it. In 2008, he bet Wall Street pros $1 million that a plain index fund would beat their hand-picked hedge funds over ten years.
 
 The hedge funds averaged 2.2% a year. The index fund? 7.1%. Buffett won.
 
