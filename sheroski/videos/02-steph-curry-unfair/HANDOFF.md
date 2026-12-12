@@ -83,3 +83,10 @@ Drive now has the Dec 11 uploads: subfolders "Clips - downloaded (witnesses and 
 - No gags unless they're real and fit. Never AI images or faces of real players. Every quote real and exact.
 - Ask before spending ElevenLabs or vidIQ credits. Never commit `elevenlabs-key.txt` or "api key elevenlabs.docx".
 - Self-review every clip (frames, jersey, score bug) before handing over; show the plan before big changes.
+
+## Update 2026-12-12, evening: script clip lines
+- Creator's rule: the narrator never says a clip's quote. He sets it up or follows it, and the clip speaks. Applied to P2 (Jackson), P4 (Barkley, new CLIP 17), P9 (TechCrunch CLIP 18, KD burner CLIP 19), P14 (Seth CLIP 20), P15 ("It sucks" CLIP 7) and P20 (LeBron tease). P19 Popovich: no video; use the photo `P19-E popovich scoffing` with a 3 s quote card, words checked against `P19-C`.
+- Added the Draymond headlock on Gobert (Nov 14, 2023 at Minnesota, 5-game suspension) to P14 as CLIP 21.
+- New in Drive: `kd recording .mp4` (P09-C), `kd screenshots.png` (P09-A), `charles barkley 0-1.jpg` (P04-E), `P14 warriorstalk x video 1280p.mp4` (Seth on Greatest of Their Era, Aug 2025, glitchy frames at 0:15-0:21), the headlock clip, `screams-game-official-ray-acosta…webp` (Draymond at a ref, Curry's hand on him), `R.jpg` (2018 Finals G1 scuffle, Draymond and Tristan Thompson).
+- Still missing: P14-C Draymond "my mans" story screenshot. Optional: P14-B "superpowers" (X only).
+- Next: the creator plays clips 9 and 17-21 once for exact words and in/out seconds, then the script locks.
