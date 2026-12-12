@@ -16,7 +16,7 @@ Footage is muted under the voice. Only clip slots play their own sound. Plays ru
 |---|---|---|---|
 | 0:00.00 | L001 | During the twenty twenty-five playoffs, after a win over Houston, Jimmy Butler posted a Bat-signal on Instagram, and the logo glowing in the sky belonged to Steph Curry. | `curry batlogo.png` (Butler's real Bat-signal post), slow push in |
 | 0:09.07 | L002 | Butler had been his teammate for about two months, and he was already testifying. | `P01-C Butler Rockets Game 1` part 01: Butler and Curry together on court |
-| 0:13.25 | L003 | He has also admitted that he goes on YouTube to watch Steph highlights, so one of the toughest wings of his generation is a Curry fan with a search history to prove it. | NEAREST MATCH: Butler on the bench watching Curry (`P01-B Rockets Game 3`) |
+| 0:13.25 | L003 | He has also admitted that he goes on YouTube to watch Steph highlights, so one of the toughest wings of his generation is a Curry fan with a search history to prove it. | Butler saying it himself, muted (`Jimmy Butler says he watches Steph Curry highlights on YouTube and trolls him 😂.mp4`) |
 | **0:21.60** | **CLIP 1b** | **Voice pauses 3 s.** Cold-open version of 6b: only the step-back three and "That's unfair.", then the voice goes straight into "Today, Stephen Curry is on trial for making basketball unfair." No caption or name yet; P16 plays the longer cut with the context | clip fills the screen with its own sound |
 | 0:24.82 | L004 | Today, Stephen Curry is on trial for making basketball unfair. | "ON TRIAL" stamp over the Warriors logo, then Curry pulling up (`P05-A all 402 threes`) |
 | 0:29.43 | L005 | He never broke a rule, and no referee ever blew a whistle on the way he shoots. | Curry shooting a three with a referee in frame, no whistle (`P05-A`) |
@@ -156,7 +156,7 @@ Footage is muted under the voice. Only clip slots play their own sound. Plays ru
 | 6:13.71 | L060 | Fair review. | Durant on the TechCrunch stage, still frame |
 | 6:14.92 | L061 | Years later, on All The Smoke, Matt Barnes and Stephen Jackson asked him if he'd given up the second accounts. | `kd recording .mp4` muted: the All The Smoke set with Barnes and Jackson, then CLIP 19 |
 | **6:21.12** | **CLIP 19** | **Voice pauses 6 s.** Durant on All The Smoke, Feb 2020: the burner question and "I just slipped up that one time" (`kd recording .mp4`) | clip fills the screen with its own sound |
-| 6:27.34 | L062 | His last series as a Warrior was the twenty nineteen Finals, where he tore his Achilles in Game Five and Klay Thompson tore his ACL in Game Six. | NEED: 2019 Finals Game 5 Durant Achilles and Game 6 Klay ACL footage |
+| 6:27.34 | L062 | His last series as a Warrior was the twenty nineteen Finals, where he tore his Achilles in Game Five and Klay Thompson tore his ACL in Game Six. | `Kevin Durant suffers Achilles injury… Game 5…_720p60` (the play, muted), `durant-leaning-back-injury-fix.webp`, `GettyImages-115510413912.webp` (Klay over Durant), then Klay on the floor holding his knee (`…2019-06-13_Klay_Thompson1.webp`, Game 6). Spare: `BNG-L-WARRIORS-0611-21.webp` |
 | 6:36.07 | L063 | Toronto won the title, and Pascal Siakam later explained what the Raptors were most afraid of. | NEED: Raptors 2019 title celebration footage, then CLIP 11 |
 | **6:41.70** | **CLIP 11** | **Voice pauses 6 s.** Pascal Siakam on The Old Man & the Three (JJ Redick's podcast): "I just don't want Curry to get 50" | clip fills the screen with its own sound |
 | 6:47.92 | L064 | Durant left for Brooklyn in twenty nineteen with two rings and two Finals MVPs, and the Warriors he left behind fell apart for a year. | `P09-D durant nets 2020-21` |
@@ -399,8 +399,6 @@ Footage is muted under the voice. Only clip slots play their own sound. Plays ru
 
 ## Still missing or not exact
 
-- L003: NEAREST MATCH: Butler on the bench watching Curry (`P01-B Rockets Game 3`)
-- L062: NEED: 2019 Finals Game 5 Durant Achilles and Game 6 Klay ACL footage
 - L063: NEED: Raptors 2019 title celebration footage, then CLIP 11
 - L089: `P14-G draymond dunk 2017.jpg` (his fire on the floor). OPTIONAL: P14-B "superpowers" clip
 - L115: `W-04 austin reaves all the smoke` muted lead-in, then CLIP 13. NEAREST MATCH: no 2023 Lakers series footage yet
