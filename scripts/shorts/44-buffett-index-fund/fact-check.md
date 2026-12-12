@@ -1,0 +1,12 @@
+# Fact check: Buffett's Will (Dec 12 2026)
+
+| Claim | Status | Source |
+|---|---|---|
+| Buffett told the trustee for his wife's share of his estate: 90% S&P 500 index fund, 10% short-term government bonds | TRUE: Berkshire 2013 shareholder letter ("essentially identical to certain instructions I've laid out in my will"); he suggested Vanguard | https://blogs.cfainstitute.org/investor/2014/03/04/warren-buffetts-90-10-rule-of-thumb-for-retirement-investing / https://www.foxbusiness.com/markets/why-warren-buffett-recommended-90-10-rule-everyday-investors |
+| 2008 $1M bet vs Protégé Partners: S&P 500 index fund vs hand-picked funds of hedge funds over 10 years | TRUE (ran 2008-2017) | https://fortune.com/2017/12/30/warren-buffett-million-dollar-bet/ |
+| Hedge funds averaged 2.2% a year, index fund 7.1% a year; Buffett won | TRUE: 7.1% compounded annually vs 2.2% average for the funds of funds, net of fees | https://longnow.org/ideas/warren-buffett-wins-million-dollar-long-bet/ |
+| "60 years picking stocks" | TRUE: ran Berkshire from 1965 to the end of 2025 (Greg Abel CEO from Jan 1 2026). Script uses past tense "spent 60 years" | |
+| He buys whole companies like GEICO and BNSF Railway and owns them for decades | TRUE: GEICO fully owned since 1996, BNSF since 2010 | |
+| "Don't try to pick winners. Own a slice of everything." | Paraphrase of the 2013 letter: "The goal of the non-professional should not be to pick winners... but should rather be to own a cross-section of businesses" | Berkshire 2013 letter |
+
+Avoided: "alive" (no claim about his current status), "best investor ever" (opinion). "Most famous stock picker in the world" is a fair description.
