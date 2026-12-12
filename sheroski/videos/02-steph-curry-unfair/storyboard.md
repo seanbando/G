@@ -157,7 +157,7 @@ Footage is muted under the voice. Only clip slots play their own sound. Plays ru
 | 6:14.92 | L061 | Years later, on All The Smoke, Matt Barnes and Stephen Jackson asked him if he'd given up the second accounts. | `kd recording .mp4` muted: the All The Smoke set with Barnes and Jackson, then CLIP 19 |
 | **6:21.12** | **CLIP 19** | **Voice pauses 6 s.** Durant on All The Smoke, Feb 2020: the burner question and "I just slipped up that one time" (`kd recording .mp4`) | clip fills the screen with its own sound |
 | 6:27.34 | L062 | His last series as a Warrior was the twenty nineteen Finals, where he tore his Achilles in Game Five and Klay Thompson tore his ACL in Game Six. | `Kevin Durant suffers Achilles injury… Game 5…_720p60` (the play, muted), `durant-leaning-back-injury-fix.webp`, `GettyImages-115510413912.webp` (Klay over Durant), then Klay on the floor holding his knee (`…2019-06-13_Klay_Thompson1.webp`, Game 6). Spare: `BNG-L-WARRIORS-0611-21.webp` |
-| 6:36.07 | L063 | Toronto won the title, and Pascal Siakam later explained what the Raptors were most afraid of. | NEED: Raptors 2019 title celebration footage, then CLIP 11 |
+| 6:36.07 | L063 | Toronto won the title, and Pascal Siakam later explained what the Raptors were most afraid of. | `toronto-raptors-nba-title.webp` (trophy raised on the court), then `105968957-1560511010250gettyimages-1149777151.jpg` (Lowry kissing the trophy, Kawhi beside him), then CLIP 11. Spare: `Untitled-2080-x-1080-px-2-1.webp` (Kawhi at the parade with the Finals MVP trophy) |
 | **6:41.70** | **CLIP 11** | **Voice pauses 6 s.** Pascal Siakam on The Old Man & the Three (JJ Redick's podcast): "I just don't want Curry to get 50" | clip fills the screen with its own sound |
 | 6:47.92 | L064 | Durant left for Brooklyn in twenty nineteen with two rings and two Finals MVPs, and the Warriors he left behind fell apart for a year. | `P09-D durant nets 2020-21` |
 
@@ -399,7 +399,6 @@ Footage is muted under the voice. Only clip slots play their own sound. Plays ru
 
 ## Still missing or not exact
 
-- L063: NEED: Raptors 2019 title celebration footage, then CLIP 11
 - L089: `P14-G draymond dunk 2017.jpg` (his fire on the floor). OPTIONAL: P14-B "superpowers" clip
 - L115: `W-04 austin reaves all the smoke` muted lead-in, then CLIP 13. NEAREST MATCH: no 2023 Lakers series footage yet
 - L125: NEED: 2003-04 hand-checking footage (a defender riding a ball handler)
