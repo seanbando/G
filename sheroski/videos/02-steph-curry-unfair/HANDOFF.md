@@ -67,6 +67,14 @@ Drive now has the Dec 11 uploads: subfolders "Clips - downloaded (witnesses and 
 
 **Next**: on the PC, download the Drive folder as a zip to Downloads, then check every video (resolution, game, jersey, score bug, date) and transcribe the clip-slot quotes by ear (Mark Jackson, Popovich, the witnesses), and adjust the script to the exact words. Voiceover only after that, with the creator's OK.
 
+## Update 2026-12-12, later: footage gathered
+- The creator downloaded 30 clips with yt-dlp (highest real resolution, YouTube's AI-upscaled "-sr" versions skipped) and uploaded them all to the shotlist folder. Codes: P02-A, P02-B, P02-B2, P03-D, P03-E, P04-ACD, P04-F, P05-A, P06-A (full OKC game), P08-E, P08-E2, P08-E3, P08-E4, P09-D, P09-D2, P10-A, P12-A, P12-A2, P15-A, P15-A2, P15-B, P17-B, P17-B2, P17-C, P17-C2, P19-A, P19-A2, P19-B, P20-B, P20-B2.
+- Resolutions (ffprobe on the PC): 17 are 1080p; 13 are 720p because that is the source's real top quality (2013-2021 uploads).
+- P03-A2 (2009 draft fan upload) was 576x324, not used. For the draft: P03-B photo + the vertical NBA Vault clip cropped to 16:9.
+- Not downloaded yet: P09-C Durant All The Smoke Ep 14 (link in shotlist).
+- Still no video: P03-C picks 1-6, P14-B "superpowers" (X only). Screenshots still to take: P04-E, P09-A, P14-C.
+- Download command used (PowerShell, one line per clip): yt-dlp -f "bv*[format_id!*=-sr]+ba/b[format_id!*=-sr]" -S "res,vcodec:h264,ext:mp4:m4a" --merge-output-format mp4 -o "NAME %(height)sp.%(ext)s" URL
+
 ## Creator's standing rules
 - Real footage fills the screen; graphics only if official-looking or quick, then back to basketball.
 - Plays run whole under commentary; no auto freezes, jumps or circles.
