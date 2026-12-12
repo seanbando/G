@@ -1,23 +1,30 @@
-# Buffett's Will: 90% Index Fund (famous-name + belief flip, rule 12 opener)
+# Buffett vs Wall Street (story voice: scene first, attitude, callback twist)
 Plain-words test: every line followable by someone who has never opened a brokerage app.
 
-Warren Buffett's will says to put 90% of his wife's money in an index fund. So why didn't he invest that way himself?
+Warren Buffett told all of Wall Street… that a boring fund your grandma could buy would beat their best players.
 
-90% in a cheap index fund of America's 500 biggest companies, 10% in safe government bonds.
+And one hedge fund guy said… bet.
 
-And he proved it. In 2008, he bet Wall Street pros $1 million that a plain index fund would beat their hand-picked hedge funds over ten years.
+Ten years. One million dollars to charity.
 
-The hedge funds averaged 2.2% a year. The index fund? 7.1%. Buffett won.
+It went so badly… he gave up before the ten years were even over.
 
-So why did he spend 60 years picking stocks?
+He picked five funds, each packed with hand-picked hedge funds. Wall Street's finest.
 
-Because he doesn't pick like you. He buys whole companies, like GEICO and BNSF Railway, and owns them for decades.
+Buffett picked… a plain index fund. America's 500 biggest companies. No picking at all.
 
-His advice for everyone else: don't try to pick winners. Own a slice of everything.
+Lazy.
 
-So when the most famous stock picker in the world planned for his wife, he didn't pick stocks.
+Ten years later, the hedge funds averaged 2.2% a year. The lazy fund? 7.1%.
+
+But here's the part nobody talks about.
+
+Buffett's own will says to put 90% of his wife's money… in that same kind of boring fund.
+
+Turns out the grandma fund… was good enough for Mrs. Buffett.
 
 ---
-Cover text: "WHY DIDN'T BUFFETT DO THIS HIMSELF?"
-Caption / pinned comment (not spoken, rule 11): "Would you follow Buffett's 90/10?"
-On screen only: "BERKSHIRE 2013 SHAREHOLDER LETTER" on the will; "2008–2017" on the bet; "NET OF FEES" by 2.2% / 7.1%; small note "Not financial advice."
+Delivery: the "…" are real pauses. "Lazy." is dry and sarcastic. Last line slower, smirking.
+Cover text: "BUFFETT BET WALL STREET $1 MILLION"
+Caption / pinned comment (not spoken, rule 11): "Would you take Buffett's side of the bet?"
+On screen only: "2008–2017" on the bet; "NET OF FEES" by 2.2% / 7.1%; "BERKSHIRE 2013 SHAREHOLDER LETTER" on the will; small note "Not financial advice."
