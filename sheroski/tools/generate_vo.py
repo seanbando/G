@@ -5,6 +5,7 @@ Usage (from the repo root):
     python sheroski/tools/generate_vo.py sheroski/videos/NN-slug --only 2,27,94  # test lines
     python sheroski/tools/generate_vo.py sheroski/videos/NN-slug --redo 12,47    # regenerate both takes
     python sheroski/tools/generate_vo.py sheroski/videos/NN-slug --build-only
+    python sheroski/tools/generate_vo.py sheroski/videos/NN-slug --takes a      # one take per line
 
 Reads <video>/voiceover-tts.md (lines "L001. text", grouped under "## P1" headings).
 Writes:
@@ -48,7 +49,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 
 
 def key():
-    return re.sub(r"\s+", "", open(os.path.join(ROOT, "elevenlabs-key.txt")).read())  # file has a stray space
+    path = os.path.join(ROOT, "elevenlabs-key.txt")
+    if not os.path.exists(path):  # cloud session: the proxy adds the real key
+        return "proxy-injected"
+    return re.sub(r"\s+", "", open(path).read())  # file has a stray space
 
 
 def load_lines(video):
@@ -191,13 +195,17 @@ def build(video, lines, clips=None):
     for ln in lines:
         words = len(ln["text"].split())
         m = {}
-        for take in "ab":
+        for take in TAKES:
             wav = os.path.join(tmp, f"{ln['id']}-{take}.wav")
             to_trimmed_wav(os.path.join(vo, f"L{ln['id']}-{take}.mp3"), wav)
             m[take] = measure(wav, words)
-        win, why = pick(m["a"], m["b"])
+        win, why = pick(m["a"], m["b"]) if len(m) == 2 else (TAKES[0], "single take")
         wav = os.path.join(tmp, f"{ln['id']}-{win}.wav")
         tighten(wav)
+        if ln["id"] in SPEED:  # vo-speed.json: {"001": 1.1} speeds a line up, pitch kept
+            sped = wav[:-4] + "-fast.wav"
+            ff("-i", wav, "-af", f"atempo={SPEED[ln['id']]}", "-ar", "44100", "-ac", "1", sped)
+            os.replace(sped, wav)
         after = measure(wav, words)
         picks.append((ln["id"], win, why))
         if rows:
@@ -270,7 +278,14 @@ def ids_arg(argv, flag):
     return {x.strip().zfill(3) for x in argv[argv.index(flag) + 1].split(",")} if flag in argv else set()
 
 
+TAKES = "ab"
+SPEED = {}
+
+
 def main(argv):
+    global TAKES
+    if "--takes" in argv:  # e.g. --takes a : one take per line (half the credits)
+        TAKES = argv[argv.index("--takes") + 1]
     video = argv[0].rstrip("/\\")
     lines = load_lines(video)
     only, redo = ids_arg(argv, "--only"), ids_arg(argv, "--redo")
@@ -283,7 +298,7 @@ def main(argv):
                 continue
             prev_t = lines[n - 1]["text"] if n else None
             next_t = lines[n + 1]["text"] if n + 1 < len(lines) else None
-            for take in "ab":
+            for take in TAKES:
                 path = os.path.join(vo, f"L{ln['id']}-{take}.mp3")
                 if os.path.exists(path) and ln["id"] not in redo:
                     continue
@@ -293,8 +308,11 @@ def main(argv):
             for name, status in ex.map(lambda j: generate(*j), jobs):
                 if status != "ok":
                     print(name, status)
+    sp = os.path.join(video, "vo-speed.json")
+    if os.path.exists(sp):
+        SPEED.update({k.zfill(3): float(v) for k, v in json.load(open(sp)).items() if not k.startswith("_")})
     todo = [ln for ln in lines if not only or ln["id"] in only]
-    missing = [ln["id"] for ln in todo for t in "ab" if not os.path.exists(os.path.join(vo, f"L{ln['id']}-{t}.mp3"))]
+    missing = [ln["id"] for ln in todo for t in TAKES if not os.path.exists(os.path.join(vo, f"L{ln['id']}-{t}.mp3"))]
     if missing:
         sys.exit(f"missing takes for lines: {','.join(sorted(set(missing)))}; rerun to retry")
     out, total = build(video, todo)
