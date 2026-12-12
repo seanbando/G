@@ -107,7 +107,7 @@ Footage first and the sound off under the voice, as in video 1. Graphics only if
 |---|---|---|
 | 1 | Screenshot of Butler's real Bat-signal post, then Butler and Curry together in the 2025 Houston series | "ON TRIAL" stamp over the Warriors logo |
 | 2 | Wide shots of teams firing threes from 2014 and today; Mark Jackson on the ABC broadcast, Christmas 2015 | Counter: 22.4 → 32.0 → 34.6; then the clip plays (CLIP 9) |
-| 3 | 2009 draft broadcast: Stern at the podium, Curry's draft-night handshake | Draft board, picks 1-7 |
+| 3 | Draft-night photos with Stern, 3x2 grid in pick order: Griffin, Thabeet (`hasheem.avif`, crop to faces and handshake), Harden (`james harden draft.webp`), Evans, Rubio (`88688074_display_image.avif`; `ricky rub.webp` if full screen), Flynn (`xxx-nba-draft-_806-16_9.webp`); then slow zoom on the group photo with Stern at "took the skinny guard from Davidson seventh" | Pick numbers 1-6 on the tiles, then "7" |
 | 4 | 2015 Finals clinch in Cleveland, Iguodala on LeBron; CLIP 17; photo of Barkley in the yellow "Jump shooting teams 1" shirt (`charles barkley 0-1.jpg`) | "67-15" |
 | 5 | 2015-16 three montage; MVP trophy | "402", "UNANIMOUS" |
 | 6 | OKC Feb 27, 2016: the full final possession | none, the clip plays (CLIP 2) |
@@ -118,7 +118,7 @@ Footage first and the sound off under the voice, as in video 1. Graphics only if
 | 11 | MSG Dec 14, 2021: the 2,974th three, the Curry-Allen hug, the 2,974 jersey handoff | none, the clip plays (CLIP 4) |
 | 12 | Allen's Celtics/Heat threes, then Curry's record | "1,300 games" vs "789 games" |
 | 13 | 2022 Finals Game 4 in Boston, Finals MVP trophy | "43 PTS · 10 REB" |
-| 14 | Draymond press conference after the punch (no fight video), Draymond yelling at the ref with Curry's hand on him (`screams-game-official-ray-acosta…webp`), the Gobert headlock (CLIP 21), the 2019 West finals Seth moment inside Seth's clip (CLIP 20), then Draymond's real Instagram story reposting Seth's clip (`its always love s dot.png`, flash about 1 s, crop to the caption), then a clean quote card | "5 GAMES" after the headlock; quote card: "It's always love S Dot! You be trying to go at my mans 🤣🤣🤣" (Draymond Green, Instagram story) |
+| 14 | Draymond press conference after the punch (no fight video), Curry and Poole talking at warmups (`curry jordan poole.webp`, recent photo, only right after the punch line), Draymond yelling at the ref with Curry's hand on him (`screams-game-official-ray-acosta…webp`), the Gobert headlock (CLIP 21), the 2019 West finals Seth moment inside Seth's clip (CLIP 20), then Draymond's real Instagram story reposting Seth's clip (`its always love s dot.png`, flash about 1 s, crop to the caption), then a clean quote card | "5 GAMES" after the headlock; quote card: "It's always love S Dot! You be trying to go at my mans 🤣🤣🤣" (Draymond Green, Instagram story) |
 | 15 | Splash Brothers montage, Klay in a Mavericks jersey, then CLIP 7 | none, the clip plays |
 | 16 | Paris 2024: Serbia semifinal, the gold medal threes, "night night" | none, the clip plays (CLIP 6) |
 | 17 | The 4,000th three (lost dribble, Moody's save, pump fake); defenses blitzing Curry far from the basket | "4,000" |
