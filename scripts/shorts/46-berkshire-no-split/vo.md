@@ -6,13 +6,13 @@ One Apple share is about $340. One share of his company, Berkshire? About $870,0
 
 When most companies get expensive, they split the stock. It's like cutting a pizza into more slices. Same pizza. Cheaper slice.
 
-Apple has done it five times. Nvidia did it in 2024. Buffett said no. Every single time.
+Apple has done it five times. Buffett said no. Every single time.
 
-In 1983, he wrote that a cheap share brings in the wrong buyers. People who flip it, not people who own it.
+He said cheap shares bring in people who flip it, not people who own it.
 
 So what if you only had a hundred bucks? You were locked out.
 
-In 1996, Wall Street tried to slice it for him. Firms planned funds selling tiny pieces of Berkshire, with fees on top.
+In 1996, Wall Street tried to slice it for him. Firms planned to sell tiny pieces of it, with fees on top.
 
 Buffett beat them to it. He made a baby share, worth one thirtieth of the big one.
 
