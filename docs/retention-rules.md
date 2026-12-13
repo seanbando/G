@@ -41,3 +41,20 @@ The last spoken line is the payoff (the held-back answer). Nothing after it: no 
 Line 1 = a surprising claim about something people already know (famous name, famous company, a number that sounds wrong) + the held-back question, both within ~3 s. The cover text repeats the question. No "every beginner should know" / syllabus openers.
 Evidence: Tesla board ("Tesla's board can legally fire Elon Musk tomorrow. So why haven't they?", question at ~3 s) kept ~72% at 8 s and got 5.4K. $1M by 65 (question at ~10 s), Buy Borrow Die (~13 s) and 5 Candles (no question) kept ~40-50% at 8 s and stalled at ~1.5K. Their middles were flat (holding fine); the leak was the opening.
 Also: frame 1 is motion, never the title card. The title card is the cover only.
+
+## Rule 13: the 6-step story check (Dec 13 2026, from a study of ~800 animated Shorts, 17 channels)
+Evidence: on the same channels, explainers got ~200K views and stories got 10-36M. Animation didn't change; the idea did.
+Run every story script through these steps:
+1. Open on the most surprising thing (price tag, check, number). No intro. (= rule 12)
+2. Who + what's at stake, in one sentence.
+3. The problem: someone doubts it, laughs at it, or a rule makes it impossible.
+4. The twist nobody sees coming.
+5. The answer at the end, as the reward. (= rule 11)
+6. Loop: the last line leads back into the first.
+Also: 35-60 s; cut any sentence that doesn't move the story; make the picture tell the story on mute; ask "if this wasn't my video, would I watch it?"
+Winning topic types: hidden reason behind everyday things; someone who beat the system with a loophole; someone laughed at who turned out right; something ordinary that caused something huge.
+
+## Rule 14: timing and the "already done?" check (Dec 13 2026)
+- Timing multiplies a topic: post when it's in the news or right before the event (their 6.8M Short was posted 5 days before Black Friday; later videos on the same topic got ~20K).
+- Before writing a famous story, check whether finance channels already covered it and how it did. Widely known + already done = swipe. (Applies to Ronald Wayne.)
+- Don't judge an idea by one flop on a small channel: the same idea got 357K on one channel and under 2K on another.
