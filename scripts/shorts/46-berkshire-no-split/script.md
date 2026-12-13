@@ -16,10 +16,10 @@ Reference: @viralmarketing.lab, "Why can't Mark Zuckerberg get fired like Jensen
 | 9 | "And he's not done" | 2010, baby share split 50x |
 | 10 | Debate question + GENIUS / PROBLEM buttons | Genius or ego? GENIUS / EGO |
 
-## Script (DRAFT)
-Why can't you buy one share of Berkshire like you buy Apple?
+## Script (FINAL)
+Why can't you buy one share of Warren Buffett's company like you buy Apple?
 
-One Apple share is about $340. One Berkshire share? About $870,000. And Warren Buffett did that on purpose. Here's why.
+One Apple share is about $340. One share of his company, Berkshire? About $870,000. And Warren Buffett did that on purpose. Here's why.
 
 When most companies get expensive, they split the stock. It's like cutting a pizza into more slices. Same pizza. Cheaper slice.
 
@@ -55,3 +55,14 @@ So was refusing to split genius... or ego?
 - Jan 2010: B split 50-for-1 (BNSF deal) -> B = 1/1500 of A (~$580).
 - Class A never split.
 - Buffett died Dec 1, 2026, age 96 (ABC7, Fox, NBC NY). Stepped down as chairman Sept 2026.
+
+## Rule 13 check
+1. Surprise first: $340 vs $870,000 inside 6 s.
+2. Who + stakes: Buffett, on purpose.
+3. Problem: everyone splits; $100 = locked out.
+4. Twist: Wall Street tried to slice it for him, he beat them; then he split the baby share 50x but never the original.
+5. Answer/reward at the end: never split, now 13% from $1M, the week he died.
+6. Loop: "genius or ego?" -> replay lands on "Why can't you buy...".
+Changed from v1: line 1 names Warren Buffett (beginners may not know "Berkshire"); Berkshire introduced in line 2.
+Timing (rule 14): post ASAP while Buffett's death (Dec 1) is news. Re-check BRK.A and AAPL prices the day of posting.
+Note: today apps sell fractional shares, so "locked out" is kept in past tense (before 1996).
