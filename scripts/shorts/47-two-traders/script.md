@@ -18,7 +18,7 @@ Reference: @bina.au_, "Two salesmen were selling the exact same car" (80 s, dark
 | 11 | "The first sold X. The second understood Y." | Traded the price / owned the company |
 | 12 | Closing principle | Market pays for waiting |
 
-## Script (DRAFT)
+## Script (FINAL)
 Two friends bought the exact same stock on the exact same day.
 
 The one who knew less about trading made more money. Here's why.

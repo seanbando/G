@@ -27,3 +27,9 @@ Skip: "same $200, start at 25 vs 35" race (too close to Race to $10K / three fri
 - 10,000 bitcoin for two pizzas (May 22 2010).
 - Kodak invented the digital camera (1975) and went bankrupt (2012).
 Topic rotation rule: max one "index funds / S&P 500 wins" video per 10 posts (One Pick, $1M by 65, Index Funds, Buffett already used it).
+
+## SAVED: do after video 47 (two traders)
+- **Why can't you buy Berkshire like Apple?** Script drafted: scripts/shorts/46-berkshire-no-split/script.md
+  - Copies the @viralmarketing.lab "Why can't Zuckerberg get fired like Jensen Huang?" format beat for beat.
+  - Timely: Buffett died Dec 1, 2026; BRK.A ~$870K, ~13% from $1M. Re-check prices on posting day.
+- Queue order: 47 two traders -> 46 Berkshire -> Ronald Wayne (after Ferrari).
