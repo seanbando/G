@@ -19,7 +19,7 @@ Reference: @viralmarketing.lab, "Why can't Mark Zuckerberg get fired like Jensen
 ## Script (FINAL)
 Why can't you buy one share of Warren Buffett's company like you buy Apple?
 
-One Apple share is about $340. One share of his company, Berkshire? About $870,000. And Warren Buffett did that on purpose. Here's why.
+One Apple share is about $340. One share of his company, Berkshire? About $870,000. And he did that on purpose. Here's why.
 
 When most companies get expensive, they split the stock. It's like cutting a pizza into more slices. Same pizza. Cheaper slice.
 
