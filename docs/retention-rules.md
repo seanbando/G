@@ -69,3 +69,10 @@ Why: we can't hold 70% stayed-to-watch yet, retention falls steadily second by s
 ## VO pipeline update (Dec 14 2026): cleaner sound
 Raspy/"autotune" sound came from processing, not the voice: (1) ffmpeg atempo time-stretch adds a phasey warble; (2) three lossy MP3 encodes in a row (ElevenLabs 128k -> atempo MP3 -> trim MP3).
 New default: `python3 tools/one_take.py vo.md audio/X-raw.mp3 --speed 1.08 --format mp3_44100_192` (ElevenLabs speeds it natively, best format our tier allows; pcm_44100 needs Pro), then gentle_trim straight from that file. No atempo. One extra encode only.
+
+## Rule 16: action lines (Dec 14 2026)
+Tell the story as things a person DOES, in order. Numbers arrive as the result of an action, never as the subject of the sentence.
+- Bad: "He lost $300." Good: "When he flips the phone back over, he's down $300."
+- Show the lesson, don't say it: the viewer infers the mistake from what the character does next ("puts the phone face down" = no exit plan).
+- End on an image that calls back to the start (the day-one screenshot still in the group chat), not a stated moral.
+- Exception: line 1 may still be a surprising number + question (rule 12; our best IG hook data). The evidence for no-number openings came from long-form YouTube (81K and 357K views), not Shorts.
