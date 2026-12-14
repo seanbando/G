@@ -88,3 +88,13 @@ Tell the story as things a person DOES, in order. Numbers arrive as the result o
 Our reels: 50-67 s, ~32% skip, ~1.5-3K views = her 1,600 row on length. Her numbers are one creator's examples, not proof, but they match our own data.
 Hook swaps from the "5 hooks worth stealing" grid (bad -> better -> best): controversial topic -> challenge an opinion -> more comments; expose a problem -> secret solution -> watch for the answer; common belief -> debunk a myth -> spark curiosity; boring hook -> relatable scenario -> grab attention.
 Topic: go broad + niche (money everyone has: paychecks, rent, famous companies) rather than a narrow audience.
+
+## Rule 17: hooks worth stealing (Dec 14 2026, from the "5 hooks worth stealing" grid)
+Always upgrade a hook from the left column to the right one. Each row with a CashleyFinance example:
+| Weak (red) | Better (yellow) | Best (green), what it earns | Our example |
+|---|---|---|---|
+| Controversial topic | Challenge an opinion | More comments | "Paying off your car early is a waste of money." |
+| Expose a problem | Secret solution | Watch for the answer | "97% of day traders lost money. Here's the fix." |
+| Common belief | Debunk a myth | Spark curiosity | "Your bank account isn't safe from inflation. Here's why." |
+| Boring hook | Relatable scenario | Grab attention | "You just got your first paycheck and it's $300 less than you thought." |
+Check every line 1 against this table before recording. It still has to pass rule 12 (surprising claim + question by ~3 s) and the facts check.
