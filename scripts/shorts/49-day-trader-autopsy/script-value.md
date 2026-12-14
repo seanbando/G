@@ -1,5 +1,5 @@
-# 49 Day trader: VALUE version with the real terms. DRAFT, not recorded.
-In Brazil, 97% of day traders who lasted a year lost money. A $10,000 account can die in three months. Here's what not to do.
+# 49 Day trader: VALUE version with the real terms. FINAL.
+In one study, 97% of day traders who lasted a year lost money. A $10,000 account can die in three months. Here's what not to do.
 
 Day one, Jay makes $2,000 and screenshots it.
 
