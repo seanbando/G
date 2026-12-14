@@ -1,68 +1,70 @@
-# 49: How a day trading account dies: storyboard (fast-coverage style)
+# 49: How a $10,000 day trading account dies: storyboard (action version, fast-coverage style)
 
-**NOTE: timings below are from the previous take. The hook changed after the fact review; re-time from the new words.json after re-recording.**
+VO: audio/day-trader-FULL.mp3 (44.2 s, action version, $10K). Timings from words.json. 30 fps, 1080x1920.
+Style: docs/visual-format-travel.md + Dec 14 update (new shot every 1.5-2 s, 3-4 angles per place, whip-blur or zoom-into-object transitions, a macro shot, a live counter, face close-ups on punch words) + rule 16 (show the action, the number is the result).
 
-VO: audio/day-trader-FULL.mp3 (38.0 s). Timings from words.json. 30 fps, 1080x1920.
-Style: docs/visual-format-travel.md + Dec 14 update (new shot every 1.5-2 s, each place from 3-4 angles, whip-blur or zoom-into-object transitions, a macro shot, a live counter, face close-ups on punch words).
-
-**Cast:** Jay (the trader). Background extras in the graveyard only.
-**Object:** Jay's phone. Its screen shows a LIVE account counter the whole video, and the 5 step stickers get slapped onto the case one by one: 1 OVERCONFIDENT, 2 BET TOO BIG, 3 NO EXIT PLAN, 4 REVENGE TRADE, 5 OVERTRADING.
-**Counter path:** $1,000 → $1,200 → (bets half) → $900 → $600 → ticks down to $140.
+**Cast:** Jay. Group-chat friends appear only as chat bubbles (no faces).
+**Object:** Jay's phone. Screen = live balance counter + the group chat. The 5 stickers slap onto its case as each mistake HAPPENS (never spoken): 1 OVERCONFIDENT, 2 BET TOO BIG, 3 NO EXIT PLAN, 4 REVENGE TRADE, 5 OVERTRADING.
+**Balance path:** $10,000 → $12,000 → (half in) → $9,000 → $6,500 → ticks down → $1,400.
 
 **Places:**
-- A: neon "ACCOUNT GRAVEYARD" at night. Rows of cracked phones stuck in the ground like tombstones, each screen showing $0. Cold purple.
-- B: Jay's bedroom by day, warm yellow (winning).
-- C: the same bedroom at night, cold blue, lit only by the phone and monitor (losing).
-- Back to A for the ending.
+- A: neon ACCOUNT GRAVEYARD at night: cracked phones stuck in the ground like tombstones, each with a different mix of stickers. Cold purple.
+- B: Jay's bedroom by day, warm yellow.
+- C: the same bedroom at night, cold blue, lit only by the phone.
+- D: week-six montage: car at a red light, bathroom stall, office desk (each one colour: red, white, grey).
 
-**On screen from frame 1:** "Study: Brazilian equity-futures day traders who kept going 300+ trading days, started 2013-2015." (small, top corner, first 5 s).
+**Required on-screen notes:**
+- 0-5 s, top corner: "Study: Brazilian equity-futures day traders who kept going 300+ trading days, started 2013-2015."
+- Last 3 s, bottom corner: "Jay is a made-up example."
 
-| Time | Exact line | Place | Shots (each 1-2 s, every shot drifts or pushes) | Snap word (frame) | Transition out |
+| Time | Exact line | Place | Shots (1-2 s each, every shot pushes or drifts) | Snap word (frame) | Transition out |
 |---|---|---|---|---|---|
-| 0.00–2.22 | 97% of day traders lost money. | A | 1) Frame 1 in motion: pull back fast off a cracked phone screen reading $0. 2) Wide: 100 phone tombstones, and 97 of them flicker red one after another like a wave. "97%" sits on a neon cemetery gate sign. | 97 (0); money (67) = close-up of a red screen going $0 | Continuous. |
-| 2.98–5.46 | And almost all of them lost it the exact same way. | A | 3) Low dolly along a row of tombstones: each case carries a different mix of stickers (some 1, some 3, some all 5). 4) Macro on one case: the 5 stickers, blurred. | way (164) = snap macro on the stickers | One cracked phone lights up green and the camera zooms INTO its screen → B. |
-| 6.20–10.62 | Meet Jay. $1,000. Day one, he makes $200. Easy. | B | 5) Out of the phone screen: Jay on his bed in warm sun, phone in hand (name tag JAY). 6) Close-up of the phone counter: $1,000. 7) Jay taps BUY. 8) MACRO: the counter digits roll to $1,200. 9) Jay's face: smug grin, "Easy." | $200 (283) = macro on the rolling digits | Continuous. |
-| 11.52–13.02 | Suddenly, he thinks he's good at this. | B | 10) Jay pops sunglasses on; a sticker slaps onto the phone case: 1 OVERCONFIDENT. 11) Low angle: he poses in the mirror like a pro. | sticker at 11.52 (346); good (383) = face close-up, eyebrows up | Continuous. |
-| 13.64–16.86 | Next trade, he bets bigger. Half his account. It drops. | B → C | 12) Sticker: 2 BET TOO BIG. 13) Jay drags a slider to 50% and the counter splits in half visually. 14) Hard snap: the sun drops out of the window, the room goes cold blue (same angle, relit). | half (470); drops (506) = room relights to night | Same room relit → C. |
-| 17.70–21.86 | And he never planned when to get out. He just holds... and hopes. Down $300. | C | 15) Sticker: 3 NO EXIT PLAN. 16) Close-up: Jay's thumb hovers over SELL, then pulls back. 17) Wide: Jay holding the phone with both hands like a prayer. 18) Counter ticks down live: $1,200 → $900, red. | $300 (656) = macro on the red digits | Continuous. |
-| 23.24–26.78 | Now he's mad. He jumps right back in to win it back. Down again. | C | 19) Sticker: 4 REVENGE TRADE. 20) Face close-up: angry, vein popping. 21) Jay slams BUY. Whip pan to the counter: $900 → $600. | mad (715) = face snap; again (803) = counter snap | Continuous. |
-| 27.52–31.52 | To catch up, he starts trading twenty times a day. Every trade costs a little. | C | 22) Sticker: 5 OVERTRADING. 23) Time-lapse: the window flips night/day 3 times and Jay's thumb blurs tapping. 24) Live counter: a "TRADES TODAY: 20" counter ticks up on screen. 25) MACRO: every tap chips a tiny coin off the counter into a jar labelled FEES. | 20 (869); little (946) = macro on the coin chip | Continuous. |
-| 32.06–33.92 | Three months later: $140 left. | C | 26) A wall calendar rips 3 pages. 27) Close-up: the phone, all 5 stickers on its case, counter: $140. Jay slumps, lit only by the screen. | $140 (998) | The phone slips out of his hand and falls; the camera falls with it, whip blur → A. |
-| 35.20–38.04 | Jay didn't lose to the market. He lost on day one. | A | 28) Jay's phone lands upright in the ground as tombstone #98. 29) Pan across the stock chart on a billboard behind the graveyard, calmly going up (the market is fine). 30) Push into Jay's phone screen: it flashes back to the day-one notification, "+$200 🎉". | market (1080) = snap to the billboard chart going up; day one (1123) = push to the notification | The "+$200 🎉" screen fills the frame and holds to the end (1141). The loop lands on frame 1 pulling back off a phone screen. |
+| 0.00–4.40 | In one study, 97% of day traders who lasted a year lost money. | A | 1) Frame 1 in motion: pull back off a cracked phone screen showing a group chat with a "+$2,000 🎉" screenshot (the loop from the end). 2) Reveal: it's one tombstone of 100. On "97", 97 of them flicker red in a wave across the field. 3) Close-up: one red screen reading $0. | 97 (38); money (132) | Continuous. |
+| 5.28–8.18 | Here's how a $10,000 account can die in three months. | A | 4) One phone in the front row still glows green: $10,000. 5) Fast push toward it. | die (218) | Zoom INTO the green screen → B. |
+| 9.10–14.62 | Day one, Jay's phone buzzes. Plus $2,000. He screenshots it and sends it to the group chat. | B | 6) Out of the screen: the phone buzzes on Jay's nightstand in warm sun. 7) Jay grabs it (name tag JAY). 8) MACRO: counter rolls $10,000 → $12,000. 9) Close-up thumb: screenshot flash. 10) Chat: the screenshot whooshes in, and 🔥🔥 replies pop. Sticker 1 OVERCONFIDENT slaps onto the case. 11) Jay's face: smug grin. | $2,000 (339); chat (439) | Continuous. |
+| 15.18–18.42 | Next morning, he drags the slider to half his account. It drops. | B → C | 12) Sunrise through the window, Jay at the desk. 13) Extreme close-up: thumb drags a slider to 50%. Sticker 2 BET TOO BIG. 14) On "drops": the sun cuts out and the same room relights cold blue (same angle). | half (517); drops (553) | Same room relit → C. |
+| 19.22–25.00 | His thumb hovers over sell... and he puts the phone face down. When he flips it back over, he's down $3,000. | C | 15) Macro: thumb trembling over a red SELL button. 16) He turns the phone face down on the desk (sound: soft thud). Sticker 3 NO EXIT PLAN slaps onto the case, now facing up. 17) Wide: Jay staring at the face-down phone, tapping his knee. 18) He flips it: counter $12,000 → $9,000, red. Face close-up: sinking. | sell (610); down (664); $3,000 (738) | Continuous. |
+| 26.08–28.58 | He opens the app and buys right back in. Down again. | C | 19) Jay jabs the screen hard. Sticker 4 REVENGE TRADE. 20) Whip pan to the counter: $9,000 → $6,500. 21) Face: jaw clenched. | again (857) | Whip blur → D. |
+| 28.92–35.72 | By week six, he's trading at red lights, in the bathroom, under his desk at work. Every tap shaves a little off. | D | 22) Calendar page "WEEK 6" flips past the lens. 23) Red light: Jay in the car, phone on the wheel (red). Sticker 5 OVERTRADING. 24) Bathroom stall, phone in hand (white). 25) Under the office desk, hiding the phone from the boss (grey). 26) MACRO: every tap chips a tiny coin off the balance into a FEES jar. | red lights (928); bathroom (961); desk (998); off (1072) | The FEES jar fills the frame and dissolves into the dark room → C. |
+| 36.46–39.64 | Three months later, he checks his balance in the dark. $1,400. | C | 27) Pitch-black bedroom; only the phone glows on Jay's face. 28) Close-up: all 5 stickers on the case. 29) Counter lands: $1,400. Jay doesn't move. | dark (1161); $1,400 (1185) | Continuous. |
+| 41.44–44.22 | And that screenshot from day one is still in the group chat. | C | 30) His thumb scrolls up the group chat. 31) Push in: the day-one "+$2,000 🎉" screenshot with the 🔥 replies, still there. | screenshot (1254); chat (1319) | The screenshot fills the screen and holds to the end (1327). The loop lands on frame 1: the same screenshot on a cracked phone in the graveyard. |
 
-About 30 shots in 38 s.
+About 31 shots in 44 s.
 
 ## Snap words (frame-exact @30 fps)
 | Word | Frame |
 |---|---|
-| 97 | 0 |
-| money | 67 |
-| way | 164 |
-| $200 | 283 |
-| good | 383 |
-| half | 470 |
-| drops | 506 |
-| $300 | 656 |
-| mad | 715 |
-| again | 803 |
-| 20 | 869 |
-| little | 946 |
-| $140 | 998 |
-| market | 1080 |
-| day one | 1123 |
+| 97 | 38 |
+| money | 132 |
+| die | 218 |
+| $2,000 | 339 |
+| chat | 439 |
+| half | 517 |
+| drops | 553 |
+| sell | 610 |
+| (face) down | 664 |
+| $3,000 | 738 |
+| again | 857 |
+| red lights | 928 |
+| bathroom | 961 |
+| desk | 998 |
+| off | 1072 |
+| dark | 1161 |
+| $1,400 | 1185 |
+| screenshot | 1254 |
+| chat (end) | 1319 |
 
-## Sticker pops (slap sound, 0.5 s large then shrink onto the case)
-| Sticker | Time | Frame |
-|---|---|---|
-| 1 OVERCONFIDENT | 11.52 | 346 |
-| 2 BET TOO BIG | 13.64 | 409 |
-| 3 NO EXIT PLAN | 17.70 | 531 |
-| 4 REVENGE TRADE | 23.24 | 697 |
-| 5 OVERTRADING | 27.52 | 826 |
+## Sticker pops (slap sound, 0.5 s large, then shrink onto the case)
+| Sticker | Action it lands on | Time | Frame |
+|---|---|---|---|
+| 1 OVERCONFIDENT | sends the screenshot | 13.88 | 416 |
+| 2 BET TOO BIG | drags the slider | 16.18 | 485 |
+| 3 NO EXIT PLAN | puts the phone face down | 21.30 | 639 |
+| 4 REVENGE TRADE | buys right back in | 27.14 | 814 |
+| 5 OVERTRADING | trading at red lights | 30.48 | 914 |
 
 ## Notes
-- Light tells the story: B warm yellow (winning) → C cold blue (losing) → A cold purple, with the billboard chart in warm green.
-- Twist visual: the market billboard goes UP while Jay's account goes to $140, so the problem was Jay, not the market.
+- Light tells the story: B warm (winning) → C cold blue (losing) → D one-colour montage → C pitch black.
+- Rule 16: no stated moral. The day-one screenshot is the ending and the loop.
 - Captions: one big word at a time, low center.
-- Small text at the end: "Jay is a made-up example."
 - Cover: WHY 97% OF DAY TRADERS LOSE MONEY.
