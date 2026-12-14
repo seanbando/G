@@ -1,19 +1,19 @@
 How a day trading account dies
 
-In one study, 97% of day traders who lasted a year lost money. Here's how a $1,000 account can die in three months.
+In one study, 97% of day traders who lasted a year lost money. Here's how a $10,000 account can die in three months.
 
-Meet Jay. Day one, he makes $200. Easy.
+Day one, Jay's phone buzzes. Plus $2,000. He screenshots it and sends it to the group chat.
 
-Suddenly, he thinks he's good at this.
+Next morning, he drags the slider to half his account.
 
-Next trade, he bets bigger. Half his account.
+It drops. His thumb hovers over sell... and he puts the phone face down.
 
-It drops. And he never planned when to get out. He just holds... and hopes. Down $300.
+When he flips it back over, he's down $3,000.
 
-Now he's mad. He jumps right back in to win it back. Down again.
+He opens the app and buys right back in. Down again.
 
-To catch up, he starts trading twenty times a day. Every trade costs a little.
+By week six, he's trading at red lights, in the bathroom, under his desk at work. Every tap shaves a little off.
 
-Three months later: $140 left.
+Three months later, he checks his balance in the dark. $1,400.
 
-Jay didn't lose to the market. He lost on day one.
+And that screenshot from day one is still in the group chat.

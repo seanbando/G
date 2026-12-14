@@ -4,7 +4,8 @@ Idea source: user's idea tool ("Why 99% of New Traders Lose Money in Their First
 Fixed: "99% in the first year" isn't backed by a study. The best-known number is 97% (Brazil, people who day traded 300+ days). Title uses 97%.
 Story form (rule 15): one trader, one account, five steps in order, instead of a list.
 
-## Script (FINAL, no spoken steps; steps shown as stickers on screen)
+## OLD version below (replaced by script-action.md, $10K, recorded Dec 14)
+## Script (no spoken steps)
 In one study, 97% of day traders who lasted a year lost money. Here's how a $1,000 account can die in three months.
 
 Meet Jay. Day one, he makes $200. Easy.
