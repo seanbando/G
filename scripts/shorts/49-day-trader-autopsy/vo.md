@@ -1,6 +1,6 @@
 How a day trading account dies
 
-One study found 97% of day traders who stuck with it lost money. And almost all of them lose it the same way.
+97% of day traders lost money. And almost all of them lost it the exact same way.
 
 Meet Jay. $1,000. Day one, he makes $200. Easy.
 

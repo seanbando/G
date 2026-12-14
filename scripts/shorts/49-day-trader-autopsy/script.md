@@ -5,7 +5,7 @@ Fixed: "99% in the first year" isn't backed by a study. The best-known number is
 Story form (rule 15): one trader, one account, five steps in order, instead of a list.
 
 ## Script (FINAL, no spoken steps; steps shown as stickers on screen)
-One study found 97% of day traders who stuck with it lost money. And almost all of them lose it the same way.
+97% of day traders lost money. And almost all of them lost it the exact same way.
 
 Meet Jay. $1,000. Day one, he makes $200. Easy.
 
@@ -35,6 +35,7 @@ Jay didn't lose to the market. He lost on day one.
 - Cover: WHY 97% OF DAY TRADERS LOSE MONEY
 - Live account counter on Jay's phone the whole video: $1,000 -> $1,200 -> ... -> $140 (one object).
 - Step cards as stickers on the phone case: 1 OVERCONFIDENT, 2 BET TOO BIG, 3 NO EXIT PLAN, 4 REVENGE TRADE, 5 OVERTRADING.
+- On screen from frame 1 (keeps it honest, rule 12 hook fix): "Study: Brazil, people who day traded 300+ days."
 - Small note: "Study: Chague et al. 2019, Brazil futures day traders. Example account is fictional."
 
 ## Caption (IG, short)
