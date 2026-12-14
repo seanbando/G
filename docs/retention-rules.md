@@ -14,7 +14,7 @@ Rules for every future script:
 1. Seconds 2-8 are the strongest part: the most surprising fact comes right after the hook ("Here's the wild part..."), never setup or definitions.
 2. End with a spoken send line ("Send this to your friend who...") plus a one-word/easy question ("Which one are you?", "Pick one: A or B?").
 3. Every video carries one lesson worth saving.
-4. Aim for 30-40 s (about 100-130 words).
+4. HARD CAP 45 s (about 125 words at our voice's pace). Aim for 35-45 s. (Dec 14 2026: recent scripts drifted to 55-67 s.)
 5. Real names and real money situations; no fiction or object-POV on CashleyFinance.
 6. The comparison or question should be visible on screen from frame 1.
 7. DROPPED (Dec 2026, didn't work for us): 10-second hook. Back to: hook lands in 2-3 s, juiciest fact right after.
@@ -51,10 +51,17 @@ Run every story script through these steps:
 4. The twist nobody sees coming.
 5. The answer at the end, as the reward. (= rule 11)
 6. Loop: the last line leads back into the first.
-Also: 35-60 s; cut any sentence that doesn't move the story; make the picture tell the story on mute; ask "if this wasn't my video, would I watch it?"
+Also: max 45 s (rule 4); cut any sentence that doesn't move the story; make the picture tell the story on mute; ask "if this wasn't my video, would I watch it?"
 Winning topic types: hidden reason behind everyday things; someone who beat the system with a loophole; someone laughed at who turned out right; something ordinary that caused something huge.
 
 ## Rule 14: timing and the "already done?" check (Dec 13 2026)
 - Timing multiplies a topic: post when it's in the news or right before the event (their 6.8M Short was posted 5 days before Black Friday; later videos on the same topic got ~20K).
 - Before writing a famous story, check whether finance channels already covered it and how it did. Widely known + already done = swipe. (Applies to Ronald Wayne.)
 - Don't judge an idea by one flop on a small channel: the same idea got 357K on one channel and under 2K on another.
+
+## Rule 15: the story filter (Dec 14 2026, user)
+Explain the idea as a story. Every line must either move the story forward or make it better. If it doesn't, cut it, even if it's true and interesting.
+- No lesson tacked on after the story ("Here's the psychology..."): the story is the lesson.
+- No spoken question at the end (rule 11): the question goes on screen and in the caption.
+- Check: read the script with each line removed. If the story still makes sense and nothing is lost, that line goes.
+Why: we can't hold 70% stayed-to-watch yet, retention falls steadily second by second, so every extra second costs viewers and average % watched.
