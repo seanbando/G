@@ -5,9 +5,9 @@ Fixed: "99% in the first year" isn't backed by a study. The best-known number is
 Story form (rule 15): one trader, one account, five steps in order, instead of a list.
 
 ## Script (FINAL, no spoken steps; steps shown as stickers on screen)
-97% of day traders lost money. And almost all of them lost it the exact same way.
+In one study, 97% of day traders who lasted a year lost money. Here's how a $1,000 account can die in three months.
 
-Meet Jay. $1,000. Day one, he makes $200. Easy.
+Meet Jay. Day one, he makes $200. Easy.
 
 Suddenly, he thinks he's good at this.
 
@@ -35,7 +35,7 @@ Jay didn't lose to the market. He lost on day one.
 - Cover: WHY 97% OF DAY TRADERS LOSE MONEY
 - Live account counter on Jay's phone the whole video: $1,000 -> $1,200 -> ... -> $140 (one object).
 - Step cards as stickers on the phone case: 1 OVERCONFIDENT, 2 BET TOO BIG, 3 NO EXIT PLAN, 4 REVENGE TRADE, 5 OVERTRADING.
-- On screen from frame 1 (keeps it honest, rule 12 hook fix): "Study: Brazil, people who day traded 300+ days."
+- On screen from frame 1 (keeps it honest, rule 12 hook fix): "Study: Brazilian equity-futures day traders who kept going 300+ trading days, started 2013-2015 (Chague et al. 2019). Jay is a made-up example."
 - Small note: "Study: Chague et al. 2019, Brazil futures day traders. Example account is fictional."
 
 ## Caption (IG, short)
@@ -47,3 +47,8 @@ Day trading for beginners, but backwards: the 5 ways accounts die 💀 Which ste
 - Barber, Lee, Liu & Odean (Taiwan): fewer than 1% of day traders are predictably profitable year after year.
 - "Every trade costs a little": with $0 commissions the cost is the spread (buy price vs sell price) and, on some products, fees.
 - Jay's numbers are a fictional example; label it.
+
+## Fact fixes (Dec 14 2026, from review)
+- 97% covers Brazilian equity-futures traders who continued 300+ trading days (started 2013-2015), not all day traders everywhere. Spoken line now says "in one study" and "who lasted a year" (300 trading days is about 1.2 years); full scope on screen.
+- Removed "almost all of them lose it the same way": the study measured results, not how people lost. Jay's five steps are now framed as one example ("Here's how a $1,000 account CAN die"), not a statistic.
+- Graveyard visual changed: phones carry DIFFERENT sticker mixes, not the same five.

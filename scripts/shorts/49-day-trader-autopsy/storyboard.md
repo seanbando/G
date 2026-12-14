@@ -1,5 +1,7 @@
 # 49: How a day trading account dies: storyboard (fast-coverage style)
 
+**NOTE: timings below are from the previous take. The hook changed after the fact review; re-time from the new words.json after re-recording.**
+
 VO: audio/day-trader-FULL.mp3 (38.0 s). Timings from words.json. 30 fps, 1080x1920.
 Style: docs/visual-format-travel.md + Dec 14 update (new shot every 1.5-2 s, each place from 3-4 angles, whip-blur or zoom-into-object transitions, a macro shot, a live counter, face close-ups on punch words).
 
@@ -13,12 +15,12 @@ Style: docs/visual-format-travel.md + Dec 14 update (new shot every 1.5-2 s, eac
 - C: the same bedroom at night, cold blue, lit only by the phone and monitor (losing).
 - Back to A for the ending.
 
-**On screen from frame 1:** "Study: Brazil, people who day traded 300+ days." (small, top corner, first 5 s).
+**On screen from frame 1:** "Study: Brazilian equity-futures day traders who kept going 300+ trading days, started 2013-2015." (small, top corner, first 5 s).
 
 | Time | Exact line | Place | Shots (each 1-2 s, every shot drifts or pushes) | Snap word (frame) | Transition out |
 |---|---|---|---|---|---|
 | 0.00–2.22 | 97% of day traders lost money. | A | 1) Frame 1 in motion: pull back fast off a cracked phone screen reading $0. 2) Wide: 100 phone tombstones, and 97 of them flicker red one after another like a wave. "97%" sits on a neon cemetery gate sign. | 97 (0); money (67) = close-up of a red screen going $0 | Continuous. |
-| 2.98–5.46 | And almost all of them lost it the exact same way. | A | 3) Low dolly along a row of tombstones: every screen has the same 5 stickers on its case. 4) Macro on one case: the 5 stickers, blurred. | way (164) = snap macro on the stickers | One cracked phone lights up green and the camera zooms INTO its screen → B. |
+| 2.98–5.46 | And almost all of them lost it the exact same way. | A | 3) Low dolly along a row of tombstones: each case carries a different mix of stickers (some 1, some 3, some all 5). 4) Macro on one case: the 5 stickers, blurred. | way (164) = snap macro on the stickers | One cracked phone lights up green and the camera zooms INTO its screen → B. |
 | 6.20–10.62 | Meet Jay. $1,000. Day one, he makes $200. Easy. | B | 5) Out of the phone screen: Jay on his bed in warm sun, phone in hand (name tag JAY). 6) Close-up of the phone counter: $1,000. 7) Jay taps BUY. 8) MACRO: the counter digits roll to $1,200. 9) Jay's face: smug grin, "Easy." | $200 (283) = macro on the rolling digits | Continuous. |
 | 11.52–13.02 | Suddenly, he thinks he's good at this. | B | 10) Jay pops sunglasses on; a sticker slaps onto the phone case: 1 OVERCONFIDENT. 11) Low angle: he poses in the mirror like a pro. | sticker at 11.52 (346); good (383) = face close-up, eyebrows up | Continuous. |
 | 13.64–16.86 | Next trade, he bets bigger. Half his account. It drops. | B → C | 12) Sticker: 2 BET TOO BIG. 13) Jay drags a slider to 50% and the counter splits in half visually. 14) Hard snap: the sun drops out of the window, the room goes cold blue (same angle, relit). | half (470); drops (506) = room relights to night | Same room relit → C. |

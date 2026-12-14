@@ -1,8 +1,8 @@
 How a day trading account dies
 
-97% of day traders lost money. And almost all of them lost it the exact same way.
+In one study, 97% of day traders who lasted a year lost money. Here's how a $1,000 account can die in three months.
 
-Meet Jay. $1,000. Day one, he makes $200. Easy.
+Meet Jay. Day one, he makes $200. Easy.
 
 Suddenly, he thinks he's good at this.
 
