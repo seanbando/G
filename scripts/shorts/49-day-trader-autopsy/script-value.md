@@ -1,7 +1,7 @@
 # 49 Day trader: VALUE version with the real terms. DRAFT, not recorded.
 In Brazil, 97% of day traders who lasted a year lost money. A $10,000 account can die in three months. Here's what not to do.
 
-Day one, Jay makes $2,000 and screenshots it. Overconfidence.
+Day one, Jay makes $2,000 and screenshots it.
 
 Next morning, he puts half his account on one trade. Way too big.
 
