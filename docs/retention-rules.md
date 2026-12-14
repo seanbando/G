@@ -14,7 +14,7 @@ Rules for every future script:
 1. Seconds 2-8 are the strongest part: the most surprising fact comes right after the hook ("Here's the wild part..."), never setup or definitions.
 2. End with a spoken send line ("Send this to your friend who...") plus a one-word/easy question ("Which one are you?", "Pick one: A or B?").
 3. Every video carries one lesson worth saving.
-4. HARD CAP 45 s (about 125 words at our voice's pace). Aim for 35-45 s. (Dec 14 2026: recent scripts drifted to 55-67 s.)
+4. Aim for 20-35 s (about 70-100 words). Hard cap 40 s. (Dec 14 2026: was 45 s; tightened after the Virality 101 length data below.)
 5. Real names and real money situations; no fiction or object-POV on CashleyFinance.
 6. The comparison or question should be visible on screen from frame 1.
 7. DROPPED (Dec 2026, didn't work for us): 10-second hook. Back to: hook lands in 2-3 s, juiciest fact right after.
@@ -76,3 +76,15 @@ Tell the story as things a person DOES, in order. Numbers arrive as the result o
 - Show the lesson, don't say it: the viewer infers the mistake from what the character does next ("puts the phone face down" = no exit plan).
 - End on an image that calls back to the start (the day-one screenshot still in the group chat), not a stated moral.
 - Exception: line 1 may still be a surprising number + question (rule 12; our best IG hook data). The evidence for no-number openings came from long-form YouTube (81K and 357K views), not Shorts.
+
+## Virality 101 data (Dec 14 2026, IG creator's breakdown of her own reels: views vs each factor)
+| Views | Length | Skip rate | Topic | Retention shape |
+|---|---|---|---|---|
+| 1.2M | 10-15 s | 20% | broad | small early dip, then flat |
+| 450K | 20-35 s | 30% | broad + niche | slow slide, drop at the very end |
+| 72.4K | 40-45 s | 40% | niche | sharp drop in the first seconds, then flat |
+| 1,600 | 50-55 s | 50% | specific problem | early drop + steep slide |
+| 240 | 60+ s | 60% | specific target audience | steep from the start |
+Our reels: 50-67 s, ~32% skip, ~1.5-3K views = her 1,600 row on length. Her numbers are one creator's examples, not proof, but they match our own data.
+Hook swaps from the "5 hooks worth stealing" grid (bad -> better -> best): controversial topic -> challenge an opinion -> more comments; expose a problem -> secret solution -> watch for the answer; common belief -> debunk a myth -> spark curiosity; boring hook -> relatable scenario -> grab attention.
+Topic: go broad + niche (money everyone has: paychecks, rent, famous companies) rather than a narrow audience.
