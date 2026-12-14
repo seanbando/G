@@ -4,20 +4,20 @@ Idea source: user's idea tool ("Why 99% of New Traders Lose Money in Their First
 Fixed: "99% in the first year" isn't backed by a study. The best-known number is 97% (Brazil, people who day traded 300+ days). Title uses 97%.
 Story form (rule 15): one trader, one account, five steps in order, instead of a list.
 
-## Script (DRAFT, ~110 words, ~38 s)
+## Script (FINAL, no spoken steps; steps shown as stickers on screen)
 One study found 97% of day traders who stuck with it lost money. And almost all of them lose it the same way.
 
 Meet Jay. $1,000. Day one, he makes $200. Easy.
 
-Step one: he thinks he's good at this.
+Suddenly, he thinks he's good at this.
 
-Step two: he bets bigger. Half his account on one trade.
+Next trade, he bets bigger. Half his account.
 
-It drops. Step three: he never planned when to get out. So he holds... and hopes. Down $300.
+It drops. And he never planned when to get out. He just holds... and hopes. Down $300.
 
-Step four: he's mad. He jumps right back in to win it back. Down again.
+Now he's mad. He jumps right back in to win it back. Down again.
 
-Step five: he trades twenty times a day to catch up, and every trade costs a little.
+To catch up, he starts trading twenty times a day. Every trade costs a little.
 
 Three months later: $140 left.
 

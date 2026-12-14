@@ -1,0 +1,48 @@
+# 49: How a day trading account dies (DRAFT)
+
+Idea source: user's idea tool ("Why 99% of New Traders Lose Money in Their First Year", 91/100). Twist kept: the loss autopsy, the five ways accounts die, in order.
+Fixed: "99% in the first year" isn't backed by a study. The best-known number is 97% (Brazil, people who day traded 300+ days). Title uses 97%.
+Story form (rule 15): one trader, one account, five steps in order, instead of a list.
+
+## Script (DRAFT, ~110 words, ~38 s)
+One study found 97% of day traders who stuck with it lost money. And almost all of them lose it the same way.
+
+Meet Jay. $1,000. Day one, he makes $200. Easy.
+
+Step one: he thinks he's good at this.
+
+Step two: he bets bigger. Half his account on one trade.
+
+It drops. Step three: he never planned when to get out. So he holds... and hopes. Down $300.
+
+Step four: he's mad. He jumps right back in to win it back. Down again.
+
+Step five: he trades twenty times a day to catch up, and every trade costs a little.
+
+Three months later: $140 left.
+
+Jay didn't lose to the market. He lost on day one.
+
+## Story check
+1. Surprise + question in 3 s: 97%, "the same way" (how?).
+2. Who/stakes: Jay, $1,000.
+3. Problem: each step makes it worse.
+4. Twist: the day-one WIN is what killed him.
+5. Payoff last: "He lost on day one."
+6. Loop: "day one" -> replay starts with the 97% line and Jay's day one.
+
+## On screen
+- Cover: WHY 97% OF DAY TRADERS LOSE MONEY
+- Live account counter on Jay's phone the whole video: $1,000 -> $1,200 -> ... -> $140 (one object).
+- Step cards as stickers on the phone case: 1 OVERCONFIDENT, 2 BET TOO BIG, 3 NO EXIT PLAN, 4 REVENGE TRADE, 5 OVERTRADING.
+- Small note: "Study: Chague et al. 2019, Brazil futures day traders. Example account is fictional."
+
+## Caption (IG, short)
+Day trading for beginners, but backwards: the 5 ways accounts die 💀 Which step got you? 👇
+#daytrading #daytradingforbeginners #investingforbeginners #stockmarket #trading
+
+## Facts
+- Chague, De-Losso & Giovannetti (2019), "Day Trading for a Living?": of Brazilian futures traders who day traded 300+ days, 97% lost money; only 1.1% earned more than minimum wage.
+- Barber, Lee, Liu & Odean (Taiwan): fewer than 1% of day traders are predictably profitable year after year.
+- "Every trade costs a little": with $0 commissions the cost is the spread (buy price vs sell price) and, on some products, fees.
+- Jay's numbers are a fictional example; label it.
