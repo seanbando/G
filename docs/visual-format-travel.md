@@ -22,3 +22,11 @@ Rules:
 15. Wide shots name one out-of-focus foreground thing for the camera to slide past.
 
 Don't: trim/re-time the VO (timings from the untrimmed audio), use labelled boxes/floating text/meters/banners, or put more than one idea in a section.
+
+## UPDATE Dec 14 2026: faster coverage (from @afterhourtheories, see docs/camera-reference-afterhour.md)
+Overrides rules 4-5 above:
+- New shot every 1.5-2 s (~15-20 per 30 s), cut on phrases; hit words get the biggest snap (close-up or macro).
+- Each place is covered from 3-4 angles (wide / face / object / macro) instead of one traveling move. Every shot keeps a slow push or drift.
+- Place changes: whip blur, or zoom INTO the object that becomes the next place.
+- At least one macro shot (inside the object) per video; a live counter for the key number; face reaction close-up on every punch word.
+- First 3 s: 3-4 shots, topic object/number on screen by 1 s.
