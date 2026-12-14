@@ -1,0 +1,599 @@
+{
+"words": [
+{
+"text": "One",
+"start": 0.0,
+"end": 0.26
+},
+{
+"text": "study",
+"start": 0.26,
+"end": 0.5
+},
+{
+"text": "found",
+"start": 0.5,
+"end": 0.86
+},
+{
+"text": "97",
+"start": 0.86,
+"end": 1.48
+},
+{
+"text": "%",
+"start": 1.48,
+"end": 1.94
+},
+{
+"text": "of",
+"start": 1.94,
+"end": 2.14
+},
+{
+"text": "day",
+"start": 2.14,
+"end": 2.34
+},
+{
+"text": "traders",
+"start": 2.34,
+"end": 2.66
+},
+{
+"text": "who",
+"start": 2.66,
+"end": 2.9
+},
+{
+"text": "stuck",
+"start": 2.9,
+"end": 3.22
+},
+{
+"text": "with",
+"start": 3.22,
+"end": 3.44
+},
+{
+"text": "it",
+"start": 3.44,
+"end": 3.7
+},
+{
+"text": "lost",
+"start": 3.7,
+"end": 4.1
+},
+{
+"text": "money,",
+"start": 4.1,
+"end": 4.6
+},
+{
+"text": "and",
+"start": 4.82,
+"end": 5.02
+},
+{
+"text": "almost",
+"start": 5.02,
+"end": 5.3
+},
+{
+"text": "all",
+"start": 5.3,
+"end": 5.68
+},
+{
+"text": "of",
+"start": 5.68,
+"end": 5.82
+},
+{
+"text": "them",
+"start": 5.82,
+"end": 6.02
+},
+{
+"text": "lose",
+"start": 6.02,
+"end": 6.22
+},
+{
+"text": "it",
+"start": 6.22,
+"end": 6.42
+},
+{
+"text": "the",
+"start": 6.42,
+"end": 6.52
+},
+{
+"text": "same",
+"start": 6.52,
+"end": 6.76
+},
+{
+"text": "way.",
+"start": 6.76,
+"end": 7.2
+},
+{
+"text": "Meet",
+"start": 7.54,
+"end": 7.54
+},
+{
+"text": "Jay,",
+"start": 7.54,
+"end": 7.88
+},
+{
+"text": "$1",
+"start": 8.28,
+"end": 8.44
+},
+{
+"text": ",000.",
+"start": 8.44,
+"end": 8.86
+},
+{
+"text": "Day",
+"start": 9.52,
+"end": 9.72
+},
+{
+"text": "1,",
+"start": 9.72,
+"end": 10.0
+},
+{
+"text": "he",
+"start": 10.34,
+"end": 10.42
+},
+{
+"text": "makes",
+"start": 10.42,
+"end": 10.6
+},
+{
+"text": "$200.",
+"start": 10.6,
+"end": 11.16
+},
+{
+"text": "Easy.",
+"start": 11.82,
+"end": 12.14
+},
+{
+"text": "Step",
+"start": 12.72,
+"end": 12.76
+},
+{
+"text": "1,",
+"start": 12.76,
+"end": 13.06
+},
+{
+"text": "he",
+"start": 13.28,
+"end": 13.44
+},
+{
+"text": "thinks",
+"start": 13.44,
+"end": 13.62
+},
+{
+"text": "he's",
+"start": 13.62,
+"end": 13.88
+},
+{
+"text": "good",
+"start": 13.88,
+"end": 14.0
+},
+{
+"text": "at",
+"start": 14.0,
+"end": 14.16
+},
+{
+"text": "this.",
+"start": 14.16,
+"end": 14.48
+},
+{
+"text": "Step",
+"start": 15.02,
+"end": 15.06
+},
+{
+"text": "2,",
+"start": 15.06,
+"end": 15.38
+},
+{
+"text": "he",
+"start": 15.68,
+"end": 15.8
+},
+{
+"text": "bets",
+"start": 15.8,
+"end": 16.04
+},
+{
+"text": "bigger.",
+"start": 16.04,
+"end": 16.48
+},
+{
+"text": "Half",
+"start": 16.88,
+"end": 17.08
+},
+{
+"text": "his",
+"start": 17.08,
+"end": 17.28
+},
+{
+"text": "account",
+"start": 17.28,
+"end": 17.58
+},
+{
+"text": "on",
+"start": 17.58,
+"end": 17.84
+},
+{
+"text": "one",
+"start": 17.84,
+"end": 18.14
+},
+{
+"text": "trade.",
+"start": 18.14,
+"end": 18.52
+},
+{
+"text": "It",
+"start": 18.82,
+"end": 18.94
+},
+{
+"text": "drops.",
+"start": 18.94,
+"end": 19.26
+},
+{
+"text": "Step",
+"start": 19.88,
+"end": 19.98
+},
+{
+"text": "3,",
+"start": 19.98,
+"end": 20.32
+},
+{
+"text": "he",
+"start": 20.58,
+"end": 20.72
+},
+{
+"text": "never",
+"start": 20.72,
+"end": 21.04
+},
+{
+"text": "planned",
+"start": 21.04,
+"end": 21.36
+},
+{
+"text": "when",
+"start": 21.36,
+"end": 21.58
+},
+{
+"text": "to",
+"start": 21.58,
+"end": 21.72
+},
+{
+"text": "get",
+"start": 21.72,
+"end": 21.86
+},
+{
+"text": "out.",
+"start": 21.86,
+"end": 22.14
+},
+{
+"text": "So",
+"start": 22.34,
+"end": 22.58
+},
+{
+"text": "he",
+"start": 22.58,
+"end": 22.72
+},
+{
+"text": "holds,",
+"start": 22.72,
+"end": 23.06
+},
+{
+"text": "and",
+"start": 23.46,
+"end": 23.66
+},
+{
+"text": "hopes.",
+"start": 23.66,
+"end": 24.04
+},
+{
+"text": "Down",
+"start": 24.6,
+"end": 24.7
+},
+{
+"text": "$300.",
+"start": 24.7,
+"end": 25.38
+},
+{
+"text": "Step",
+"start": 26.16,
+"end": 26.48
+},
+{
+"text": "4,",
+"start": 26.48,
+"end": 26.84
+},
+{
+"text": "he's",
+"start": 27.04,
+"end": 27.4
+},
+{
+"text": "mad.",
+"start": 27.4,
+"end": 27.76
+},
+{
+"text": "He",
+"start": 27.76,
+"end": 28.2
+},
+{
+"text": "jumps",
+"start": 28.2,
+"end": 28.42
+},
+{
+"text": "right",
+"start": 28.42,
+"end": 28.74
+},
+{
+"text": "back",
+"start": 28.74,
+"end": 28.98
+},
+{
+"text": "in",
+"start": 28.98,
+"end": 29.18
+},
+{
+"text": "to",
+"start": 29.18,
+"end": 29.36
+},
+{
+"text": "win",
+"start": 29.36,
+"end": 29.5
+},
+{
+"text": "it",
+"start": 29.5,
+"end": 29.62
+},
+{
+"text": "back.",
+"start": 29.62,
+"end": 29.98
+},
+{
+"text": "Down",
+"start": 30.28,
+"end": 30.4
+},
+{
+"text": "again.",
+"start": 30.4,
+"end": 30.74
+},
+{
+"text": "Step",
+"start": 31.34,
+"end": 31.34
+},
+{
+"text": "5,",
+"start": 31.34,
+"end": 31.76
+},
+{
+"text": "he",
+"start": 32.04,
+"end": 32.22
+},
+{
+"text": "trades",
+"start": 32.22,
+"end": 32.46
+},
+{
+"text": "20",
+"start": 32.46,
+"end": 32.9
+},
+{
+"text": "times",
+"start": 32.9,
+"end": 33.18
+},
+{
+"text": "a",
+"start": 33.18,
+"end": 33.38
+},
+{
+"text": "day",
+"start": 33.38,
+"end": 33.48
+},
+{
+"text": "to",
+"start": 33.48,
+"end": 33.66
+},
+{
+"text": "catch",
+"start": 33.66,
+"end": 33.84
+},
+{
+"text": "up,",
+"start": 33.84,
+"end": 34.16
+},
+{
+"text": "and",
+"start": 34.3,
+"end": 34.46
+},
+{
+"text": "every",
+"start": 34.46,
+"end": 34.84
+},
+{
+"text": "trade",
+"start": 34.84,
+"end": 35.18
+},
+{
+"text": "costs",
+"start": 35.18,
+"end": 35.48
+},
+{
+"text": "a",
+"start": 35.48,
+"end": 35.7
+},
+{
+"text": "little.",
+"start": 35.7,
+"end": 35.9
+},
+{
+"text": "Three",
+"start": 36.22,
+"end": 36.46
+},
+{
+"text": "months",
+"start": 36.46,
+"end": 36.64
+},
+{
+"text": "later,",
+"start": 36.64,
+"end": 37.08
+},
+{
+"text": "$140",
+"start": 37.48,
+"end": 38.18
+},
+{
+"text": "left.",
+"start": 38.18,
+"end": 38.88
+},
+{
+"text": "Jay",
+"start": 39.44,
+"end": 39.5
+},
+{
+"text": "didn't",
+"start": 39.5,
+"end": 39.84
+},
+{
+"text": "lose",
+"start": 39.84,
+"end": 39.94
+},
+{
+"text": "to",
+"start": 39.94,
+"end": 40.14
+},
+{
+"text": "the",
+"start": 40.14,
+"end": 40.26
+},
+{
+"text": "market.",
+"start": 40.26,
+"end": 40.54
+},
+{
+"text": "He",
+"start": 40.88,
+"end": 41.02
+},
+{
+"text": "lost",
+"start": 41.02,
+"end": 41.3
+},
+{
+"text": "on",
+"start": 41.3,
+"end": 41.74
+},
+{
+"text": "Day",
+"start": 41.74,
+"end": 41.96
+},
+{
+"text": "1.",
+"start": 41.96,
+"end": 42.28
+}
+]
+}

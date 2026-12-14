@@ -65,3 +65,7 @@ Explain the idea as a story. Every line must either move the story forward or ma
 - No spoken question at the end (rule 11): the question goes on screen and in the caption.
 - Check: read the script with each line removed. If the story still makes sense and nothing is lost, that line goes.
 Why: we can't hold 70% stayed-to-watch yet, retention falls steadily second by second, so every extra second costs viewers and average % watched.
+
+## VO pipeline update (Dec 14 2026): cleaner sound
+Raspy/"autotune" sound came from processing, not the voice: (1) ffmpeg atempo time-stretch adds a phasey warble; (2) three lossy MP3 encodes in a row (ElevenLabs 128k -> atempo MP3 -> trim MP3).
+New default: `python3 tools/one_take.py vo.md audio/X-raw.mp3 --speed 1.08 --format mp3_44100_192` (ElevenLabs speeds it natively, best format our tier allows; pcm_44100 needs Pro), then gentle_trim straight from that file. No atempo. One extra encode only.
