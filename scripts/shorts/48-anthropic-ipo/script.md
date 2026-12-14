@@ -13,7 +13,7 @@ You couldn't get that price. Regular people had to wait for the doors to open.
 
 When they finally did, the first price was $111.50. Already 34% higher.
 
-People poured in anyway. Record money from regular buyers.
+People poured in anyway.
 
 Then, within an hour, half that jump was gone.
 
