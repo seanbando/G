@@ -1,4 +1,4 @@
-# 49 Day trader: "start at 70" version (modern story arc, rule 18). DRAFT, not recorded.
+# 49 Day trader: "start at 70" version (modern story arc, rule 18). FINAL, recorded Dec 15 for the test.
 Jay turned $10,000 into $1,400 in three months. And on day one, he was up $2,000.
 
 That win is what killed him.
