@@ -98,3 +98,10 @@ Always upgrade a hook from the left column to the right one. Each row with a Cas
 | Common belief | Debunk a myth | Spark curiosity | "Your bank account isn't safe from inflation. Here's why." |
 | Boring hook | Relatable scenario | Grab attention | "You just got your first paycheck and it's $300 less than you thought." |
 Check every line 1 against this table before recording. It still has to pass rule 12 (surprising claim + question by ~3 s) and the facts check.
+
+## Rule 18: the modern story arc (Dec 15 2026)
+School arc (conflict, rising action, climax in the middle, falling action, resolution) is too slow: people give a post ~1.7 s on a phone (Facebook research cited in the source).
+1. Start at 70: the first 5 s feel like we dropped into a story already happening (Romeo and Juliet's opening tells you they die).
+2. Spike to 90 within 5-10 s: a contrast, contrarian take or shocking stat.
+3. No climax in the middle: stack small peaks one after another and rehook to the end. Never a falling action.
+Before recording, map every line 0-100. Mark the 70, the 90 and anything flat (under ~60); fix or cut the flat lines.
