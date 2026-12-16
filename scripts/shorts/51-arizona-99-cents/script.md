@@ -27,5 +27,5 @@ Target: about 90 words, which is roughly 30–33 s at 1.08 speed. Modern arc: st
 | ~1 billion 99¢ cans a year | ⚠️ reported, not company-audited | LA Times via reports |
 | Private, family-owned, no outside shareholders | ✅ | multiple |
 | 2025 tariffs raised can costs; "Right now, no. We have no plan to do it." | ✅ quote from NBC interview, Aug 2025 | NBC LA, Fortune 2025-08-11 |
-| Still 99¢ today (Dec 2026) | ⚠️ no 2026 report found of a hike. Re-check before posting | — |
+| Still 99¢ today (Dec 2026) | ✅ no company-wide hike announced. Prediction markets (Kalshi, Public.com) give ~3–4% odds of one before 2027. Some stores charge $1.99 (viral report, Apr 2026), which is the store's markup, not AriZona's price | Kalshi, Public.com, BroBible |
 | Line 7 "built a fortune" | Wording kept loose on purpose: the 99¢ cans are only part of revenue (about 25% reported) | — |
