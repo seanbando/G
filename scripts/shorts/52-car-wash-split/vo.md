@@ -1,21 +1,17 @@
 Car wash split
 
-Jay washed 80 cars Saturday. You washed 4. You went home with five times more money.
+Jay washed 80 cars on Saturday. You washed 10. You went home with three times more money.
 
-Jay charges 10 bucks. Line down the block. $800 by sundown.
+Jay charges 10 bucks a car. Line around the block. $800 by sundown.
 
-You charge $225 for a full detail. Four cars. $900.
+You charge $90 for a full detail. Ten cars. $900.
 
-Looks close. Then the costs hit.
+Looks close. Now the costs hit.
 
-Soap, water, towels: $5 a car. Jay's down $400.
+Every Jay wash burns $5 in soap, water and towels. That's $400 gone.
 
 Eighty cars is too much for one guy. He pays a buddy $150.
 
-Then a rushed towel scratches a Tesla. $100 to buff it out.
+Your details cost $15 each. $150 total. No helper.
 
-Your supplies? $20 a car. No helper. No scratches.
-
-Jay worked 12 hours for $150. That's $12.50 an hour.
-
-You worked 10 hours for $820. Eighty-two an hour.
+Jay keeps $250. You keep $750. Three times more, on an eighth of the cars.

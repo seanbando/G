@@ -3,156 +3,171 @@
 {
 "text": "Jay",
 "start": 0.0,
-"end": 0.24
+"end": 0.26
 },
 {
 "text": "washed",
-"start": 0.24,
-"end": 0.6
+"start": 0.26,
+"end": 0.58
 },
 {
 "text": "80",
-"start": 0.6,
-"end": 1.02
+"start": 0.58,
+"end": 0.98
 },
 {
 "text": "cars",
-"start": 1.02,
-"end": 1.34
+"start": 0.98,
+"end": 1.32
+},
+{
+"text": "on",
+"start": 1.32,
+"end": 1.56
 },
 {
 "text": "Saturday.",
-"start": 1.34,
-"end": 1.8
+"start": 1.56,
+"end": 1.92
 },
 {
 "text": "You",
-"start": 2.04,
-"end": 2.26
+"start": 2.26,
+"end": 2.44
 },
 {
 "text": "washed",
-"start": 2.26,
-"end": 2.56
+"start": 2.44,
+"end": 2.72
 },
 {
-"text": "4.",
-"start": 2.56,
-"end": 2.92
+"text": "10.",
+"start": 2.72,
+"end": 3.06
 },
 {
 "text": "You",
-"start": 3.16,
-"end": 3.28
-},
-{
-"text": "went",
-"start": 3.28,
+"start": 3.3,
 "end": 3.42
 },
 {
-"text": "home",
+"text": "went",
 "start": 3.42,
-"end": 3.62
+"end": 3.58
+},
+{
+"text": "home",
+"start": 3.58,
+"end": 3.82
 },
 {
 "text": "with",
-"start": 3.62,
-"end": 3.8
+"start": 3.82,
+"end": 4.0
 },
 {
-"text": "5",
-"start": 3.8,
-"end": 4.16
+"text": "3",
+"start": 4.0,
+"end": 4.36
 },
 {
 "text": "times",
-"start": 4.16,
-"end": 4.46
+"start": 4.36,
+"end": 4.7
 },
 {
 "text": "more",
-"start": 4.46,
-"end": 4.74
+"start": 4.7,
+"end": 5.0
 },
 {
 "text": "money.",
-"start": 4.74,
-"end": 5.02
+"start": 5.0,
+"end": 5.3
 },
 {
 "text": "Jay",
-"start": 5.3,
-"end": 5.44
+"start": 5.64,
+"end": 5.74
 },
 {
 "text": "charges",
-"start": 5.44,
-"end": 5.8
+"start": 5.74,
+"end": 6.1
 },
 {
 "text": "10",
-"start": 5.8,
-"end": 6.14
+"start": 6.1,
+"end": 6.46
 },
 {
-"text": "bucks.",
-"start": 6.14,
-"end": 6.52
+"text": "bucks",
+"start": 6.46,
+"end": 6.62
+},
+{
+"text": "a",
+"start": 6.62,
+"end": 6.82
+},
+{
+"text": "car.",
+"start": 6.82,
+"end": 7.12
 },
 {
 "text": "Line",
-"start": 6.8,
-"end": 7.04
+"start": 7.52,
+"end": 7.56
 },
 {
-"text": "down",
-"start": 7.04,
-"end": 7.26
+"text": "around",
+"start": 7.56,
+"end": 7.82
 },
 {
 "text": "the",
-"start": 7.26,
-"end": 7.4
+"start": 7.82,
+"end": 7.98
 },
 {
 "text": "block.",
-"start": 7.4,
-"end": 7.68
+"start": 7.98,
+"end": 8.28
 },
 {
 "text": "$800",
-"start": 8.02,
-"end": 8.42
+"start": 8.62,
+"end": 8.98
 },
 {
 "text": "by",
-"start": 8.42,
-"end": 8.92
+"start": 8.98,
+"end": 9.6
 },
 {
 "text": "sundown.",
-"start": 8.92,
-"end": 9.42
+"start": 9.6,
+"end": 10.12
 },
 {
 "text": "You",
-"start": 9.62,
-"end": 9.74
+"start": 10.32,
+"end": 10.46
 },
 {
 "text": "charge",
-"start": 9.74,
-"end": 9.98
+"start": 10.46,
+"end": 10.7
 },
 {
-"text": "$225",
-"start": 9.98,
-"end": 10.84
+"text": "$90",
+"start": 10.7,
+"end": 11.2
 },
 {
 "text": "for",
-"start": 10.84,
+"start": 11.2,
 "end": 11.7
 },
 {
@@ -163,372 +178,307 @@
 {
 "text": "full",
 "start": 11.84,
-"end": 12.08
+"end": 12.04
 },
 {
 "text": "detail.",
-"start": 12.08,
-"end": 12.5
+"start": 12.04,
+"end": 12.46
 },
 {
-"text": "4",
-"start": 12.84,
-"end": 13.04
+"text": "10",
+"start": 12.78,
+"end": 12.94
 },
 {
 "text": "cars.",
-"start": 13.04,
-"end": 13.34
+"start": 12.94,
+"end": 13.28
 },
 {
 "text": "$900.",
 "start": 13.82,
-"end": 14.26
+"end": 14.14
 },
 {
 "text": "Looks",
-"start": 14.9,
-"end": 15.06
+"start": 14.78,
+"end": 14.96
 },
 {
 "text": "close.",
-"start": 15.06,
-"end": 15.46
+"start": 14.96,
+"end": 15.32
 },
 {
-"text": "Then",
-"start": 15.98,
-"end": 16.12
+"text": "Now",
+"start": 15.78,
+"end": 15.94
 },
 {
 "text": "the",
-"start": 16.12,
-"end": 16.28
+"start": 15.94,
+"end": 16.12
 },
 {
 "text": "costs",
-"start": 16.28,
-"end": 16.56
+"start": 16.12,
+"end": 16.38
 },
 {
 "text": "hit.",
-"start": 16.56,
-"end": 16.86
+"start": 16.38,
+"end": 16.68
 },
 {
-"text": "Soap,",
-"start": 17.22,
-"end": 17.52
-},
-{
-"text": "water,",
-"start": 17.7,
-"end": 17.94
-},
-{
-"text": "towels,",
-"start": 18.7,
-"end": 18.7
-},
-{
-"text": "$5",
-"start": 19.0,
-"end": 19.34
-},
-{
-"text": "a",
-"start": 19.34,
-"end": 19.72
-},
-{
-"text": "car.",
-"start": 19.72,
-"end": 19.98
-},
-{
-"text": "Jay's",
-"start": 20.3,
-"end": 20.46
-},
-{
-"text": "down",
-"start": 20.46,
-"end": 20.66
-},
-{
-"text": "$400.",
-"start": 20.66,
-"end": 21.36
-},
-{
-"text": "80",
-"start": 22.0,
-"end": 22.28
-},
-{
-"text": "cars",
-"start": 22.28,
-"end": 22.6
-},
-{
-"text": "is",
-"start": 22.6,
-"end": 22.8
-},
-{
-"text": "too",
-"start": 22.8,
-"end": 23.12
-},
-{
-"text": "much",
-"start": 23.12,
-"end": 23.34
-},
-{
-"text": "for",
-"start": 23.34,
-"end": 23.54
-},
-{
-"text": "one",
-"start": 23.54,
-"end": 23.72
-},
-{
-"text": "guy.",
-"start": 23.72,
-"end": 23.98
-},
-{
-"text": "He",
-"start": 24.22,
-"end": 24.32
-},
-{
-"text": "pays",
-"start": 24.32,
-"end": 24.5
-},
-{
-"text": "a",
-"start": 24.5,
-"end": 24.68
-},
-{
-"text": "buddy",
-"start": 24.68,
-"end": 24.82
-},
-{
-"text": "$150.",
-"start": 24.82,
-"end": 25.72
-},
-{
-"text": "Then",
-"start": 26.42,
-"end": 26.76
-},
-{
-"text": "a",
-"start": 26.76,
-"end": 27.14
-},
-{
-"text": "rushed",
-"start": 27.14,
-"end": 27.34
-},
-{
-"text": "towel",
-"start": 27.34,
-"end": 27.78
-},
-{
-"text": "scratches",
-"start": 27.78,
-"end": 28.26
-},
-{
-"text": "a",
-"start": 28.26,
-"end": 28.5
-},
-{
-"text": "Tesla.",
-"start": 28.5,
-"end": 28.76
-},
-{
-"text": "$100",
-"start": 28.76,
-"end": 29.52
-},
-{
-"text": "to",
-"start": 29.52,
-"end": 30.0
-},
-{
-"text": "buff",
-"start": 30.0,
-"end": 30.16
-},
-{
-"text": "it",
-"start": 30.16,
-"end": 30.32
-},
-{
-"text": "out.",
-"start": 30.32,
-"end": 30.56
-},
-{
-"text": "Your",
-"start": 30.7,
-"end": 30.8
-},
-{
-"text": "supplies?",
-"start": 30.8,
-"end": 31.16
-},
-{
-"text": "$20",
-"start": 31.56,
-"end": 31.84
-},
-{
-"text": "a",
-"start": 31.84,
-"end": 32.22
-},
-{
-"text": "car.",
-"start": 32.22,
-"end": 32.46
-},
-{
-"text": "No",
-"start": 32.8,
-"end": 32.9
-},
-{
-"text": "helper.",
-"start": 32.9,
-"end": 33.22
-},
-{
-"text": "No",
-"start": 33.68,
-"end": 33.78
-},
-{
-"text": "scratches.",
-"start": 33.78,
-"end": 34.18
+"text": "Every",
+"start": 16.86,
+"end": 17.1
 },
 {
 "text": "Jay",
-"start": 34.84,
-"end": 34.84
+"start": 17.1,
+"end": 17.34
 },
 {
-"text": "worked",
-"start": 34.84,
-"end": 35.14
+"text": "wash",
+"start": 17.34,
+"end": 17.58
 },
 {
-"text": "12",
-"start": 35.14,
-"end": 35.6
+"text": "burns",
+"start": 17.58,
+"end": 17.92
 },
 {
-"text": "hours",
-"start": 35.6,
-"end": 35.92
+"text": "$5",
+"start": 17.92,
+"end": 18.46
 },
 {
-"text": "for",
-"start": 35.92,
-"end": 36.24
+"text": "in",
+"start": 18.46,
+"end": 18.9
 },
 {
-"text": "$150.",
-"start": 36.24,
-"end": 37.08
+"text": "soap,",
+"start": 18.9,
+"end": 19.24
+},
+{
+"text": "water,",
+"start": 19.64,
+"end": 19.74
+},
+{
+"text": "and",
+"start": 20.02,
+"end": 20.1
+},
+{
+"text": "towels.",
+"start": 20.1,
+"end": 20.48
 },
 {
 "text": "That's",
-"start": 37.58,
-"end": 38.0
+"start": 20.84,
+"end": 21.06
 },
 {
-"text": "$12",
-"start": 38.0,
-"end": 38.42
+"text": "$400",
+"start": 21.06,
+"end": 21.6
 },
 {
-"text": ".50",
-"start": 38.42,
-"end": 39.18
+"text": "gone.",
+"start": 21.6,
+"end": 22.32
 },
 {
-"text": "an",
-"start": 39.18,
-"end": 39.56
+"text": "80",
+"start": 22.62,
+"end": 22.82
 },
 {
-"text": "hour.",
-"start": 39.56,
-"end": 39.86
+"text": "cars",
+"start": 22.82,
+"end": 23.12
 },
 {
-"text": "You",
-"start": 40.04,
-"end": 40.16
+"text": "is",
+"start": 23.12,
+"end": 23.38
 },
 {
-"text": "worked",
-"start": 40.16,
-"end": 40.38
+"text": "too",
+"start": 23.38,
+"end": 23.68
 },
 {
-"text": "10",
-"start": 40.38,
-"end": 40.76
-},
-{
-"text": "hours",
-"start": 40.76,
-"end": 41.06
+"text": "much",
+"start": 23.68,
+"end": 23.92
 },
 {
 "text": "for",
-"start": 41.06,
-"end": 41.34
+"start": 23.92,
+"end": 24.12
 },
 {
-"text": "$820.",
-"start": 41.34,
-"end": 42.12
+"text": "one",
+"start": 24.12,
+"end": 24.3
 },
 {
-"text": "$82",
-"start": 42.82,
-"end": 43.14
+"text": "guy.",
+"start": 24.3,
+"end": 24.58
+},
+{
+"text": "He",
+"start": 24.78,
+"end": 24.92
+},
+{
+"text": "pays",
+"start": 24.92,
+"end": 25.1
+},
+{
+"text": "a",
+"start": 25.1,
+"end": 25.28
+},
+{
+"text": "buddy",
+"start": 25.28,
+"end": 25.44
+},
+{
+"text": "$150.",
+"start": 25.44,
+"end": 26.28
+},
+{
+"text": "Your",
+"start": 27.04,
+"end": 27.26
+},
+{
+"text": "details",
+"start": 27.26,
+"end": 27.66
+},
+{
+"text": "cost",
+"start": 27.66,
+"end": 27.98
+},
+{
+"text": "$15",
+"start": 27.98,
+"end": 28.62
+},
+{
+"text": "each.",
+"start": 28.62,
+"end": 29.12
+},
+{
+"text": "$150",
+"start": 29.12,
+"end": 30.24
+},
+{
+"text": "total.",
+"start": 30.24,
+"end": 30.92
+},
+{
+"text": "No",
+"start": 31.32,
+"end": 31.44
+},
+{
+"text": "helper.",
+"start": 31.44,
+"end": 31.82
+},
+{
+"text": "Jay",
+"start": 32.24,
+"end": 32.3
+},
+{
+"text": "keeps",
+"start": 32.3,
+"end": 32.6
+},
+{
+"text": "$250.",
+"start": 32.6,
+"end": 33.48
+},
+{
+"text": "You",
+"start": 34.14,
+"end": 34.46
+},
+{
+"text": "keep",
+"start": 34.46,
+"end": 34.72
+},
+{
+"text": "$750.",
+"start": 34.72,
+"end": 35.7
+},
+{
+"text": "3",
+"start": 36.32,
+"end": 36.66
+},
+{
+"text": "times",
+"start": 36.66,
+"end": 36.94
+},
+{
+"text": "more",
+"start": 36.94,
+"end": 37.34
+},
+{
+"text": "on",
+"start": 37.34,
+"end": 37.7
 },
 {
 "text": "an",
-"start": 43.14,
-"end": 43.46
+"start": 37.7,
+"end": 37.88
 },
 {
-"text": "hour.",
-"start": 43.46,
-"end": 43.68
+"text": "eighth",
+"start": 37.88,
+"end": 38.14
+},
+{
+"text": "of",
+"start": 38.14,
+"end": 38.34
+},
+{
+"text": "the",
+"start": 38.34,
+"end": 38.46
+},
+{
+"text": "cars.",
+"start": 38.46,
+"end": 38.72
 }
 ]
 }
