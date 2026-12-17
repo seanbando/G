@@ -33,3 +33,9 @@ Topic rotation rule: max one "index funds / S&P 500 wins" video per 10 posts (On
   - Copies the @viralmarketing.lab "Why can't Zuckerberg get fired like Jensen Huang?" format beat for beat.
   - Timely: Buffett died Dec 1, 2026; BRK.A ~$870K, ~13% from $1M. Re-check prices on posting day.
 - Queue order: 47 two traders -> 46 Berkshire -> Ronald Wayne (after Ferrari).
+
+## vidIQ outlier pull, Dec 17 2026 (IG + TikTok, money/business, last 30 days)
+Pattern: animated split-screen "A vs B, who kept more?" with live counters won big: pizza 3.8M (151x), employee vs boss 721K (163x), tulip traders 312K (996x). Company "how much did it keep?" breakdowns also hit (Walmart $188.8B: 411K, 266x).
+- **Pizza stands: 300 at $5 vs 45 at $20, who kept more?** (@coopera.coach, 3.8M). Our version: YOU vs Jay, made-up numbers labelled.
+- **Costco: makes $X, keeps how much? Most profit = membership fees** (Walmart breakdown format). Verify FY2025 numbers.
+- **Rockefeller's 40 drops → 39 drops of solder** (@santerreii, 362K, 193x). Verify the anecdote and savings figure.
