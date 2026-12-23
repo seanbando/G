@@ -7,6 +7,8 @@ description: Turn a bare video title or topic into a non-templated spoken YouTub
 
 The user gives a video title or topic—nothing else is required to start. You run a three-stage conversation that ends with a full spoken narration script, a short audit, and a compact visual-receipts list. You stop and wait for the user after Stage 1 and after Stage 2.
 
+**Sheroski videos:** if the video is for Sheroski (sb's NBA show), read the *Sheroski profile* at the end of this file before Stage 1. Where it clashes with anything above it, the profile wins.
+
 If the user asked for a script but gave no title or topic, ask for it in one line and wait. Stage 1 starts once you have it. Never require the user to supply sources; gathering and verifying material is your job unless they choose to paste notes or links.
 
 ## Purpose
@@ -162,3 +164,60 @@ Output **only** these three cleanly separated blocks—no greeting, no preamble,
 1. **The clean spoken narration** (plain paragraphs, ready to read or record).
 2. **`---` followed by `Audit`** (under 150 words unless reporting fixes: locked option name, pass/fail on the 5 checks, exact sentences repaired if any, and any beat adjusted to protect a fact).
 3. **`Visual Receipts`** (5 to 8 one-line bullets mapping key moments in the script to the specific Fact Bank documents, quotes, data points, or archival moments an editor should put on screen instead of generic stock or AI filler).
+
+---
+
+## Sheroski profile (sb's NBA show)
+
+These rules come from sb, the channel owner, and apply to every Sheroski script. Where they clash with the general writing rules above, these win. When sb says something new, sb wins. Facts stay fixed: every name, date, number and quote still comes from the Fact Bank, checked against primary sources.
+
+### Voice
+
+- Talk like you're breaking it down for the bros at the barbershop or in a PlayStation party chat. Relaxed, quick, opinionated and funny, but never sloppy with a fact. Never a documentary narrator, a news anchor, or fake hype.
+- Use the words a real fan uses, contractions, and the odd reaction a person would really say out loud. A reaction never takes the place of the next fact: the line after it gets back to the story.
+- A short, punchy line is fine when it's how you'd actually say it. A line that only exists for fake gravity ("And then everything changed.") is still banned.
+- The odd question to the viewer is fine, the way you'd ask your boys ("You know who they took instead?"). Keep it to a couple per script, and answer it straight away with a fact.
+- Natural first, always. No pattern on a timer: don't open turns with "but" over and over, and don't reuse the same transition. If a line sounds like a template or like AI, rewrite it the way you'd say it out loud.
+- In Stage 1, skip the spoken-register question for Sheroski: this is the voice. Still ask the runtime.
+
+### The hook (first 30 seconds)
+
+A viewer who clicked a title wants the proof right away. The Curry video kept about 200 of 1,200 viewers to 0:30 because its first 30 seconds proved nothing.
+
+- **0:00–0:05:** the main player and the title's claim, said over the real play that proves it. The first sentence is one surprising fact you can check, with the player's name in it.
+- **By 0:10:** the concrete charge: a number, a rule change, or a witness saying it on tape.
+- **By 0:30:** two to four payoffs planted as real facts whose ending isn't told yet. Never "what happened next shocked everyone".
+- **Before 0:30:** no stat tables, backstory, side characters or screenshots.
+- Breakouts also admit how the claim sounds, then promise the proof; say in one line how we know, by about 0:30; and give a quick idea of where this is going by 0:40, the way you'd tell a friend, never "in this video".
+
+At 175–200 words a minute: 0:05 is about 15 words, 0:10 about 30, 0:30 about 90, the first minute about 185.
+
+### Keeping people in
+
+- Plant one big loop in the first minute ("hold on to that night") and pay it off late. Plant smaller payoffs along the way too, and pay every one of them off. Nothing planted is left hanging.
+- Tell it like a story and a show, not a report: who wanted what, who stood in the way, what was at stake, and who came out looking bad. The drama comes from real facts, never from inflating them.
+- Keep the story moving with whatever it really has: a twist, a new problem, a reveal, a callback, a joke. Vary how each turn comes in. A new name, year or number about every 45 seconds is a rough guide, not a metronome.
+
+### Hot takes
+
+- Two or three flat opinions per script, each backed by one real fact from the Fact Bank. Give people something to argue about.
+- Say each one so it's clearly your take, never dressed up as fact. Never a false claim, never an insult to a real person.
+
+### Gags
+
+- A few jokes in the narration, the kind you'd crack with the bros, built on real facts of the story. List each one in the Audit so sb can cut any.
+- The best jokes usually live in the picture (visual irony, a callback, a perfectly timed reaction). Put those ideas in Visual Receipts.
+
+### Ending and pace
+
+- The ending answers the title in one line, then asks one specific question.
+- Speak at 175–200 words a minute (not 150).
+- Players can swear in their own clips; the narrator stays clean.
+
+### Sheroski additions to the audit and the output
+
+- **Hook check:** the player and claim land by word ~15, the charge by ~30, two to four planted payoffs by ~90, nothing banned before 0:30.
+- **Loop check:** the big loop is planted in the first ~185 words and paid off late; every smaller plant pays off.
+- **Barbershop test:** read every line out loud. Would a fan say it like that to friends? Fix any line that sounds like a narrator, an anchor or AI, and any repeated transition.
+- **Hot takes and gags:** list each hot take with the fact behind it, and each gag.
+- Add a fourth block after Visual Receipts: **`Pinned comment`**, one hot take for sb to pin.
