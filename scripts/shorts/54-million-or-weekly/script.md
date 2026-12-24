@@ -34,3 +34,9 @@ Target: about 85 words, roughly 29–32 s at ~180 wpm.
 | Keeps the million if he only spends the $70K return | ✅ in nominal terms, in an average year; inflation and bad years would shrink it. Covered by "example, not guaranteed" |
 | Real lotteries offer lump sum vs lifetime payments | ✅ Cash4Life / Lucky for Life offer "$1,000 a day for life" or a cash option |
 | Topic rule (max one "S&P wins" video per 10 posts) | ⚠️ this one leans on investing returns but never names index funds or the S&P. Fine unless you posted an index fund video recently |
+
+## v2 VO wording (tone + rhythm pass) — this is what gets recorded: vo.md
+- L1 merged into one flowing sentence; "Pick one" moved to the screen (it was a choppy stop).
+- Stress moved to the words that carry the meaning: LIFE, CHECKS, REST, NINETEEN, RIGHT, SEVENTY (the payoff number, not "seven"), MILLION.
+- One ellipsis only, right before the final payoff word.
+- "around year NINETEEN" (exact: 19.2 years).
