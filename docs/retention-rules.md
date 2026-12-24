@@ -111,3 +111,10 @@ Before recording, map every line 0-100. Mark the 70, the 90 and anything flat (u
 - The flat middle means the split screen with live counters held people. Keep this format.
 - The drop after about 33 s comes right after "You keep $750": once the payoff is out, people leave. End ON the payoff line; cut anything after it.
 - Comment and repost rates were 0.0%. Add an on-screen "Which side are you?" question plus a pinned comment, and a comment bait inside the video (pick a side).
+
+## Delivery / pacing (Dec 24, user feedback "pacing and the way you talk makes a big part")
+Measured pace: bank v3 151 wpm (felt slow/choppy), car wash 149, AriZona 176, day trader 169.
+- Target 170–185 wpm. Write for the ear, not the screen: link short beats into flowing sentences ("..., and ..."), use contractions.
+- No colon/list lines ("Savings rate: 0.39%."). They read like a spreadsheet.
+- Say numbers the way people talk ("a thousand bucks", "less than half a percent", "about four bucks"); put the exact figure on screen.
+- Record at ElevenLabs native speed 1.12–1.15 (not ffmpeg atempo), gaps --keep 0.10–0.15.
