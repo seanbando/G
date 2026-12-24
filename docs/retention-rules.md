@@ -118,3 +118,10 @@ Measured pace: bank v3 151 wpm (felt slow/choppy), car wash 149, AriZona 176, da
 - No colon/list lines ("Savings rate: 0.39%."). They read like a spreadsheet.
 - Say numbers the way people talk ("a thousand bucks", "less than half a percent", "about four bucks"); put the exact figure on screen.
 - Record at ElevenLabs native speed 1.12–1.15 (not ffmpeg atempo), gaps --keep 0.10–0.15.
+
+### Reference: @viralrolloutlabs "learn how to speak" (same line said 4 ways)
+1. BAD, rushing: no pauses, one flat run.
+2. Better, dragging: every word evenly spaced and stretched (this was our bank v3 VO).
+3. Good, rhythmic: words grouped into phrases, short pause between phrases ("If you want to go viral, • you need to learn how to speak").
+4. BEST, tone + rhythm: phrases plus a pitch lift on the key word of each phrase.
+How we write it for ElevenLabs: commas join phrases, one full stop per idea, ONE punch word per line in CAPS, an ellipsis only right before a payoff number.
