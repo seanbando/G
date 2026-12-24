@@ -18,7 +18,7 @@ Editing rules live in Drive: `sheroski-video-editing/SKILL.md` (plus `references
 ## Left, in order
 
 1. **Download batch three** (bottom of `download-clips.ps1`): the MPJ and Jontay Curious Mike episode (P07-E), plus the two missing Brunson clips (P18-A, P20-A). Upload them to the same Drive folder.
-2. **Clean up Drive.** Three duplicates sit loose in the main shotlist folder (P08-C Beasley news, P05-E JR, P06-C2 Rivers backup). The copies inside `dumbest-decisions` are the same files. Delete the loose ones only on sb's yes.
+2. ~~Clean up Drive.~~ Done Dec 24: the three loose duplicates went to Drive's trash.
 3. **Check every clip** (on the PC, with ffprobe and frames): right player, jersey, game, score bug, no watermark or channel logo, and the real resolution. Weak spots to look at first:
    - P05-A, JR's Game 1 sequence (CLIP 1), is 720p. Look for a 1080p copy.
    - P09-A Darko (CLIP 4), P09-B 2003 draft, and P11-A KG and Pierce intro are 480p. Darko goes in the clean frame and stays short. For KG and Pierce, swap in game footage in Nets black.
@@ -29,7 +29,12 @@ Editing rules live in Drive: `sheroski-video-editing/SKILL.md` (plus `references
    - CLIP 3B, Jontay on Curious Mike: pick the strongest 6–8 seconds about the ban. Give sb the exact words; nothing goes in the script until sb picks. Anything new he says (like the $500M) needs a source in the Fact Bank first.
    - CLIP 6, Fox: "be able to outrun" Anunoby. (P19-B)
 5. **Stills.**
-   - Free Wikimedia photos: Luka and SGA for the thumbnail, and Jontay with MPJ if a good one exists. Credit the photographers in the description.
+   - Free Wikimedia photos (the cloud chat was rate-limited by Wikimedia, so grab these on the PC from each file's Commons page, "Original file"):
+     - Luka: `File:Luka_Doncic_(51177393625).jpg`, Mavs vs Cavs, May 9, 2021, by Erik Drost, CC BY 2.0
+     - SGA: `File:OKC_Thunder_at_Washington_Wizards_(51815871018).jpg`, Jan 11, 2022, by All-Pro Reels (check the license on the page)
+     - MPJ: `File:Michael_Porter_Nuggets.jpg`, Jan 4, 2020, by All-Pro Reels, CC BY-SA 2.0
+     - Jontay: no free photo on Commons. For the "little brother" line, use the two of them side by side from the Curious Mike episode (P07-E).
+     - Credit each photographer and license in the description.
    - sb screenshots these 4:
      - the Thunder's July 10, 2019 release
      - the NBA's Ja statement (June 16, 2023)
