@@ -45,3 +45,4 @@ Pattern: animated split-screen "A vs B, who kept more?" with live counters won b
 - **Why can millennials afford Labubus but not houses?** (@thetoycoach, 78K, 148x). 1988 prices vs now. Verify home price / income data.
 - Format proof: 3D-animated short story (@dropship, 936K, 113x) = our cast style works.
 - Also: "home sales worse than 2008?!" (housing, 70x).
+- Note Dec 24: user already made Buy, Borrow, Die. Labubu/housing check: new-home price ÷ median income was ~4.1x in 1988 ($112,500 / $27,225) vs ~4.5x now ($393,300 Q3 2026 / $87,460 2025). Gap is smaller than the reel implies; weak unless reframed (e.g. down payment + mortgage rates).
