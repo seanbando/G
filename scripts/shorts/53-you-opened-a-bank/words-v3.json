@@ -1,0 +1,449 @@
+{
+"words": [
+{
+"text": "Jay",
+"start": 0.0,
+"end": 0.28
+},
+{
+"text": "put",
+"start": 0.28,
+"end": 0.54
+},
+{
+"text": "$1",
+"start": 0.54,
+"end": 0.92
+},
+{
+"text": ",000",
+"start": 0.92,
+"end": 1.3
+},
+{
+"text": "in",
+"start": 1.3,
+"end": 1.72
+},
+{
+"text": "the",
+"start": 1.72,
+"end": 1.86
+},
+{
+"text": "bank.",
+"start": 1.86,
+"end": 2.14
+},
+{
+"text": "Maya",
+"start": 2.64,
+"end": 2.66
+},
+{
+"text": "borrowed",
+"start": 2.66,
+"end": 3.02
+},
+{
+"text": "$1",
+"start": 3.02,
+"end": 3.42
+},
+{
+"text": ",000",
+"start": 3.42,
+"end": 3.78
+},
+{
+"text": "from",
+"start": 3.78,
+"end": 4.28
+},
+{
+"text": "it.",
+"start": 4.28,
+"end": 4.48
+},
+{
+"text": "The",
+"start": 4.6,
+"end": 4.68
+},
+{
+"text": "bank",
+"start": 4.68,
+"end": 4.92
+},
+{
+"text": "made",
+"start": 4.92,
+"end": 5.2
+},
+{
+"text": "money",
+"start": 5.2,
+"end": 5.46
+},
+{
+"text": "off",
+"start": 5.46,
+"end": 5.72
+},
+{
+"text": "both.",
+"start": 5.72,
+"end": 6.06
+},
+{
+"text": "Jay's",
+"start": 6.64,
+"end": 6.82
+},
+{
+"text": "savings",
+"start": 6.82,
+"end": 7.12
+},
+{
+"text": "rate,",
+"start": 7.12,
+"end": 7.48
+},
+{
+"text": "0",
+"start": 7.64,
+"end": 7.92
+},
+{
+"text": ".39%.",
+"start": 7.92,
+"end": 9.28
+},
+{
+"text": "After",
+"start": 9.28,
+"end": 9.62
+},
+{
+"text": "a",
+"start": 9.62,
+"end": 9.84
+},
+{
+"text": "year,",
+"start": 9.84,
+"end": 10.06
+},
+{
+"text": "he",
+"start": 10.28,
+"end": 10.42
+},
+{
+"text": "earns",
+"start": 10.42,
+"end": 10.64
+},
+{
+"text": "$3",
+"start": 10.64,
+"end": 11.16
+},
+{
+"text": ".90.",
+"start": 11.16,
+"end": 12.04
+},
+{
+"text": "Maya's",
+"start": 12.8,
+"end": 13.08
+},
+{
+"text": "credit",
+"start": 13.08,
+"end": 13.28
+},
+{
+"text": "card,",
+"start": 13.28,
+"end": 13.64
+},
+{
+"text": "22",
+"start": 13.8,
+"end": 14.26
+},
+{
+"text": "%",
+"start": 14.26,
+"end": 14.7
+},
+{
+"text": "APR.",
+"start": 14.7,
+"end": 15.16
+},
+{
+"text": "After",
+"start": 15.64,
+"end": 15.82
+},
+{
+"text": "a",
+"start": 15.82,
+"end": 16.06
+},
+{
+"text": "year,",
+"start": 16.06,
+"end": 16.28
+},
+{
+"text": "she",
+"start": 16.5,
+"end": 16.68
+},
+{
+"text": "owes",
+"start": 16.68,
+"end": 16.86
+},
+{
+"text": "about",
+"start": 16.86,
+"end": 17.18
+},
+{
+"text": "$224",
+"start": 17.18,
+"end": 17.98
+},
+{
+"text": "in",
+"start": 17.98,
+"end": 18.8
+},
+{
+"text": "interest.",
+"start": 18.8,
+"end": 19.18
+},
+{
+"text": "The",
+"start": 19.54,
+"end": 19.62
+},
+{
+"text": "bank",
+"start": 19.62,
+"end": 19.92
+},
+{
+"text": "keeps",
+"start": 19.92,
+"end": 20.3
+},
+{
+"text": "the",
+"start": 20.3,
+"end": 20.54
+},
+{
+"text": "gap.",
+"start": 20.54,
+"end": 20.76
+},
+{
+"text": "That's",
+"start": 20.92,
+"end": 21.1
+},
+{
+"text": "called",
+"start": 21.1,
+"end": 21.4
+},
+{
+"text": "the",
+"start": 21.4,
+"end": 21.68
+},
+{
+"text": "spread.",
+"start": 21.68,
+"end": 22.06
+},
+{
+"text": "Now",
+"start": 22.4,
+"end": 22.48
+},
+{
+"text": "flip",
+"start": 22.48,
+"end": 22.74
+},
+{
+"text": "it.",
+"start": 22.74,
+"end": 22.96
+},
+{
+"text": "Maya",
+"start": 23.18,
+"end": 23.34
+},
+{
+"text": "pays",
+"start": 23.34,
+"end": 23.62
+},
+{
+"text": "her",
+"start": 23.62,
+"end": 23.82
+},
+{
+"text": "card",
+"start": 23.82,
+"end": 24.04
+},
+{
+"text": "in",
+"start": 24.04,
+"end": 24.28
+},
+{
+"text": "full",
+"start": 24.28,
+"end": 24.56
+},
+{
+"text": "every",
+"start": 24.56,
+"end": 24.98
+},
+{
+"text": "month.",
+"start": 24.98,
+"end": 25.3
+},
+{
+"text": "Interest?",
+"start": 25.64,
+"end": 25.94
+},
+{
+"text": "Zero.",
+"start": 26.34,
+"end": 26.68
+},
+{
+"text": "Jay",
+"start": 26.68,
+"end": 27.18
+},
+{
+"text": "moves",
+"start": 27.18,
+"end": 27.48
+},
+{
+"text": "his",
+"start": 27.48,
+"end": 27.7
+},
+{
+"text": "savings",
+"start": 27.7,
+"end": 28.02
+},
+{
+"text": "to",
+"start": 28.02,
+"end": 28.28
+},
+{
+"text": "a",
+"start": 28.28,
+"end": 28.4
+},
+{
+"text": "high",
+"start": 28.4,
+"end": 28.64
+},
+{
+"text": "yield",
+"start": 28.64,
+"end": 28.86
+},
+{
+"text": "account",
+"start": 28.86,
+"end": 29.22
+},
+{
+"text": "at",
+"start": 29.22,
+"end": 29.44
+},
+{
+"text": "4",
+"start": 29.44,
+"end": 29.8
+},
+{
+"text": ".4%.",
+"start": 29.8,
+"end": 30.82
+},
+{
+"text": "Same",
+"start": 30.82,
+"end": 31.22
+},
+{
+"text": "$1",
+"start": 31.22,
+"end": 31.52
+},
+{
+"text": ",000.",
+"start": 31.52,
+"end": 31.88
+},
+{
+"text": "$44",
+"start": 32.46,
+"end": 33.12
+},
+{
+"text": "a",
+"start": 33.12,
+"end": 33.62
+},
+{
+"text": "year,",
+"start": 33.62,
+"end": 33.8
+},
+{
+"text": "not",
+"start": 34.04,
+"end": 34.26
+},
+{
+"text": "$3",
+"start": 34.26,
+"end": 34.6
+},
+{
+"text": ".90.",
+"start": 34.6,
+"end": 35.3
+}
+]
+}
