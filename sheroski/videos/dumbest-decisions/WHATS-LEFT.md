@@ -45,7 +45,7 @@ Editing rules live in Drive: `sheroski-video-editing/SKILL.md` (plus `references
    - Open on real Luka game action at 0:00 (his game-winner over Gobert, P01-A). No press conference or screenshots before 0:30.
    - The "Luka scale" score can't be a meter or stat bar. Build it into something real, like a shot clock or scoreboard.
    - Don't reuse the Jokić video's 41st-pick moment, Taco Bell ticker or "40 names" montage, or the Curry video's 2009 draft shots.
-7. **Voiceover**, only after steps 3–4 lock the script. sb records it, or it's ElevenLabs (voice and settings are in the editing skill's `references/sound.md`). Say the price and get a yes first.
+7. **Voiceover**, only after steps 3–4 lock the script: the hype commentator, same as the Curry video (ElevenLabs voice Alex, `yl2ZDV1MzN4HbQJbMihG`, `eleven_v4`, stability 0.5, similarity 0.8, speaker boost on; more in the editing skill's `references/sound.md`). Say the price and get sb's yes first.
 8. **Edit, check, render**, following the editing skill: trap music for the modern era, footage silent under the voice, −14 LUFS, every frame checked, and a 1080p render on sb's yes only.
 9. **Upload**: unlisted first. Add the thumbnail, a description with chapters, photo credits and "Game footage: NBA … fair use", and the pinned comment from `script.md`.
 
