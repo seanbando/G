@@ -105,3 +105,9 @@ School arc (conflict, rising action, climax in the middle, falling action, resol
 2. Spike to 90 within 5-10 s: a contrast, contrarian take or shocking stat.
 3. No climax in the middle: stack small peaks one after another and rehook to the end. Never a falling action.
 Before recording, map every line 0-100. Mark the 70, the 90 and anything flat (under ~60); fix or cut the flat lines.
+
+## Data: 52 car wash split screen (IG, read from the retention graph, Dec 2026)
+- About 80% at 3 s, about 68% at 8 s, about 60% at 10 s, then FLAT around 55–58% until about 33 s, about 50% at 36 s, about 32% at the end (39 s).
+- The flat middle means the split screen with live counters held people. Keep this format.
+- The drop after about 33 s comes right after "You keep $750": once the payoff is out, people leave. End ON the payoff line; cut anything after it.
+- Comment and repost rates were 0.0%. Add an on-screen "Which side are you?" question plus a pinned comment, and a comment bait inside the video (pick a side).
