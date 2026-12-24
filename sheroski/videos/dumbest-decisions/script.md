@@ -4,7 +4,7 @@ Channel: Sheroski
 YouTube title: The NBA's Dumbest Decisions Ever
 A/B titles: The NBA's Most Unforgivable Decisions · The Dumbest Decisions the NBA Has Ever Seen
 Structure: B, the Luka Yardstick (Luka is the 10/10, and every other decision is measured against him). Modern era only, so no 90s tape.
-Voice: Sheroski, barbershop / party chat.
+Voice: Sheroski, PlayStation party chat with the bros.
 Length: 2325 words, about 2,440 once numbers are spelled out, so about 12.5 minutes at 191 wpm, plus about 36 seconds of clips (7 slots): roughly 13 minutes. Footage is silent under the narrator, and a [CLIP n] slot is where the narrator stops and the clip plays its own sound.
 
 ## Narration

@@ -173,7 +173,7 @@ These rules come from sb, the channel owner, and apply to every Sheroski script.
 
 ### Voice
 
-- Talk like you're breaking it down for the bros at the barbershop or in a PlayStation party chat. Relaxed, quick, opinionated and funny, but never sloppy with a fact. Never a documentary narrator, a news anchor, or fake hype.
+- Talk like you're breaking it down for the bros in a PlayStation party chat. Relaxed, quick, opinionated and funny, but never sloppy with a fact. Never a documentary narrator, a news anchor, or fake hype.
 - Use the words a real fan uses, contractions, and the odd reaction a person would really say out loud. A reaction never takes the place of the next fact: the line after it gets back to the story.
 - A short, punchy line is fine when it's how you'd actually say it. A line that only exists for fake gravity ("And then everything changed.") is still banned.
 - The odd question to the viewer is fine, the way you'd ask your boys ("You know who they took instead?"). Keep it to a couple per script, and answer it straight away with a fact.
@@ -218,6 +218,6 @@ At 175–200 words a minute: 0:05 is about 15 words, 0:10 about 30, 0:30 about 9
 
 - **Hook check:** the player and claim land by word ~15, the charge by ~30, two to four planted payoffs by ~90, nothing banned before 0:30.
 - **Loop check:** the big loop is planted in the first ~185 words and paid off late; every smaller plant pays off.
-- **Barbershop test:** read every line out loud. Would a fan say it like that to friends? Fix any line that sounds like a narrator, an anchor or AI, and any repeated transition.
+- **Party-chat test:** read every line out loud. Would a fan say it like that to friends? Fix any line that sounds like a narrator, an anchor or AI, and any repeated transition.
 - **Hot takes and gags:** list each hot take with the fact behind it, and each gag.
 - Add a fourth block after Visual Receipts: **`Pinned comment`**, one hot take for sb to pin.
