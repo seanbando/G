@@ -91,3 +91,10 @@ yt-dlp -f $fmt -S $sort --merge-output-format mp4 -o 'P17-A Davis Wizards debut 
 yt-dlp -f $fmt -S $sort --merge-output-format mp4 -o 'P17-B Mavs fire Harrison news %(height)sp.%(ext)s' 'https://www.youtube.com/watch?v=IbKFEFBgYYQ'
 yt-dlp -f $fmt -S $sort --merge-output-format mp4 -o 'P18-A Brunson Mavs 41 pts vs Jazz 2022 %(height)sp.%(ext)s' 'https://www.youtube.com/watch?v=eg33LJFV0dE'
 yt-dlp -f $fmt -S $sort --merge-output-format mp4 -o 'P20-A Brunson 45 pts Game 5 %(height)sp.%(ext)s' 'https://www.youtube.com/watch?v=KKyB55NfqNg'
+
+# ---- Batch three ----
+# MPJ and Jontay on Curious Mike (MPJ's podcast), about Dec 2026. Long episode; I'll find the right seconds.
+yt-dlp -f $fmt -S $sort --merge-output-format mp4 -o 'P07-E MPJ and Jontay Curious Mike interview %(height)sp.%(ext)s' 'https://www.youtube.com/watch?v=_bzjCIgNyZg'
+# Missing from the first run
+yt-dlp -f $fmt -S $sort --merge-output-format mp4 -o 'P18-A Brunson Mavs 41 pts vs Jazz 2022 %(height)sp.%(ext)s' 'https://www.youtube.com/watch?v=eg33LJFV0dE'
+yt-dlp -f $fmt -S $sort --merge-output-format mp4 -o 'P20-A Brunson 45 pts Game 5 %(height)sp.%(ext)s' 'https://www.youtube.com/watch?v=KKyB55NfqNg'
