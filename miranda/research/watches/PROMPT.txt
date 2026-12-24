@@ -1,0 +1,10 @@
+Analyze this police bodycam documentary as a film editor. Report only what you can see and hear; write "unclear" when unsure. Use mm:ss timestamps. Max 900 words. Use headings 1-9.
+1 OPENING (0:00-1:30): shot-by-shot log: time, picture source (bodycam/dashcam/surveillance/interrogation/911 audio/map/graphic/text card/photo/news), audio (natural sound, narrator VO, music, SFX), on-screen text. Is there a teaser from later in the video? When does the first narrator line start and what does it say?
+2 STRUCTURE: every section change with time: what new information arrives, which camera/source, narrated or not.
+3 NARRATION: rough share of runtime with narrator voice; tone and pace; tense; does VO repeat what the footage shows; up to 5 exact VO quotes with times.
+4 VISUAL TOOLS: every map, diagram, graphic, freeze, zoom, slow motion, replay, blur, highlight circle or arrow, subtitle style (always on or only hard-to-hear), name labels, on-screen dates/times, transitions (hard cut, flash, whoosh, fade). Times and durations.
+5 AUDIO: music presence/style and where; sound effects; ducking; deliberate silence.
+6 LONGEST uninterrupted footage stretch without narration (times).
+7 ENDING (last 2 min): how outcome/charges/sentence are delivered (text card, VO, mugshot), call to action, end screen.
+8 BRANDING: logo sting, intro sequence, watermark, sponsor reads, with times.
+9 Three editing choices that most helped clarity or tension, and one that felt dated, confusing or exploitative.
