@@ -1,0 +1,15 @@
+{
+ "_note": "extra seconds of silence after a line, so punchlines land (on top of the normal 0.22 s line gap)",
+ "002": 0.35,
+ "016": 0.3,
+ "017": 0.45,
+ "024": 0.35,
+ "038": 0.4,
+ "045": 0.25,
+ "046": 0.45,
+ "088": 0.5,
+ "092": 0.45,
+ "111": 0.3,
+ "155": 0.7,
+ "177": 0.5
+}

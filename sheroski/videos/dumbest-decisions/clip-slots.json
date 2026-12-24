@@ -1,0 +1,35 @@
+{
+ "_note": "line id -> [seconds of clip after that line, label]",
+ "035": [
+  4,
+  "CLIP 1: JR buzzer"
+ ],
+ "040": [
+  3,
+  "CLIP 2: Ty Lue"
+ ],
+ "051": [
+  4,
+  "CLIP 3: Doc Rivers"
+ ],
+ "070": [
+  7,
+  "CLIP 3B: Jontay on Curious Mike"
+ ],
+ "081": [
+  3,
+  "CLIP 4: Darko announced"
+ ],
+ "173": [
+  8,
+  "CLIP 5: Anunoby tip-in"
+ ],
+ "176": [
+  6,
+  "CLIP 6: Fox postgame"
+ ],
+ "179": [
+  8,
+  "CLIP 7: Brunson Finals MVP"
+ ]
+}
