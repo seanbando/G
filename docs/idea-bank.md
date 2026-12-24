@@ -39,3 +39,9 @@ Pattern: animated split-screen "A vs B, who kept more?" with live counters won b
 - **Pizza stands: 300 at $5 vs 45 at $20, who kept more?** (@coopera.coach, 3.8M). Our version: YOU vs Jay, made-up numbers labelled.
 - **Costco: makes $X, keeps how much? Most profit = membership fees** (Walmart breakdown format). Verify FY2025 numbers.
 - **Rockefeller's 40 drops → 39 drops of solder** (@santerreii, 362K, 193x). Verify the anecdote and savings figure.
+
+## vidIQ outlier pull, Dec 24 2026 (posted after Dec 15)
+- **Buy, Borrow, Die: how the rich live without a paycheck or taxes** (@26theceo, 193K, 54x). Fits rule 17 "expose problem → secret solution". Verify with ProPublica 2021 / step-up basis facts.
+- **Why can millennials afford Labubus but not houses?** (@thetoycoach, 78K, 148x). 1988 prices vs now. Verify home price / income data.
+- Format proof: 3D-animated short story (@dropship, 936K, 113x) = our cast style works.
+- Also: "home sales worse than 2008?!" (housing, 70x).
