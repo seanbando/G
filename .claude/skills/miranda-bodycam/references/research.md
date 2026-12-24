@@ -21,3 +21,6 @@ Public vidIQ scores in the retrieved channel tables, relative to each channel's 
 - [PoliceActivity](https://vidiq.com/youtube-stats/channel/%40policeactivity/videos/) • Austin choking rescue 49.45×. A single urgent question can carry a scene. Test a continuous real-time section with no narration. Protect the child's dignity and identity. Verify format before comparing to long-form.
 
 TheMirandaWarning's own starting hypotheses include a trusted official confronted by their peers, a helper mistaken for a suspect and a case resolved years later. Check the facts before using any of those premises. Keep a case with strong original audio over a spectacular premise the available tape cannot prove.
+
+## Saved research • Dec 24, 2026
+34 videos were machine-watched (vidIQ AI viewing, not human) across Midwest Safety, Code Blue Cam, Law&Crime BodyCam, PoliceActivity, Real World Police, JCS and our own channel. The sample includes outliers, averages and lows. Conclusions are in channels.md, playbook.md, editing.md, narration.md and identity.md. Per-video notes, scores and the index (`db/watched.csv`) are in `miranda/research/`. Reuse those notes before you spend credits re-watching. Refresh a channel when its notes are more than about 3 months old, or when the case type isn't covered.
