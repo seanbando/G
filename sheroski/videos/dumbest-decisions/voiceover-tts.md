@@ -72,77 +72,77 @@ L056. Brooklyn bought him out in February twenty twenty-five, he hasn't played a
 L057. Call it whatever you want.
 L058. Philly signed that max in twenty nineteen, and Brooklyn ended up paying for it.
 L059. Simmons gets a six and a half, because unlike J.R., he knew exactly what the score was.
+L060. If you're already mad about where I put J.R., subscribe, because it only gets dumber from here.
 
 ## P7
-L060. Everything so far happened in front of everybody.
-L061. The next two happened for bettors, and the people they hurt most were themselves.
-L062. In April twenty twenty-four, the NBA banned Jontay Porter for life.
-L063. If you don't know who that is, that's Michael Porter Jr.'s little brother.
-L064. The league found he limited his own minutes so bets would hit, and that he bet on NBA games.
-L065. On the floor, that means a guy taking himself out of a game his team's trying to win so somebody's ticket cashes.
-L066. That July, he pleaded guilty in federal court, less than three months after the ban.
-L067. This December, Jontay finally sat down with his big brother, on Michael's own podcast.
+L061. Everything so far happened in front of everybody.
+L062. The next two happened for bettors, and the people they hurt most were themselves.
+L063. In April twenty twenty-four, the NBA banned Jontay Porter for life.
+L064. If you don't know who that is, that's Michael Porter Jr.'s little brother.
+L065. The league found he limited his own minutes so bets would hit, and that he bet on NBA games.
+L066. On the floor, that means a guy taking himself out of a game his team's trying to win so somebody's ticket cashes.
+L067. That July, he pleaded guilty in federal court, less than three months after the ban.
+L068. This December, Jontay finally sat down with his big brother, on Michael's own podcast.
 
 ## P8
-L068. Malik Beasley's the one every player should study.
-L069. In June twenty twenty-five he was in the middle of negotiating a three-year, forty-two million dollar deal with Detroit, and that's when word got out that federal investigators were looking at him.
-L070. Then came the indictment, him and Ed Davis, over four games from the twenty twenty-three, twenty-four season.
-L071. In December twenty twenty-six, Beasley pleaded guilty, and he's facing up to thirty months.
-L072. Forty-two million was on the table the same month the probe went public.
-L073. Both of them get a seven.
-L074. They're above J.R. and Simmons because those two blew it on the floor in a few seconds, and these were plans.
-L075. They're under Luka because they only took themselves down, and Dallas took down a whole franchise.
+L069. Malik Beasley's the one every player should study.
+L070. In June twenty twenty-five he was in the middle of negotiating a three-year, forty-two million dollar deal with Detroit, and that's when word got out that federal investigators were looking at him.
+L071. Then came the indictment, him and Ed Davis, over four games from the twenty twenty-three, twenty-four season.
+L072. In December twenty twenty-six, Beasley pleaded guilty, and he's facing up to thirty months.
+L073. Forty-two million was on the table the same month the probe went public.
+L074. Both of them get a seven.
+L075. They're above J.R. and Simmons because those two blew it on the floor in a few seconds, and these were plans.
+L076. They're under Luka because they only took themselves down, and Dallas took down a whole franchise.
 
 ## P9
-L076. Draft night's where it starts getting close to Luka, because nobody on draft night is deciding with four point seven seconds on the clock.
-L077. In two thousand three, Detroit had the second pick, with Carmelo Anthony, Chris Bosh and Dwyane Wade all still on the board, and Detroit took Darko Miličić.
-L078. Melo went third to Denver, then Bosh, then Wade.
-L079. What saves Detroit in every argument is that they won the two thousand four title anyway.
-L080. So did they need Melo?
-L081. To win that year, no.
-L082. My take is that ring's an alibi.
-L083. Detroit had Melo, Bosh and Wade to choose from and walked out with none of them, and one title doesn't cover that.
-L084. Darko's an eight.
+L077. Draft night's where it starts getting close to Luka, because nobody on draft night is deciding with four point seven seconds on the clock.
+L078. In two thousand three, Detroit had the second pick, with Carmelo Anthony, Chris Bosh and Dwyane Wade all still on the board, and Detroit took Darko Miličić.
+L079. Melo went third to Denver, then Bosh, then Wade.
+L080. What saves Detroit in every argument is that they won the two thousand four title anyway.
+L081. So did they need Melo?
+L082. To win that year, no.
+L083. My take is that ring's an alibi.
+L084. Detroit had Melo, Bosh and Wade to choose from and walked out with none of them, and one title doesn't cover that.
+L085. Darko's an eight.
 
 ## P10
-L085. Then there's Nikola Jokić, and he breaks the scale, because this one's on everybody.
-L086. The twenty fourteen draft.
-L087. Forty picks went in before Denver called his name.
-L088. Forty.
-L089. That's eight starting fives of guys taken ahead of him.
-L090. Since then he's won MVP in twenty twenty-one, twenty twenty-two and twenty twenty-four, plus the twenty twenty-three title and Finals MVP.
-L091. So who takes the blame?
-L092. I'm splitting it forty ways.
-L093. Each pick on its own is maybe a two.
-L094. Stack all forty and it's a nine.
-L095. And notice Denver's been in this story twice now.
-L096. Detroit's mistake handed them Melo, and everybody's mistake handed them Jokić.
-L097. One team getting rich off somebody else's dumb call is exactly how the next one works.
+L086. Then there's Nikola Jokić, and he breaks the scale, because this one's on everybody.
+L087. The twenty fourteen draft.
+L088. Forty picks went in before Denver called his name.
+L089. Forty.
+L090. That's eight starting fives of guys taken ahead of him.
+L091. Since then he's won MVP in twenty twenty-one, twenty twenty-two and twenty twenty-four, plus the twenty twenty-three title and Finals MVP.
+L092. So who takes the blame?
+L093. I'm splitting it forty ways.
+L094. Each pick on its own is maybe a two.
+L095. Stack all forty and it's a nine.
+L096. And notice Denver's been in this story twice now.
+L097. Detroit's mistake handed them Melo, and everybody's mistake handed them Jokić.
+L098. One team getting rich off somebody else's dumb call is exactly how the next one works.
 
 ## P11
-L098. In the summer of twenty thirteen, Brooklyn traded for Paul Pierce and Kevin Garnett.
-L099. Pierce was thirty-five, and Garnett was thirty-seven.
-L100. To get them, Brooklyn sent Boston five players, first-round picks in twenty fourteen, twenty sixteen and twenty eighteen, and the right to swap firsts in twenty seventeen.
-L101. That first Brooklyn season went forty-four and thirty-eight and ended in a four to one loss to Miami in the second round, and then Pierce left for Washington.
-L102. Brooklyn rented two legends for one playoff run and paid for it with Boston's future.
-L103. The twenty sixteen pick landed at number three, and Boston took Jaylen Brown.
-L104. The twenty seventeen swap won the lottery, so Boston traded down to number three with Philly, picked up an extra first on the way, and took Jayson Tatum.
-L105. The twenty eighteen pick went to Cleveland in the Kyrie Irving trade.
-L106. That trade's an eight and a half.
+L099. In the summer of twenty thirteen, Brooklyn traded for Paul Pierce and Kevin Garnett.
+L100. Pierce was thirty-five, and Garnett was thirty-seven.
+L101. To get them, Brooklyn sent Boston five players, first-round picks in twenty fourteen, twenty sixteen and twenty eighteen, and the right to swap firsts in twenty seventeen.
+L102. That first Brooklyn season went forty-four and thirty-eight and ended in a four to one loss to Miami in the second round, and then Pierce left for Washington.
+L103. Brooklyn rented two legends for one playoff run and paid for it with Boston's future.
+L104. The twenty sixteen pick landed at number three, and Boston took Jaylen Brown.
+L105. The twenty seventeen swap won the lottery, so Boston traded down to number three with Philly, picked up an extra first on the way, and took Jayson Tatum.
+L106. The twenty eighteen pick went to Cleveland in the Kyrie Irving trade.
+L107. That trade's an eight and a half.
 
 ## P12
-L107. And Brooklyn did it again.
-L108. In January twenty twenty-one they sent Jarrett Allen, Caris LeVert and draft picks to get James Harden and put him next to Kevin Durant and Kyrie Irving.
-L109. Between injuries and Kyrie's decision not to get vaccinated, those three played sixteen games together, total.
-L110. They went thirteen and three in them, and that's what makes it hurt.
-L111. In February twenty twenty-two Brooklyn traded Harden to Philly for Ben Simmons.
-L112. A year later they traded Kyrie to Dallas and Durant to Phoenix.
-L113. Now put it all together.
-L114. In the twenty twenty-four Finals, Kyrie and Luka ran into a Boston team built with Brooklyn's old picks.
-L115. Boston won four to one, and Jaylen Brown was Finals MVP.
-L116. Brooklyn gave Dallas its second star and gave Boston the guy who beat him.
-L117. That one's a nine, and Brooklyn's the only franchise on this list twice.
-L118. Real quick: if you already know who you'd put at number one, drop it in the comments and subscribe, because we settle stuff like this every video.
+L108. And Brooklyn did it again.
+L109. In January twenty twenty-one they sent Jarrett Allen, Caris LeVert and draft picks to get James Harden and put him next to Kevin Durant and Kyrie Irving.
+L110. Between injuries and Kyrie's decision not to get vaccinated, those three played sixteen games together, total.
+L111. They went thirteen and three in them, and that's what makes it hurt.
+L112. In February twenty twenty-two Brooklyn traded Harden to Philly for Ben Simmons.
+L113. A year later they traded Kyrie to Dallas and Durant to Phoenix.
+L114. Now put it all together.
+L115. In the twenty twenty-four Finals, Kyrie and Luka ran into a Boston team built with Brooklyn's old picks.
+L116. Boston won four to one, and Jaylen Brown was Finals MVP.
+L117. Brooklyn gave Dallas its second star and gave Boston the guy who beat him.
+L118. That one's a nine, and Brooklyn's the only franchise on this list twice.
 L119. Now, the one trade that might actually be worse than Luka.
 
 ## P13
@@ -218,3 +218,5 @@ L172. The Finals MVP is the point guard who says Dallas could've kept him for fi
 L173. Final answer: the dumbest decision in NBA history is Dallas trading Luka Dončić.
 L174. Brooklyn made this list twice, and if you believe Brunson, so did Dallas.
 L175. Now tell me, is the Clippers trading Shai worse than Dallas trading Luka?
+L176. And one draft night I skipped: Minnesota had two picks in a row with Steph Curry on the board, and passed on him twice.
+L177. That whole story's in the next video.
