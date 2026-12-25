@@ -49,7 +49,7 @@ Length: 2,336 words. The voiceover runs about 13:55, or about 14:40 with the 8 c
 
 **P20.** One game later, in Game 5, Brunson put up 45, and the Knicks won their first title since 1973. [CLIP 7] The Finals MVP is the point guard who says Dallas could've kept him for 55 million dollars.
 
-**P21.** Final answer: the dumbest decision in NBA history is Dallas trading Luka Dončić. Brooklyn made this list twice, and if you believe Brunson, so did Dallas. Now tell me, is the Clippers trading Shai worse than Dallas trading Luka? And one draft night I skipped: Minnesota had two picks in a row with Steph Curry on the board, and passed on him twice. We already broke that whole night down in another video, and it's right here.
+**P21.** Final answer: the dumbest decision in NBA history is Dallas trading Luka Dončić. Brooklyn made this list twice, and if you believe Brunson, so did Dallas. Now tell me, is the Clippers trading Shai worse than Dallas trading Luka? And one draft night I skipped: Minnesota had two picks in a row with Steph Curry on the board, and passed on him twice. The guy they passed on? We already put him on trial, and that video's right here.
 
 ## Clip slots
 

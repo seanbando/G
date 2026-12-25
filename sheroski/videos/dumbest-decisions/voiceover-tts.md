@@ -219,4 +219,4 @@ L173. Final answer: the dumbest decision in NBA history is Dallas trading Luka D
 L174. Brooklyn made this list twice, and if you believe Brunson, so did Dallas.
 L175. Now tell me, is the Clippers trading Shai worse than Dallas trading Luka?
 L176. And one draft night I skipped: Minnesota had two picks in a row with Steph Curry on the board, and passed on him twice.
-L177. We already broke that whole night down in another video, and it's right here.
+L177. The guy they passed on? We already put him on trial, and that video's right here.
