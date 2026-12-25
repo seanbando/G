@@ -47,13 +47,14 @@ Pattern: animated split-screen "A vs B, who kept more?" with live counters won b
 - Also: "home sales worse than 2008?!" (housing, 70x).
 - Note Dec 24: user already made Buy, Borrow, Die. Labubu/housing check: new-home price ÷ median income was ~4.1x in 1988 ($112,500 / $27,225) vs ~4.5x now ($393,300 Q3 2026 / $87,460 2025). Gap is smaller than the reel implies; weak unless reframed (e.g. down payment + mortgage rates).
 
-## CHANNEL LANE (Dec 25 2026): Finance × everyday stuff you buy
-Line: "The money behind everyday stuff." Every video = a thing people buy/see daily + the money lesson behind it. Split screen + counters, 180 wpm tone+rhythm VO, on-screen "pick a side" comment bait, end on the payoff.
+## CHANNEL LANE (Dec 25 2026): Finance × everyday life (young adults)
+Line: "The money behind everyday life." Every video = something from a normal 18-34 day (stuff you buy, paychecks, rent, cars, side hustles, bills) + the money lesson behind it. Split screen + counters, 180 wpm tone+rhythm VO, on-screen "pick a side" comment bait, end on the payoff.
 Next 6-post test (compare views + comments vs the last 6):
 1. Where your $6 latte actually goes (cost funnel; Walmart-breakdown outlier format)
 2. Gas stations barely make money on gas — the snacks pay the bills
 3. Why movie popcorn costs $9 (ticket money goes to the studio)
 4. Costco's $1.50 hot dog since 1985
 5. Why everything costs $9.99 (charm pricing)
-6. McDonald's is secretly a real estate company
+6. Your first $2,000 paycheck: where it actually goes (taxes, rent, phone, subs)
+(Swapped in for everyday-life mix. Also queued: McDonald's real estate; why a $30K car costs $45K; $100K salary NYC vs Texas.)
 All need a fact check before writing.
