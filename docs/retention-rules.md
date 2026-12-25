@@ -139,3 +139,6 @@ Rules from here:
 3. Give a reason to SEND: on-screen "send this to the friend who'd take the checks" (screen/caption only, never spoken).
 4. Seed the first comment yourself and reply to every comment in the first hour.
 5. Give a reason to FOLLOW: a repeating series name (e.g. "Would you rather: money edition #1").
+- Million reel second-by-second: 0 s 100%, 1 s 98%, 2 s 78%, 3 s 73%, 4 s 69%, 5 s 66%, 6 s 63%.
+  The big leak is 1 → 2 s (−20 points). At that moment the screen was still the scratch-off close-up and the VO was "...and you get one choice". The actual question ($1M vs $1K/week split) didn't appear until 2.7 s.
+  RULE: frame 1 shows the whole conflict (both sides, both numbers), and the first spoken words ARE the question. No warm-up line ("You win the lottery…") before it.
