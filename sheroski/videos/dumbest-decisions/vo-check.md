@@ -1,6 +1,6 @@
 # Voiceover check (Sheroski)
 
-Total length: **13:53.67**, 175 lines, average pace 185 wpm, average loudness -20.6 dB. Takes kept: a=82, b=93 (see vo/picks.tsv).
+Total length: **14:03.25**, 177 lines, average pace 185 wpm, average loudness -20.6 dB. Takes kept: a=83, b=94 (see vo/picks.tsv).
 
 ## Outliers to listen to (more than 2 standard deviations from average, or a pause left over)
 
@@ -9,13 +9,11 @@ Total length: **13:53.67**, 175 lines, average pace 185 wpm, average loudness -2
 | L011 | loudness -18.9 dB (avg -20.6) | Bottom of the scale first. |
 | L019 | pace 242 wpm (avg 185) | I've got him at a three, and the three is mostly for the mints. |
 | L034 | pace 249 wpm (avg 185) | By the time he gives it back to Hill, all that's left is a contested heave at th |
-| L047 | loudness -19.0 dB (avg -20.6) | Simmons spins baseline and ends up all alone under the rim. |
-| L073 | pace 255 wpm (avg 185) | Both of them get a seven. |
-| L080 | loudness -18.8 dB (avg -20.6) | So did they need Melo? |
-| L099 | pace 136 wpm (avg 185) | Pierce was thirty-five, and Garnett was thirty-seven. |
-| L110 | loudness -22.3 dB (avg -20.6) | They went thirteen and three in them, and that's what makes it hurt. |
-| L115 | loudness -18.8 dB (avg -20.6) | Boston won four to one, and Jaylen Brown was Finals MVP. |
-| L127 | pace 233 wpm (avg 185) | Now look at what that list turned into. |
+| L074 | pace 255 wpm (avg 185) | Both of them get a seven. |
+| L081 | loudness -18.8 dB (avg -20.6) | So did they need Melo? |
+| L100 | pace 136 wpm (avg 185) | Pierce was thirty-five, and Garnett was thirty-seven. |
+| L111 | loudness -22.3 dB (avg -20.6) | They went thirteen and three in them, and that's what makes it hurt. |
+| L116 | loudness -18.8 dB (avg -20.6) | Boston won four to one, and Jaylen Brown was Finals MVP. |
 | L133 | pace 238 wpm (avg 185) | Some of y'all are going to say the Clippers trade is worse, and on a bad day I'm |
 | L160 | loudness -17.2 dB (avg -20.6) | And the layup. |
 | L161 | pace 121 wpm (avg 185) | June twenty twenty-six, NBA Finals, Knicks against the Spurs, Game four. |
