@@ -125,3 +125,17 @@ Measured pace: bank v3 151 wpm (felt slow/choppy), car wash 149, AriZona 176, da
 3. Good, rhythmic: words grouped into phrases, short pause between phrases ("If you want to go viral, • you need to learn how to speak").
 4. BEST, tone + rhythm: phrases plus a pitch lift on the key word of each phrase.
 How we write it for ElevenLabs: commas join phrases, one full stop per idea, ONE punch word per line in CAPS, an ellipsis only right before a payoff number.
+
+## Data: 54 $1M vs $1K/week (IG, Dec 2026)
+- 2,094 views, 1,256 viewers (1.67 views per viewer, so people rewatch or loop), avg watch 19 s of 32 s (~59%).
+- Retention: about 80% at 2 s, about 60% at 8 s, then FLAT about 55% → about 50% at the end. No end drop: ending on the payoff worked.
+- Engagement: 12 likes, 0 comments, 0 reposts, 0 sends, 0 saves, 0 follows. Reels tab 91.6%, Explore 7.8%.
+- Views flattened after day 1 at about 1.9K, slightly above the account's typical line.
+- CONCLUSION: retention is no longer the bottleneck (car wash and million both hold about 50–55%). Interaction is. With 0 sends and 0 comments, IG stops pushing after the first test batch.
+- Why "Pick one" got 0 comments: the video ANSWERED the question (investing wins), so there was nothing left to argue, and answering takes effort.
+Rules from here:
+1. Leave one thing unresolved on purpose (a real trade-off the video doesn't settle), so the comment is the viewer's answer.
+2. Make commenting one tap: "Type 1 or 2" / "Jay or Maya?" on screen at the end, not only at the start.
+3. Give a reason to SEND: on-screen "send this to the friend who'd take the checks" (screen/caption only, never spoken).
+4. Seed the first comment yourself and reply to every comment in the first hour.
+5. Give a reason to FOLLOW: a repeating series name (e.g. "Would you rather: money edition #1").
