@@ -13,41 +13,27 @@ Editing rules live in Drive: `sheroski-video-editing/SKILL.md` (plus `references
 
 - Script locked. Titles: main **The NBA's Dumbest Decisions Ever**; A/B tests **The NBA's Most Unforgivable Decisions** and **The Dumbest Decisions the NBA Has Ever Seen**.
 - Fact-checked twice (Davis, JR, Simmons and the Nets date were corrected).
-- 51 videos downloaded and in Drive (`Shotlist - The NBA's Dumbest Decisions Ever/dumbest-decisions`).
+- Voiceover made and checked (14:03, about 14:49 with clips): `voiceover-full.mp3` and `voiceover-full-with-clips.mp3` in the Drive Shotlist folder, timings in `vo-timings.tsv` and `vo-timings-with-clips.tsv`, outliers in `vo-check.md`.
+- **Batch three downloaded (Dec 26)** on the PC in `Videos/dumbest-decisions/batch3`: P07-E Curious Mike (2160p, 2 h), P18-A Brunson 41 vs Jazz (1080p), P20-A Brunson 45 in Game 5 (1080p). The original P18-A and P20-A links were dead, so the links from Drive's `replacements.ps1` were used.
+- **Every clip checked (Dec 26)** for resolution, player, game, score bug and watermarks. 15 clean replacements found and uploaded to the Drive clips folder (`Videos/dumbest-decisions/replacements` on the PC), 10 at 1080p and 4 at 720p where no clean 1080p exists:
+  - P01-A2 Luka WCF G2 (1080p), P05-A JR Game 1 end of regulation (1080p), P05-E JR postgame with no burned-in text (720p), P06-C2 Doc full postgame (1080p), P07-A Jontay Kings at Raptors 2024-03-20 (1080p), P09-B 2003 draft picks 1–10 with no 7TB logo (1440×1080), P09-C 2004 Finals G5 final minutes (1080p; the "last 10 min" file is postgame only), P10-C Nuggets G5 final 3 min (1080p), P11-A Garnett/Pierce/Terry presser (720p), P11-E Tatum pick (720p), P13-A Raptors trophy (1080p), P14-B SGA Clippers debut (1080p, 16 s), P14-C2 OKC trophy (1080p), P15-C Kawhi Raptors opener (1080p).
+  - Use the new files over the old ones with the same code. P12-A (Golden Hoops logo): drop it and use P12-A3. P19-B: no non-vertical Fox postgame exists, so keep it.
+- **Clip-slot quotes heard on tape (Dec 26):** Ty Lue "He thought we were up one." (P05-D 0:23, also P05-D2 4:39); Doc "I don't know that question or the answer to that right now… So I don't know the answer to that." (P06-C 3:53); Fox "I just thought I'd be able to outrun him." (P19-B 0:41).
+- **CLIP 3B split in two (Dec 26):** CLIP 3B-1 after "banned Jontay Porter for life" (P07-E 1:41:55, 8.0 s) and CLIP 3B-2 at the end of P7 (P07-E 1:45:59, 7.2 s). Both are cut and in the Drive clips folder as `CLIP3B-1 …` and `CLIP3B-2 …`. Narration unchanged; the edit needs a gap in the voiceover after "…for life." for 3B-1.
+- **Free photos downloaded (Dec 26)** from Commons, credits in `PHOTO-CREDITS.txt` in the Drive clips folder: Luka (Erik Drost, CC BY 2.0), SGA (All-Pro Reels, CC BY-SA 2.0), MPJ (All-Pro Reels, CC BY-SA 2.0). Description line: "Photos: Erik Drost (CC BY 2.0); All-Pro Reels (CC BY-SA 2.0), via Wikimedia Commons."
+- **Shot plan fixed (Dec 26)** in `shotlist-to-find.md` and the script's Visual Receipts: footage only until 0:31, opening on Luka's game-winner over Gobert; ratings built into each entry's real footage (no meter); P10-A is the official 2014 draft results instead of the Taco Bell broadcast; no 2009 draft shots under the P21 Curry tease.
 
 ## Left, in order
 
-1. **Download batch three** (bottom of `download-clips.ps1`): the MPJ and Jontay Curious Mike episode (P07-E), plus the two missing Brunson clips (P18-A, P20-A). Upload them to the same Drive folder.
-2. ~~Clean up Drive.~~ Done Dec 24: the three loose duplicates went to Drive's trash.
-3. **Check every clip** (on the PC, with ffprobe and frames): right player, jersey, game, score bug, no watermark or channel logo, and the real resolution. Weak spots to look at first:
-   - P05-A, JR's Game 1 sequence (CLIP 1), is 720p. Look for a 1080p copy.
-   - P09-A Darko (CLIP 4), P09-B 2003 draft, and P11-A KG and Pierce intro are 480p. Darko goes in the clean frame and stays short. For KG and Pierce, swap in game footage in Nets black.
-   - P20-B Brunson's Finals MVP (CLIP 7) is 720p. P20-B2, the trophy presentation, is 1080p.
-4. **Hear the clip-slot quotes on tape, word for word.** If one isn't on tape, rewrite that spot and tell sb.
-   - CLIP 2, Ty Lue: "He thought we were up one." It's only confirmed in print. Check P05-D and P05-D2.
-   - CLIP 3, Doc Rivers: "I don't know the answer to that right now." (P06-C)
-   - CLIP 3B, Jontay on Curious Mike: pick the strongest 6–8 seconds about the ban. Give sb the exact words; nothing goes in the script until sb picks. Anything new he says (like the $500M) needs a source in the Fact Bank first.
-   - CLIP 6, Fox: "be able to outrun" Anunoby. (P19-B)
-5. **Stills.**
-   - Free Wikimedia photos (the cloud chat was rate-limited by Wikimedia, so grab these on the PC from each file's Commons page, "Original file"):
-     - Luka: `File:Luka_Doncic_(51177393625).jpg`, Mavs vs Cavs, May 9, 2021, by Erik Drost, CC BY 2.0
-     - SGA: `File:OKC_Thunder_at_Washington_Wizards_(51815871018).jpg`, Jan 11, 2022, by All-Pro Reels (check the license on the page)
-     - MPJ: `File:Michael_Porter_Nuggets.jpg`, Jan 4, 2020, by All-Pro Reels, CC BY-SA 2.0
-     - Jontay: no free photo on Commons. For the "little brother" line, use the two of them side by side from the Curious Mike episode (P07-E).
-     - Credit each photographer and license in the description.
-   - sb screenshots these 4:
-     - the Thunder's July 10, 2019 release
-     - the NBA's Ja statement (June 16, 2023)
-     - the NBA's Porter ban (April 17, 2024)
-     - ESPN's Harrison quote, "I believe that defense wins championships"
-   - Keep documents under 8% of runtime, 5 s each at most.
-6. **Fix the shot plan** where it breaks the editing rules:
-   - Open on real Luka game action at 0:00 (his game-winner over Gobert, P01-A). No press conference or screenshots before 0:30.
-   - The "Luka scale" score can't be a meter or stat bar. Build it into something real, like a shot clock or scoreboard.
-   - Don't reuse the Jokić video's 41st-pick moment, Taco Bell ticker or "40 names" montage, or the Curry video's 2009 draft shots.
-7. **Voiceover**, only after steps 3–4 lock the script: the hype commentator, same as the Curry video (ElevenLabs voice Alex, `yl2ZDV1MzN4HbQJbMihG`, `eleven_v4`, stability 0.5, similarity 0.8, speaker boost on; more in the editing skill's `references/sound.md`). Say the price and get sb's yes first.
-8. **Edit, check, render**, following the editing skill: trap music for the modern era, footage silent under the voice, −14 LUFS, every frame checked, and a 1080p render on sb's yes only.
-9. **Upload**: unlisted first. Add the thumbnail, a description with chapters, photo credits and "Game footage: NBA … fair use", and the pinned comment from `script.md`.
+1. **Finish the Drive uploads.** P07-E, P18-A and P20-A (from `batch3`) and the Luka and MPJ photos (from `photos`) aren't in the Drive clips folder yet. sb drags them in; they're too big for the Drive connector.
+2. **sb screenshots these 4** (documents stay under 8% of runtime, 5 s each at most):
+   - the Thunder's July 10, 2019 release
+   - the NBA's Ja statement (June 16, 2023)
+   - the NBA's Porter ban (April 17, 2024)
+   - ESPN's Harrison quote, "I believe that defense wins championships"
+3. **Edit and check**, following the editing skill: build the cut as code and show it in VideoHub's live preview (no render), then fix sb's notes. Trap music for the modern era, footage silent under the voice, −14 LUFS, every frame checked. Add the gap for CLIP 3B-1 in the voiceover.
+4. **Render** at 1080p, only on sb's yes.
+5. **Upload**: unlisted first. Add the thumbnail, a description with chapters, photo credits and "Game footage: NBA … fair use", and the pinned comment from `script.md`.
 
 ## sb's standing rules (short)
 
