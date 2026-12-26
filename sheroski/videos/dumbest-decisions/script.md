@@ -83,15 +83,17 @@ Length: 2,336 words. The voiceover runs about 13:55, or about 14:40 with the 8 c
 
 ## Visual Receipts
 
-- **P1:** Luka in the 2024 Finals (real broadcast) under the first line; Harrison's quote set in full in Gelasio; Davis in a Mavs jersey on "29 regular-season games."
+- **P1 (footage only until 0:31):** Luka's game-winner over Gobert, 2024 WCF Game 2, at 0:00, run through the finish, with the logo moment right after the shot drops; Davis in a Mavs jersey on "29 regular-season games"; Harrison's quote set in full in Gelasio over footage, not a screenshot; Brunson as a Maverick on "55 million"; Fox driving in Game 4, cut before the block (the one planned callback to CLIP 5), on "one layup"; Brown and Tatum beating Luka in the 2024 Finals on "the team that beat Luka". The trade-news screenshot, the Harrison screenshot and his press conference move to P17.
+- **P2 and every rating:** no meter, stat bar or repeated badge. Luka's 10 lands on the real shot clock above the rim in his game-winner; after that each rating lands on something real in that entry's own footage (Schröder's 3 in a Celtics score bug's "3RD", Ja's 5 lifted out of "25 games" in the NBA statement, JR's 6 painted on the floor where he dribbled out), never the same layout within three minutes.
 - **P3–P4:** "84 → 5.9" built into a real Schröder Celtics shot ("reportedly" small). The NBA's June 16, 2023 statement as a document over Ja game footage. No gun video.
 - **P5–P6:** the 2018 Game 1 broadcast uncut through the buzzer (CLIP 1), then Lue (CLIP 2). Simmons' Game 7 baseline spin and pass to Thybulle, uncut, then Rivers' podium answer (CLIP 3).
 - **P7–P8:** the NBA's April 17, 2024 Porter announcement as a document; real 2023–24 Porter and Beasley game footage; MPJ and Jontay side by side on Curious Mike for the "little brother" line and CLIP 3B-1 / 3B-2 (P07-E).
-- **P9–P10:** the 2003 Darko announcement (CLIP 4). For Jokić, skip the Taco Bell ticker and the "40 names" montage; use his MVP and 2023 title moments.
+- **P9–P10:** the 2003 Darko announcement (CLIP 4). For Jokić, the NBA's official 2014 draft results as a document, stopped at pick 41, then his MVP and 2023 title moments. No Taco Bell ticker broadcast and no "40 names" montage (both used in the Jokić video); "eight starting fives" stays in the narration only.
 - **P11–P12:** Pierce and Garnett in Nets black, then Brown and Tatum lifting the 2024 trophy. Durant, Kyrie and Harden on the floor together; "16" finishing a real scoreboard. Kyrie in a Mavs jersey in the 2024 Finals.
 - **P13–P16:** Kawhi's 2019 Finals MVP moment, the Thunder's July 10, 2019 release as a document, SGA's MVP and 2025 title footage, then Kawhi in a Raptors jersey again.
 - **Subscribe animation (P13, ~9:45, 2.5 s, no sound):** the small Sheroski mark from `assets/sheroski-logo-screen.png` (about 120 px tall), lower left, clear of the score bug, eases in from 1.09× to 1.00× over 6 frames with the same soft light sweep as the logo moment. One word next to it, *subscribe*, in Gelasio italic, bone white `#EEE7DA`, about 64 px, arrives 4 frames after the mark with the house 10 px rise. No box, button, bell, cursor or click. The room doesn't darken, so Kawhi's 2019 celebration plays full screen under it. Mark and word drift 1.2% and leave on the next cut, with no exit animation. It can't share the screen with a type moment, so the "Kawhi didn't just leave" landing stays clear.
-- **P17–P20:** Davis in a Mavs jersey, then a Wizards one; "defense wins championships" over a real 3–8 standings frame; the Game 4 broadcast (CLIP 5), Fox's postgame (CLIP 6), Brunson's Game 5 and the Finals MVP moment (CLIP 7).
+- **P17–P20:** Davis in a Mavs jersey, then a Wizards one; the Feb 2 2025 trade news and Harrison's press conference (moved here from the hook); "defense wins championships" over a real 3–8 standings frame; the Game 4 broadcast (CLIP 5), Fox's postgame (CLIP 6), Brunson's Game 5 and the Finals MVP moment (CLIP 7).
+- **P21:** calm Curry game footage under the closing tease, no 2009 draft shots (the Curry video used them); the end screen points to that video.
 
 ## Pinned comment
 
