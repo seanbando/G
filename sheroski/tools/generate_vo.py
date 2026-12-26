@@ -39,8 +39,8 @@ SETTINGS = dict(stability=0.5, similarity_boost=0.8, use_speaker_boost=True)  # 
 SEEDS = {"a": 3031, "b": 3032}
 API = "https://api.elevenlabs.io/v1/text-to-speech/{}?output_format=mp3_44100_128"
 
-GAP_LINE = 0.22       # between lines inside a paragraph
-GAP_PARAGRAPH = 0.42  # between paragraphs
+GAP_LINE = 0.14       # between lines inside a paragraph (each line also keeps ~0.12 s of its own lead-in/tail)
+GAP_PARAGRAPH = 0.34  # between paragraphs
 PAUSE_LONGEST = 0.25  # a pause inside a line longer than this...
 PAUSE_KEEP = 0.2      # ...is cut down to this
 QUIET_DB = -40
@@ -93,9 +93,36 @@ def ff(*args):
 
 
 def to_trimmed_wav(mp3, wav):
-    trim = ("silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
-            "silenceremove=start_periods=1:start_threshold=-50dB,areverse")
+    # Keep a short lead-in and tail so soft first and last sounds aren't chopped,
+    # then fade each edge so no line starts or stops with a hard cut.
+    trim = ("silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.04,afade=t=in:d=0.012,areverse,"
+            "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.08,afade=t=in:d=0.02,areverse")
     ff("-i", mp3, "-af", trim, "-ar", "44100", "-ac", "1", wav)
+
+
+LEVEL_MAX = 4.0  # dB a line may be moved toward the median speech level
+
+
+def speech_level(x):
+    a = x.astype(np.float32) / 32768
+    hop = 441
+    n = len(a) // hop
+    if n == 0:
+        return -60.0
+    e = 20 * np.log10(np.sqrt(np.mean(a[:n * hop].reshape(n, hop) ** 2, axis=1)) + 1e-9)
+    e = e[e > -40]
+    return float(np.mean(e)) if len(e) else -60.0
+
+
+def level_lines(wavs):
+    """Even out line-to-line volume jumps: move each line toward the median, at most LEVEL_MAX dB."""
+    lv = {w: speech_level(read_wav(w)[1]) for w in wavs}
+    med = float(np.median(list(lv.values())))
+    for w, l in lv.items():
+        g = max(-LEVEL_MAX, min(LEVEL_MAX, med - l))
+        if abs(g) > 0.5:
+            sr, x = read_wav(w)
+            write_wav(w, sr, np.clip(x.astype(np.float32) * 10 ** (g / 20), -32768, 32767).astype(np.int16))
 
 
 def read_wav(path):
@@ -227,6 +254,7 @@ def build(video, lines, clips=None):
             listing.append(sil)
             rows.append(("CLIP", ln["para"], t + CLIP_LEAD, t + CLIP_LEAD + secs, label))
             t += CLIP_LEAD + secs
+    level_lines([p for p in listing if not os.path.basename(p).startswith(("gap-", "clip-"))])
     with open(os.path.join(tmp, "list.txt"), "w") as f:
         f.writelines(f"file '{os.path.abspath(p).replace(os.sep, '/')}'\n" for p in listing)
     suffix = "-with-clips" if clips else ""
