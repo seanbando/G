@@ -38,3 +38,8 @@ Target: about 100 words, roughly 33–35 s.
 | About nine years, about $26M in winnings | ✅ gross; profit nearly $8M before taxes | CBS 60 Minutes |
 | Legal | ✅ widely reported as legal; Massachusetts ended the game in 2012 after the Boston Globe reported on the strategy | CBS, 24/7 Wall St |
 | Lost money once (2008) | not used |
+
+## v2 ending (ties the story to the channel: trading/investing)
+7. Nine years, twenty-six MILLION in winnings, and all of it LEGAL.
+8. Traders call that an EDGE, and most of them never find one.
+Fact: "most never find one" is backed by studies of day traders (e.g. Chague et al. 2019: 97% of Brazilian day traders who kept going 300+ days lost money). On screen at L8: "Edge = a bet that pays more than it costs, on average."

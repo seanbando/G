@@ -58,3 +58,8 @@ Next 6-post test (compare views + comments vs the last 6):
 6. Your first $2,000 paycheck: where it actually goes (taxes, rent, phone, subs)
 (Swapped in for everyday-life mix. Also queued: McDonald's real estate; why a $30K car costs $45K; $100K salary NYC vs Texas.)
 All need a fact check before writing.
+
+## CHANNEL MISSION CHECK (Dec 27 2026, user)
+Mission: help people learn to trade/invest and make money. Viral-only topics were pulling strangers who don't follow (million reel: 2,094 views, 0 follows).
+Rule: "Hook broad, land on trading/money skill." Every video must end on a lesson a trader/investor can use (edge, risk, compounding, fees, spread, stop loss, position size...).
+Mix per 10 posts: ~6 core (trading/investing taught through a story, like the day-trader autopsy), ~3 bridge (broad story → trading lesson, like the lottery loophole = "edge"), ~1 pure broad.
