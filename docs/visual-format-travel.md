@@ -30,3 +30,6 @@ Overrides rules 4-5 above:
 - Place changes: whip blur, or zoom INTO the object that becomes the next place.
 - At least one macro shot (inside the object) per video; a live counter for the key number; face reaction close-up on every punch word.
 - First 3 s: 3-4 shots, topic object/number on screen by 1 s.
+
+## Dec 27 2026: every storyboard ends with a full word-timing table
+Every word: start/end seconds plus start/end frames at 30 fps (from words.json), so the video tool can sync shots and captions exactly.
