@@ -33,3 +33,19 @@ Source: vidIQ's watch analysis, 2026-12-27. The timestamps are approximate, and 
 - Our 3D was built from primitives in code (boxes, cylinders). It looked crude, cost about an hour per shot, and only ran on the creator's PC.
 - We had no consistent illustration style, so AI clips, clay renders, typed cards and news footage all looked like different videos.
 - Card-heavy gaps (The Hunt, 11:13–12:35) happened because no tool had an image ready. Yesterday fills gaps with a still plus parallax, never a text card.
+
+## Why his AI reads as "clean" and not slop (creator's observation, Dec 27)
+
+Yesterday clearly uses AI (the ~20% illustrated cutouts: Charles II at the window, the curse legend, "you in the Middle Ages"). Viewers don't call it slop because:
+1. **It's illustration, not fake reality.** A stylized painted look never pretends to be a photo, a document or footage, so there's nothing "wrong" for the eye to catch.
+2. **One style, every time.** The same palette, texture and character design across the whole video and the whole channel. Slop is mixed styles.
+3. **AI stills, not AI video.** The motion comes from parallax and camera moves on a still, never from AI video generation (morphing hands, melting faces, drifting backgrounds).
+4. **Layered and cleaned.** Subjects are cut out and sat on separate planes, with no AI text, no garbled signs, no extra fingers left in.
+5. **Real material carries the facts.** Paintings, maps, papers and documents prove things. AI only fills mood and scenes nobody photographed.
+6. **One grade over everything,** so AI and real images sit in the same world.
+
+Saylo rules from this:
+- AI is never a document, a photo of a real person or a "recreation" posing as footage.
+- No AI video clips; stills plus parallax only.
+- One locked illustration style per video.
+- No AI text in frame.

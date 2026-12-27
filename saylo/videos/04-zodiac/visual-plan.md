@@ -26,7 +26,9 @@ Extra for the theories act: **the verdict card.** Each theory's name types on, t
 
 ## The locked AI style (paste the same suffix into every image prompt)
 
-> 1969 San Francisco, dark documentary illustration, muted teal shadows and warm amber practical light, film grain, painterly realism, no faces visible, no text, 16:9
+> 1969 San Francisco, painted editorial illustration, visible brush texture, limited palette of deep teal and warm amber, soft film grain, faces turned away or in shadow, no text, no signs, 16:9
+
+(Updated Dec 27: the style is clearly painted, never photoreal, so it never pretends to be a real photo. See "Why his AI reads as clean" in `channel/yesterday-visual-analysis.md`. No AI video clips: stills plus parallax only.)
 
 Rules:
 - No real person's face. People are seen from behind, in silhouette, or as hands.
