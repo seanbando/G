@@ -14,11 +14,12 @@ import bpy
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.abspath(os.path.join(HERE, "..", "..", "..", "assets", "3d"))
-DOCS = [  # (image, width m, height m, x, y, rot deg)
-    (os.path.join(HERE, "env_examiner.png"), 0.24, 0.128, 0.20, 0.14, 14),
-    (os.path.join(HERE, "clip_july31_letter.png"), 0.32, 0.20, 0.02, -0.01, -4),
+LET = os.path.join(HERE, "..", "media", "letters")
+DOCS = [  # (image, width m, height m, x, y, rot deg)  real scans from zodiackiller.com
+    (os.path.join(LET, "73169chronicleenvelope.png"), 0.24, 0.126, 0.21, 0.12, 12),
+    (os.path.join(LET, "73169chroniclepage1.png"), 0.20, 0.31, 0.0, -0.02, -5),
 ]
-FIBRE = {"clip_july31_letter.png": 0.0}  # real photo: no extra fibre multiply
+FIBRE = {}  # photocopies are pure white: full multiply with real paper fibre
 out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "desk_3d.png")
 res = "1920x1080"
 samples = 96
@@ -97,7 +98,7 @@ for i, (path, pw, ph, x, y, rot) in enumerate(DOCS):
     fib = img(paper_col, nt)
     mix = nt.new("ShaderNodeMix")
     mix.data_type, mix.blend_type = "RGBA", "MULTIPLY"
-    mix.inputs["Factor"].default_value = FIBRE.get(os.path.basename(path), 0.55)
+    mix.inputs["Factor"].default_value = FIBRE.get(os.path.basename(path), 1.0)
     L.new(doc.outputs["Color"], mix.inputs["A"])
     L.new(fib.outputs["Color"], mix.inputs["B"])
     L.new(mix.outputs["Result"], b.inputs["Base Color"])
