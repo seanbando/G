@@ -63,3 +63,20 @@ Rules:
 1. The voiceover gets recorded first (VOICEOVER GATE), so every shot is cut on word timings.
 2. Claude builds the three signature graphics as test clips for approval.
 3. Claude writes `shot-list.md`: one row per line, with visual, source, motion and the AI prompt where needed.
+
+## Filling 30 minutes: full shot budget (added after the cipher board test)
+
+About 300 shots. The cipher board is one of ~45 graphic shots. The rest:
+
+| Source | Shots | Screen time | What, specifically |
+|---|---|---|---|
+| Real documents and photos (push-in, parallax, macro zoom) | ~110 | ~11 min | Every letter (FBI Vault + archive scans), the 4 ciphers, the car door, the SFPD wanted poster and composite, the Fouke memo, Chronicle front pages, victim photos (plain, respectful), Allen, Toschi and Armstrong, Belli, the solvers (Virginia Tech article), the 2024 paper figures, the FBI statements, Riverside / Bates, the Graysmith and Stewart book covers. Each item gets 2–4 different crops across the video |
+| 1969–70 Bay Area TV archive | ~35 | ~3.5 min | The SFSU Bay Area Television Archive (diva.sfsu.edu) holds KPIX/KRON/KGO Zodiac reels: a 1969 compilation reel, the KGO Dunbar footage, Hartnell interviewed outside KGO, Toschi interviews, Paul Avery on Bates. Clips under 7 s, set up and broken down (fair-use commentary). Check each clip's rights notes |
+| Signature graphics (cipher board, mailbag, Bay Area map, verdict cards, timeline bar, typed dates) | ~45 | ~5 min | Built by Claude in the cloud |
+| Google Earth Studio flyovers of the real places | ~20 | ~2 min | Lake Herman Road, Blue Rock Springs, Lake Berryessa, Washington & Cherry, Mason & Geary, Highway 132, Riverside City College, the Chronicle building. Free for YouTube with the "Google Earth" credit on screen |
+| AI stills in the locked style, with parallax | ~60 | ~5.5 min | The 1969 night scenes with no photo |
+| **Desk footage filmed by the creator** (replaces a presenter) | ~30 | ~3 min | Phone on a tripod, top-down or 45°, one desk lamp. Hands only: printed copies of the letters and ciphers, a magnifier over "by knife", a pen tracing the diagonal path on a printed 340, envelopes laid out by date, an index card per theory flipped over at each verdict. This is real footage of a person, without a face |
+
+Total ≈ 30 min. No Blender, and no paid video generation required.
+
+**On a presenter:** in the Habsburg video the host was about 15% of screen time, mostly short bridges (intro, sponsor, "let's find out why"). If the creator goes on camera, those bridges replace about half the desk footage. If not, the hands-on-desk shots do the same job: a human presence between acts.
