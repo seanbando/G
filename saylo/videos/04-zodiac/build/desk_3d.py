@@ -15,9 +15,10 @@ import bpy
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.abspath(os.path.join(HERE, "..", "..", "..", "assets", "3d"))
 DOCS = [  # (image, width m, height m, x, y, rot deg)
-    (os.path.join(HERE, "env_examiner.png"), 0.24, 0.128, 0.16, 0.10, 14),
-    (os.path.join(HERE, "env_chronicle.png"), 0.24, 0.128, -0.02, -0.02, -7),
+    (os.path.join(HERE, "env_examiner.png"), 0.24, 0.128, 0.20, 0.14, 14),
+    (os.path.join(HERE, "clip_july31_letter.png"), 0.32, 0.20, 0.02, -0.01, -4),
 ]
+FIBRE = {"clip_july31_letter.png": 0.0}  # real photo: no extra fibre multiply
 out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "desk_3d.png")
 res = "1920x1080"
 samples = 96
@@ -96,7 +97,7 @@ for i, (path, pw, ph, x, y, rot) in enumerate(DOCS):
     fib = img(paper_col, nt)
     mix = nt.new("ShaderNodeMix")
     mix.data_type, mix.blend_type = "RGBA", "MULTIPLY"
-    mix.inputs["Factor"].default_value = 0.55
+    mix.inputs["Factor"].default_value = FIBRE.get(os.path.basename(path), 0.55)
     L.new(doc.outputs["Color"], mix.inputs["A"])
     L.new(fib.outputs["Color"], mix.inputs["B"])
     L.new(mix.outputs["Result"], b.inputs["Base Color"])
@@ -118,7 +119,7 @@ for o in root:
 # key light: warm spot from the lamp's direction, tight pool on the documents
 bpy.ops.object.light_add(type="SPOT", location=(-0.30, 0.22, 0.55))
 spot = bpy.context.active_object
-spot.data.energy = 60
+spot.data.energy = 45
 spot.data.color = (1.0, 0.72, 0.42)
 spot.data.spot_size = math.radians(60)
 spot.data.spot_blend = 0.6
