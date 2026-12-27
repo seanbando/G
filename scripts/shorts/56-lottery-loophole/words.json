@@ -1,0 +1,619 @@
+{
+"words": [
+{
+"text": "A",
+"start": 0.0,
+"end": 0.14
+},
+{
+"text": "retired",
+"start": 0.14,
+"end": 0.5
+},
+{
+"text": "store",
+"start": 0.5,
+"end": 0.88
+},
+{
+"text": "owner",
+"start": 0.88,
+"end": 1.18
+},
+{
+"text": "found",
+"start": 1.18,
+"end": 1.44
+},
+{
+"text": "a",
+"start": 1.44,
+"end": 1.62
+},
+{
+"text": "hole",
+"start": 1.62,
+"end": 1.88
+},
+{
+"text": "in",
+"start": 1.88,
+"end": 2.08
+},
+{
+"text": "the",
+"start": 2.08,
+"end": 2.2
+},
+{
+"text": "lottery,",
+"start": 2.2,
+"end": 2.52
+},
+{
+"text": "and",
+"start": 2.82,
+"end": 2.92
+},
+{
+"text": "he",
+"start": 2.92,
+"end": 3.06
+},
+{
+"text": "beat",
+"start": 3.06,
+"end": 3.26
+},
+{
+"text": "it",
+"start": 3.26,
+"end": 3.44
+},
+{
+"text": "for",
+"start": 3.44,
+"end": 3.64
+},
+{
+"text": "nine",
+"start": 3.64,
+"end": 4.04
+},
+{
+"text": "years.",
+"start": 4.04,
+"end": 4.62
+},
+{
+"text": "It's",
+"start": 5.04,
+"end": 5.16
+},
+{
+"text": "2003.",
+"start": 5.16,
+"end": 5.74
+},
+{
+"text": "Jerry's",
+"start": 6.4,
+"end": 6.6
+},
+{
+"text": "in",
+"start": 6.6,
+"end": 6.7
+},
+{
+"text": "a",
+"start": 6.7,
+"end": 6.82
+},
+{
+"text": "corner",
+"start": 6.82,
+"end": 7.02
+},
+{
+"text": "store",
+"start": 7.02,
+"end": 7.32
+},
+{
+"text": "in",
+"start": 7.32,
+"end": 7.46
+},
+{
+"text": "Michigan,",
+"start": 7.46,
+"end": 7.84
+},
+{
+"text": "reading",
+"start": 8.08,
+"end": 8.3
+},
+{
+"text": "a",
+"start": 8.3,
+"end": 8.46
+},
+{
+"text": "lottery",
+"start": 8.46,
+"end": 8.78
+},
+{
+"text": "flyer,",
+"start": 8.78,
+"end": 9.12
+},
+{
+"text": "and",
+"start": 9.44,
+"end": 9.52
+},
+{
+"text": "he",
+"start": 9.52,
+"end": 9.62
+},
+{
+"text": "spots",
+"start": 9.62,
+"end": 9.88
+},
+{
+"text": "the",
+"start": 9.88,
+"end": 10.14
+},
+{
+"text": "flaw",
+"start": 10.14,
+"end": 10.4
+},
+{
+"text": "in",
+"start": 10.4,
+"end": 10.66
+},
+{
+"text": "three",
+"start": 10.66,
+"end": 11.02
+},
+{
+"text": "minutes.",
+"start": 11.02,
+"end": 11.38
+},
+{
+"text": "When",
+"start": 11.76,
+"end": 11.84
+},
+{
+"text": "nobody",
+"start": 11.84,
+"end": 12.12
+},
+{
+"text": "hit",
+"start": 12.12,
+"end": 12.34
+},
+{
+"text": "the",
+"start": 12.34,
+"end": 12.48
+},
+{
+"text": "jackpot,",
+"start": 12.48,
+"end": 12.92
+},
+{
+"text": "the",
+"start": 13.1,
+"end": 13.24
+},
+{
+"text": "money",
+"start": 13.24,
+"end": 13.44
+},
+{
+"text": "rolled",
+"start": 13.44,
+"end": 13.7
+},
+{
+"text": "down",
+"start": 13.7,
+"end": 13.96
+},
+{
+"text": "to",
+"start": 13.96,
+"end": 14.12
+},
+{
+"text": "the",
+"start": 14.12,
+"end": 14.26
+},
+{
+"text": "smaller",
+"start": 14.26,
+"end": 14.58
+},
+{
+"text": "prizes.",
+"start": 14.58,
+"end": 14.98
+},
+{
+"text": "That",
+"start": 15.44,
+"end": 15.56
+},
+{
+"text": "week,",
+"start": 15.56,
+"end": 15.84
+},
+{
+"text": "the",
+"start": 16.08,
+"end": 16.18
+},
+{
+"text": "tickets",
+"start": 16.18,
+"end": 16.46
+},
+{
+"text": "were",
+"start": 16.46,
+"end": 16.66
+},
+{
+"text": "worth",
+"start": 16.66,
+"end": 16.88
+},
+{
+"text": "more",
+"start": 16.88,
+"end": 17.22
+},
+{
+"text": "than",
+"start": 17.22,
+"end": 17.38
+},
+{
+"text": "they",
+"start": 17.38,
+"end": 17.54
+},
+{
+"text": "cost.",
+"start": 17.54,
+"end": 17.88
+},
+{
+"text": "He",
+"start": 18.22,
+"end": 18.3
+},
+{
+"text": "tests",
+"start": 18.3,
+"end": 18.56
+},
+{
+"text": "it.",
+"start": 18.56,
+"end": 18.82
+},
+{
+"text": "$3",
+"start": 19.02,
+"end": 19.08
+},
+{
+"text": ",600",
+"start": 19.08,
+"end": 19.64
+},
+{
+"text": "in",
+"start": 19.64,
+"end": 20.02
+},
+{
+"text": "tickets,",
+"start": 20.02,
+"end": 20.32
+},
+{
+"text": "$6",
+"start": 20.94,
+"end": 21.26
+},
+{
+"text": ",300",
+"start": 21.26,
+"end": 21.98
+},
+{
+"text": "back.",
+"start": 21.98,
+"end": 22.5
+},
+{
+"text": "Michigan",
+"start": 22.9,
+"end": 23.24
+},
+{
+"text": "shuts",
+"start": 23.24,
+"end": 23.6
+},
+{
+"text": "the",
+"start": 23.6,
+"end": 23.82
+},
+{
+"text": "game",
+"start": 23.82,
+"end": 24.0
+},
+{
+"text": "down.",
+"start": 24.0,
+"end": 24.3
+},
+{
+"text": "Jerry",
+"start": 24.74,
+"end": 24.84
+},
+{
+"text": "and",
+"start": 24.84,
+"end": 25.02
+},
+{
+"text": "Marge",
+"start": 25.02,
+"end": 25.3
+},
+{
+"text": "just",
+"start": 25.3,
+"end": 25.56
+},
+{
+"text": "drive",
+"start": 25.56,
+"end": 25.84
+},
+{
+"text": "to",
+"start": 25.84,
+"end": 26.04
+},
+{
+"text": "Massachusetts",
+"start": 26.04,
+"end": 26.5
+},
+{
+"text": "and",
+"start": 26.5,
+"end": 26.86
+},
+{
+"text": "play",
+"start": 26.86,
+"end": 27.02
+},
+{
+"text": "theirs.",
+"start": 27.02,
+"end": 27.3
+},
+{
+"text": "They",
+"start": 27.3,
+"end": 27.74
+},
+{
+"text": "buy",
+"start": 27.74,
+"end": 27.94
+},
+{
+"text": "tickets",
+"start": 27.94,
+"end": 28.26
+},
+{
+"text": "by",
+"start": 28.26,
+"end": 28.48
+},
+{
+"text": "the",
+"start": 28.48,
+"end": 28.6
+},
+{
+"text": "box",
+"start": 28.6,
+"end": 29.02
+},
+{
+"text": "full,",
+"start": 29.02,
+"end": 29.28
+},
+{
+"text": "with",
+"start": 29.42,
+"end": 29.62
+},
+{
+"text": "friends",
+"start": 29.62,
+"end": 29.9
+},
+{
+"text": "and",
+"start": 29.9,
+"end": 30.18
+},
+{
+"text": "family",
+"start": 30.18,
+"end": 30.5
+},
+{
+"text": "in",
+"start": 30.5,
+"end": 30.76
+},
+{
+"text": "on",
+"start": 30.76,
+"end": 30.92
+},
+{
+"text": "it.",
+"start": 30.92,
+"end": 31.08
+},
+{
+"text": "Nine",
+"start": 31.3,
+"end": 31.52
+},
+{
+"text": "years,",
+"start": 31.52,
+"end": 31.86
+},
+{
+"text": "$26",
+"start": 32.18,
+"end": 32.76
+},
+{
+"text": "million",
+"start": 32.76,
+"end": 33.28
+},
+{
+"text": "in",
+"start": 33.28,
+"end": 33.56
+},
+{
+"text": "winnings,",
+"start": 33.56,
+"end": 33.96
+},
+{
+"text": "and",
+"start": 34.22,
+"end": 34.36
+},
+{
+"text": "all",
+"start": 34.36,
+"end": 34.62
+},
+{
+"text": "of",
+"start": 34.62,
+"end": 34.76
+},
+{
+"text": "it",
+"start": 34.76,
+"end": 34.94
+},
+{
+"text": "legal.",
+"start": 34.94,
+"end": 35.42
+},
+{
+"text": "Traders",
+"start": 35.82,
+"end": 36.08
+},
+{
+"text": "call",
+"start": 36.08,
+"end": 36.3
+},
+{
+"text": "that",
+"start": 36.3,
+"end": 36.56
+},
+{
+"text": "an",
+"start": 36.56,
+"end": 36.72
+},
+{
+"text": "edge,",
+"start": 36.72,
+"end": 37.1
+},
+{
+"text": "and",
+"start": 37.52,
+"end": 37.62
+},
+{
+"text": "most",
+"start": 37.62,
+"end": 37.8
+},
+{
+"text": "of",
+"start": 37.8,
+"end": 37.96
+},
+{
+"text": "them",
+"start": 37.96,
+"end": 38.14
+},
+{
+"text": "never",
+"start": 38.14,
+"end": 38.54
+},
+{
+"text": "find",
+"start": 38.54,
+"end": 38.88
+},
+{
+"text": "one.",
+"start": 38.88,
+"end": 39.1
+}
+]
+}
