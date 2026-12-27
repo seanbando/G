@@ -75,8 +75,20 @@ About 300 shots. The cipher board is one of ~45 graphic shots. The rest:
 | Signature graphics (cipher board, mailbag, Bay Area map, verdict cards, timeline bar, typed dates) | ~45 | ~5 min | Built by Claude in the cloud |
 | Google Earth Studio flyovers of the real places | ~20 | ~2 min | Lake Herman Road, Blue Rock Springs, Lake Berryessa, Washington & Cherry, Mason & Geary, Highway 132, Riverside City College, the Chronicle building. Free for YouTube with the "Google Earth" credit on screen |
 | AI stills in the locked style, with parallax | ~60 | ~5.5 min | The 1969 night scenes with no photo |
-| **Desk footage filmed by the creator** (replaces a presenter) | ~30 | ~3 min | Phone on a tripod, top-down or 45°, one desk lamp. Hands only: printed copies of the letters and ciphers, a magnifier over "by knife", a pen tracing the diagonal path on a printed 340, envelopes laid out by date, an index card per theory flipped over at each verdict. This is real footage of a person, without a face |
+| ~~Desk footage filmed by the creator~~ (dropped: creator won't film) | ~30 | ~3 min | Phone on a tripod, top-down or 45°, one desk lamp. Hands only: printed copies of the letters and ciphers, a magnifier over "by knife", a pen tracing the diagonal path on a printed 340, envelopes laid out by date, an index card per theory flipped over at each verdict. This is real footage of a person, without a face |
 
 Total ≈ 30 min. No Blender, and no paid video generation required.
 
 **On a presenter:** in the Habsburg video the host was about 15% of screen time, mostly short bridges (intro, sponsor, "let's find out why"). If the creator goes on camera, those bridges replace about half the desk footage. If not, the hands-on-desk shots do the same job: a human presence between acts.
+
+## No-filming replacement for the desk footage (creator can't film)
+
+The ~3 min of desk shots is split into three sources, with nothing filmed by the creator:
+
+| Source | Shots | Time | Who |
+|---|---|---|---|
+| **Digital case desk** (built by Claude): one dark desk background with a lamp pool; real document scans slide in, stack and fan out; a magnifier ring moves over the key line; an amber pen line traces paths; theory cards flip to verdict stamps | ~18 | ~1.8 min | Claude, Python + ffmpeg, same engine as the cipher board |
+| **Free stock** (Pexels / Pixabay, free for YouTube, no credit needed): a typewriter close-up, envelopes, a rotary phone, rain on a windshield at night, a 1960s-style radio, a reel-to-reel tape | ~8 | ~0.7 min | Creator downloads from a list of search terms Claude writes |
+| **Public-domain 1960s footage** (Prelinger Archives on archive.org): San Francisco streets, cabs, a newsroom, printing presses | ~6 | ~0.5 min | Creator downloads from a list Claude writes (archive.org is blocked from the cloud) |
+
+The presenter bridges between acts become **chapter cards on the mailbag board** (the next envelope lands, and its date and chapter name type on), so the board itself is the recurring "host."
