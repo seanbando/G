@@ -27,12 +27,12 @@ Target: about 115 words, roughly 37–39 s.
 | 5 | Ten minutes later, it dumps, and the house goes quiet AGAIN. | 95 |
 | 6 | Jay blames the news. Maya blames the chart. Sam just stares at the WALL. | 90 |
 | 7 | Unc never looks up from his plate. "Y'all knew why you got IN. None of y'all knew where you'd get OUT." | 95 |
-| 8 | "Pick the spot where you're wrong BEFORE you buy. And never bet the RENT." | 90 |
+| 8 | "That's your stop LOSS. Set it before you buy, and never bet the RENT." | 90 |
 | 9 | Then I looked at Unc's notepad. He wrote his exit down... BEFORE the stock even moved. | 100 (callback payoff, loop) |
 
 ## On-screen text
 - L3: little labels pop over each head: "JAY: liquidity", "MAYA: chart", "SAM: vibes 💸"
-- L8: "Exit first. Risk only what you can afford to lose."
+- L8: word sticker "STOP LOSS" + "Set your exit before you buy. Risk only what you can afford to lose."
 - End screen (1.5 s): **"Which chair are you? Jay, Maya, Sam or Unc 👇"** + "Follow, Unc's got more"
 - Small: "Made-up story. Not financial advice."
 
