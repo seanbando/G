@@ -63,3 +63,12 @@ All need a fact check before writing.
 Mission: help people learn to trade/invest and make money. Viral-only topics were pulling strangers who don't follow (million reel: 2,094 views, 0 follows).
 Rule: "Hook broad, land on trading/money skill." Every video must end on a lesson a trader/investor can use (edge, risk, compounding, fees, spread, stop loss, position size...).
 Mix per 10 posts: ~6 core (trading/investing taught through a story, like the day-trader autopsy), ~3 bridge (broad story → trading lesson, like the lottery loophole = "edge"), ~1 pure broad.
+
+## Reference scripts (Dec 28 2026): OrderFlow Goblin "village" + FVG 3 types
+- Goblin village: a story world where each character IS a trading school (ICT, SMC, price action); they all buy for different reasons, all get stopped out, blame each other. A mentor in a "dark house" reveals what's inside the candle (order flow). The lesson comes from the mentor; a callback ("the light was on the whole time, did you see it?") makes people rewatch; an identity question ("which house is yours?") drives comments; the follow CTA promises a series.
+- FVG 3 types: pure insider education. Problem → 10 s refresher → Type 1/2/3 → one action step (tag 20 trades) → product CTA.
+- Plan: content LADDER, broad → deep, in one recurring story world.
+  - Level 1 (broad, anyone): money/trading stories (Account 88888, lottery edge, day-trader autopsy).
+  - Level 2 (concepts as stories): recurring world where characters = trading styles + a mentor.
+  - Level 3 (deep, traders): specific setups/levels (FVG types, support/resistance, volume), taught by the same mentor.
+- Our world idea: THE BARBERSHOP. Everybody in the shop trades. Jay = ICT/SMC "liquidity" guy, Maya = chart/price-action, Sam = crypto/options YOLO, plus one recurring mentor: the old barber who's traded 40 years ("Unc").
