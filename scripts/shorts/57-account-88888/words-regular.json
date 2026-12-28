@@ -1,0 +1,524 @@
+{
+"words": [
+{
+"text": "This",
+"start": 0.0,
+"end": 0.24
+},
+{
+"text": "account",
+"start": 0.24,
+"end": 0.54
+},
+{
+"text": "number",
+"start": 0.54,
+"end": 0.92
+},
+{
+"text": "destroyed",
+"start": 0.92,
+"end": 1.36
+},
+{
+"text": "a",
+"start": 1.36,
+"end": 1.62
+},
+{
+"text": "233",
+"start": 1.62,
+"end": 2.6
+},
+{
+"text": "-year",
+"start": 2.6,
+"end": 3.18
+},
+{
+"text": "-old",
+"start": 3.18,
+"end": 3.34
+},
+{
+"text": "bank.",
+"start": 3.34,
+"end": 3.74
+},
+{
+"text": "Nick",
+"start": 4.24,
+"end": 4.24
+},
+{
+"text": "Leeson",
+"start": 4.24,
+"end": 4.64
+},
+{
+"text": "was",
+"start": 4.64,
+"end": 4.96
+},
+{
+"text": "28,",
+"start": 4.96,
+"end": 5.5
+},
+{
+"text": "a",
+"start": 5.68,
+"end": 5.82
+},
+{
+"text": "star",
+"start": 5.82,
+"end": 6.1
+},
+{
+"text": "trader",
+"start": 6.1,
+"end": 6.4
+},
+{
+"text": "in",
+"start": 6.4,
+"end": 6.68
+},
+{
+"text": "Singapore.",
+"start": 6.68,
+"end": 7.1
+},
+{
+"text": "Every",
+"start": 7.48,
+"end": 7.64
+},
+{
+"text": "time",
+"start": 7.64,
+"end": 7.86
+},
+{
+"text": "he",
+"start": 7.86,
+"end": 8.02
+},
+{
+"text": "lost,",
+"start": 8.02,
+"end": 8.32
+},
+{
+"text": "he",
+"start": 8.66,
+"end": 8.8
+},
+{
+"text": "hit",
+"start": 8.8,
+"end": 8.98
+},
+{
+"text": "it",
+"start": 8.98,
+"end": 9.1
+},
+{
+"text": "right",
+"start": 9.1,
+"end": 9.32
+},
+{
+"text": "here.",
+"start": 9.32,
+"end": 9.7
+},
+{
+"text": "Account",
+"start": 10.14,
+"end": 10.14
+},
+{
+"text": "88888.",
+"start": 10.14,
+"end": 11.68
+},
+{
+"text": "His",
+"start": 12.08,
+"end": 12.18
+},
+{
+"text": "bosses",
+"start": 12.18,
+"end": 12.54
+},
+{
+"text": "saw",
+"start": 12.54,
+"end": 12.88
+},
+{
+"text": "profits.",
+"start": 12.88,
+"end": 13.38
+},
+{
+"text": "The",
+"start": 13.78,
+"end": 13.9
+},
+{
+"text": "losses",
+"start": 13.9,
+"end": 14.28
+},
+{
+"text": "sat",
+"start": 14.28,
+"end": 14.84
+},
+{
+"text": "in",
+"start": 14.84,
+"end": 15.0
+},
+{
+"text": "the",
+"start": 15.0,
+"end": 15.12
+},
+{
+"text": "dark",
+"start": 15.12,
+"end": 15.4
+},
+{
+"text": "and",
+"start": 15.4,
+"end": 15.72
+},
+{
+"text": "grew.",
+"start": 15.72,
+"end": 16.02
+},
+{
+"text": "To",
+"start": 16.26,
+"end": 16.38
+},
+{
+"text": "win",
+"start": 16.38,
+"end": 16.52
+},
+{
+"text": "it",
+"start": 16.52,
+"end": 16.66
+},
+{
+"text": "back,",
+"start": 16.66,
+"end": 16.92
+},
+{
+"text": "he",
+"start": 17.14,
+"end": 17.32
+},
+{
+"text": "kept",
+"start": 17.32,
+"end": 17.62
+},
+{
+"text": "betting",
+"start": 17.62,
+"end": 17.92
+},
+{
+"text": "bigger.",
+"start": 17.92,
+"end": 18.38
+},
+{
+"text": "Then,",
+"start": 18.72,
+"end": 18.88
+},
+{
+"text": "in",
+"start": 19.06,
+"end": 19.28
+},
+{
+"text": "January",
+"start": 19.28,
+"end": 19.72
+},
+{
+"text": "1995,",
+"start": 19.72,
+"end": 20.5
+},
+{
+"text": "an",
+"start": 20.94,
+"end": 21.16
+},
+{
+"text": "earthquake",
+"start": 21.16,
+"end": 21.6
+},
+{
+"text": "hits",
+"start": 21.6,
+"end": 21.92
+},
+{
+"text": "Japan.",
+"start": 21.92,
+"end": 22.34
+},
+{
+"text": "The",
+"start": 22.52,
+"end": 22.66
+},
+{
+"text": "market",
+"start": 22.66,
+"end": 22.92
+},
+{
+"text": "he",
+"start": 22.92,
+"end": 23.14
+},
+{
+"text": "bet",
+"start": 23.14,
+"end": 23.3
+},
+{
+"text": "on",
+"start": 23.3,
+"end": 23.56
+},
+{
+"text": "crashes.",
+"start": 23.56,
+"end": 24.04
+},
+{
+"text": "He",
+"start": 24.54,
+"end": 24.66
+},
+{
+"text": "doesn't",
+"start": 24.66,
+"end": 24.98
+},
+{
+"text": "stop.",
+"start": 24.98,
+"end": 25.26
+},
+{
+"text": "He",
+"start": 25.54,
+"end": 25.66
+},
+{
+"text": "doubles",
+"start": 25.66,
+"end": 25.96
+},
+{
+"text": "down.",
+"start": 25.96,
+"end": 26.36
+},
+{
+"text": "Weeks",
+"start": 26.36,
+"end": 26.7
+},
+{
+"text": "later,",
+"start": 26.7,
+"end": 27.12
+},
+{
+"text": "the",
+"start": 27.32,
+"end": 27.46
+},
+{
+"text": "hole",
+"start": 27.46,
+"end": 27.68
+},
+{
+"text": "is",
+"start": 27.68,
+"end": 27.88
+},
+{
+"text": "827",
+"start": 27.88,
+"end": 29.1
+},
+{
+"text": "million",
+"start": 29.1,
+"end": 29.78
+},
+{
+"text": "pounds.",
+"start": 29.78,
+"end": 30.24
+},
+{
+"text": "Twice",
+"start": 30.78,
+"end": 30.92
+},
+{
+"text": "what",
+"start": 30.92,
+"end": 31.18
+},
+{
+"text": "the",
+"start": 31.18,
+"end": 31.3
+},
+{
+"text": "whole",
+"start": 31.3,
+"end": 31.52
+},
+{
+"text": "bank",
+"start": 31.52,
+"end": 31.74
+},
+{
+"text": "had.",
+"start": 31.74,
+"end": 32.1
+},
+{
+"text": "That's",
+"start": 32.34,
+"end": 32.5
+},
+{
+"text": "revenge",
+"start": 32.5,
+"end": 32.82
+},
+{
+"text": "trading",
+"start": 32.82,
+"end": 33.22
+},
+{
+"text": "with",
+"start": 33.22,
+"end": 33.54
+},
+{
+"text": "someone",
+"start": 33.54,
+"end": 33.86
+},
+{
+"text": "else's",
+"start": 33.86,
+"end": 34.3
+},
+{
+"text": "money.",
+"start": 34.3,
+"end": 34.52
+},
+{
+"text": "And",
+"start": 34.84,
+"end": 34.9
+},
+{
+"text": "the",
+"start": 34.9,
+"end": 35.04
+},
+{
+"text": "bank",
+"start": 35.04,
+"end": 35.2
+},
+{
+"text": "that",
+"start": 35.2,
+"end": 35.38
+},
+{
+"text": "helped",
+"start": 35.38,
+"end": 35.6
+},
+{
+"text": "pay",
+"start": 35.6,
+"end": 35.84
+},
+{
+"text": "for",
+"start": 35.84,
+"end": 36.0
+},
+{
+"text": "the",
+"start": 36.0,
+"end": 36.12
+},
+{
+"text": "Louisiana",
+"start": 36.12,
+"end": 36.56
+},
+{
+"text": "purchase",
+"start": 36.56,
+"end": 37.06
+},
+{
+"text": "sold",
+"start": 37.06,
+"end": 37.6
+},
+{
+"text": "for",
+"start": 37.6,
+"end": 37.88
+},
+{
+"text": "one",
+"start": 37.88,
+"end": 38.2
+},
+{
+"text": "pound.",
+"start": 38.2,
+"end": 38.52
+}
+]
+}
