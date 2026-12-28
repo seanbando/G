@@ -80,3 +80,7 @@ Format: split screen (the car wash format held a flat ~55% middle). Jay LEFT, Ma
 - **"RIGHT?":** a record scratch plus a freeze at 672.
 - **Money tree:** a growth "swoosh" at 703, then a fruit-drop "plink plink" at 793.
 - **Ending:** a deep gold chime at 923, then a soft loop back into the coin scratch.
+
+## REPOST cut (Dec 28 2026): audio/million-REPOST.mp3
+The VO starts at "a million dollars today" (original 2.62 s removed). Drop shots 1–2 (the scratch-off). Frame 1 = the split screen with "$1,000,000 TODAY" vs "$1,000 A WEEK FOR LIFE" already on screen, plus "Pick one".
+Every snap frame below shifts earlier by 79 frames (2.62 s × 30). New word timings: words-repost.json.

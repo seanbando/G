@@ -151,3 +151,4 @@ Rules from here:
 - 3 E's: every viral video has Entertainment, Education or Emotion; aim for 2.
 - His claim: underperformers shrink the next video's test audience, outperformers grow it (unverified; consistent with posting steady quality).
 Our moves: repost 54 ($1M) with the warm-up cut (start the audio at "a million dollars today", 2.68 s) so the question lands at frame 1; use trial reels to test 2–3 hooks per video once eligible.
+- "Copy a format" means: take a video that's already viral, keep its exact beat structure (hook type, order of beats, pacing, where the twist lands, the ending) and swap in our topic, characters and visuals. Not the idea loosely; the skeleton exactly. (We did this with 46 Berkshire ← the Zuckerberg vs Jensen video.)
