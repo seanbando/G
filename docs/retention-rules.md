@@ -142,3 +142,12 @@ Rules from here:
 - Million reel second-by-second: 0 s 100%, 1 s 98%, 2 s 78%, 3 s 73%, 4 s 69%, 5 s 66%, 6 s 63%.
   The big leak is 1 → 2 s (−20 points). At that moment the screen was still the scratch-off close-up and the VO was "...and you get one choice". The actual question ($1M vs $1K/week split) didn't appear until 2.7 s.
   RULE: frame 1 shows the whole conflict (both sides, both numbers), and the first spoken words ARE the question. No warm-up line ("You win the lottery…") before it.
+
+## Reference: Robert McKeaveney "10/10 content strategies (niche edition)" (Dec 28 2026, user summary)
+- Watch time #1. Hook → buildup → payoff: the hook asks a question, the payoff answers it at the end.
+- REPOST a video that did well after changing 1–2 parts (e.g. the hook).
+- TRIAL REELS: post up to 5 versions to non-followers and share the winner (needs 200+ followers).
+- Copy a format that already works for others, apply it to our topic.
+- 3 E's: every viral video has Entertainment, Education or Emotion; aim for 2.
+- His claim: underperformers shrink the next video's test audience, outperformers grow it (unverified; consistent with posting steady quality).
+Our moves: repost 54 ($1M) with the warm-up cut (start the audio at "a million dollars today", 2.68 s) so the question lands at frame 1; use trial reels to test 2–3 hooks per video once eligible.
