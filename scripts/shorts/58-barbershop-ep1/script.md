@@ -20,15 +20,15 @@ Target: about 115 words, roughly 37–39 s.
 
 | # | Line (VO, YOU narrating) | Intensity |
 |---|-----------|-----------|
-| 1 | In my barbershop, everybody trades, and nobody agrees on ANYTHING. | 75 → 85 |
-| 2 | Then a stock rips on the TV, and the whole shop goes QUIET. | 90 |
+| 1 | In my house, everybody trades, and nobody agrees on ANYTHING. | 75 → 85 |
+| 2 | Then a stock rips on the TV, and the whole house goes QUIET. | 90 |
 | 3 | Jay says, "Liquidity got swept, BUY." Maya says, "It broke resistance, BUY." And Sam's already in... with his RENT. | 95 |
 | 4 | Three people, three reasons, one BUTTON. | 90 |
-| 5 | Ten minutes later, it dumps, and the shop goes quiet AGAIN. | 95 |
+| 5 | Ten minutes later, it dumps, and the house goes quiet AGAIN. | 95 |
 | 6 | Jay blames the news. Maya blames the chart. Sam just stares at the WALL. | 90 |
-| 7 | Unc never stops cutting. "Y'all knew why you got IN. None of y'all knew where you'd get OUT." | 95 |
+| 7 | Unc never looks up from his plate. "Y'all knew why you got IN. None of y'all knew where you'd get OUT." | 95 |
 | 8 | "Pick the spot where you're wrong BEFORE you buy. And never bet the RENT." | 90 |
-| 9 | Then I saw Unc's notepad. His exit was written down... since the very first SHOT. | 100 (callback payoff, loop) |
+| 9 | Then I looked at Unc's notepad. He wrote his exit down... BEFORE the stock even moved. | 100 (callback payoff, loop) |
 
 ## On-screen text
 - L3: little labels pop over each head: "JAY: liquidity", "MAYA: chart", "SAM: vibes 💸"
@@ -44,3 +44,7 @@ Target: about 115 words, roughly 37–39 s.
 - "Pick where you're wrong before you buy" = setting a stop loss or exit level in advance: standard risk-management advice.
 - "Never bet the rent" = only risk money you can afford to lose: standard advice.
 - "Liquidity got swept" / "broke resistance" are used as character flavor, not as advice; Unc's lesson applies to any style.
+
+## v2 changes (user)
+- Setting is now "my house" (living room + kitchen table), not a barbershop. Unc = the uncle at the kitchen table, eating, never looks up.
+- Line 9 rewritten. "Since the very first shot" was film-talk and unclear. Now: Unc wrote his exit down BEFORE the stock even moved. Visual: his notepad sits on the table in the first shot (the rewatch trick still works, but the line makes sense on its own).
