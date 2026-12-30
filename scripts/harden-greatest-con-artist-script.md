@@ -1,6 +1,6 @@
-# The Greatest Con Artist in NBA History
+# The Greatest Con Artist in NBA History?
 **Sheroski · Courtroom series, episode 2 (defendant: James Harden)**
-Thumbnail: Harden close-up, **FRAUD?**
+Thumbnail: Harden close-up, **FRAUD?** (keep the question mark)
 
 How to read this:
 - Plain paragraphs = narrator voiceover (one voice, hype commentator / journalist).
@@ -75,7 +75,7 @@ Objection. The rulebook never changed. The league's head of referee development 
 
 Then the case flips. Harden's own front office once went to the league arguing *he* was the one being conned. That front office was in Houston, and a general manager named Daryl Morey ran it. After Game 7 of the 2018 West Finals, the Rockets built a report counting eighty-one potential missed calls and non-calls in that one game, worth eighteen point six points by their math. A memo drafted to go with it said referees likely changed the NBA champion. The memo was never formally sent, and its arguments were made to the league in meetings instead. The league's answer fit in one sentence: we do not agree with their methodology.
 
-🎨 Morey photo (plant) · quote card "Referees likely changed the NBA champion" · reply card "We do not agree with their methodology."
+🎨 Morey photo (plant) · quote card "Referees likely changed the NBA champion" (source line: "Reported by ESPN, 2019") · reply card "We do not agree with their methodology." (source line: "NBA statement via ESPN, 2019")
 
 ---
 
@@ -95,7 +95,7 @@ Run it back. There's the gather. One. Two. Three.
 
 The officials didn't call a travel. They called a foul on Ricky Rubio, and Harden walked to the line for three free throws. Andre Iguodala was watching from Golden State and tweeted at the official referees account, and the refs answered him in public. A travel turned into three free throws. If you're building a con artist case, that's the cleanest exhibit in the trial.
 
-🎨 "THE CALL: FOUL ON RUBIO · 3 FTs" · screenshots of Iguodala's tweet and the referees' reply: "We missed this one - it is a traveling violation."
+🎨 "THE CALL: FOUL ON RUBIO · 3 FTs" · REAL screenshots (no recreations) of Iguodala's tweet and the referees' reply: "We missed this one - it is a traveling violation."
 
 A few weeks later, a surprise witness took the stand. In January 2019, Steph Curry, our last defendant, got whistled for traveling on his own step-back against Sacramento, and after the game he had a theory about why.
 
@@ -139,9 +139,9 @@ According to the prosecution, that's the player four franchises believed they we
 
 ## CHARGE 3 · THE FRANCHISES
 
-Four different franchises traded for James Harden, and apparently none of them read the fine print. It starts with Harden trying to leave Houston. In December 2020 he reported late to training camp, and when he finally played, even NBA.com wrote that he appeared to be out of shape. Fans built a whole theory that he'd done it on purpose to force a trade, and nobody has ever proved that. What *is* on tape is January 12th, 2021, after a loss to the Lakers.
+Four different franchises traded for James Harden, and apparently none of them read the scouting report. It starts with Harden trying to leave Houston. In December 2020 he reported late to training camp, and when he finally played, even NBA.com wrote that he appeared to be out of shape. What *is* on tape is January 12th, 2021, after a loss to the Lakers.
 
-🎨 NBA.com Dec. 2020 headline · fan "fat suit" posts stamped "UNPROVEN"
+🎨 NBA.com Dec. 2020 headline (real screenshot)
 
 🎬 **CLIP 12** (8 s) · Harden, Jan. 12, 2021, then he walks out:
 > "I love this city; I literally have done everything that I can. I mean, this situation is crazy. It's something that I don't think can be fixed." *(check by ear)*
@@ -150,7 +150,7 @@ Two days later, he was traded.
 
 Brooklyn wanted a super team, Harden next to Kevin Durant and Kyrie Irving, and paid a mountain of picks to get one. In the 2021 playoffs, Harden's hamstring went in the first minute of the second round against Milwaukee. He came back in Game 5 and scored five points on one-for-ten shooting. In Game 7 in Brooklyn he played fifty-three minutes and put up twenty-two points, nine rebounds and nine assists in an overtime loss. Only after the series did he reveal he'd been playing through a grade two strain. A year later, he was traded again.
 
-🎨 Receipt card: "BROOKLYN · 3 FIRSTS + 4 SWAPS"
+🎨 Receipt card (stylized show graphic): "BROOKLYN · 3 FIRSTS + 4 SWAPS" · source line "via Nets team release"
 
 Objection. One of the men who bought him was Daryl Morey, the same Daryl Morey from that report. Morey traded for Harden in 2012, months after he'd won Sixth Man of the Year and an Olympic gold medal, and spent the next eight years building an entire basketball team around his step-backs and free throws. If anybody on planet Earth knew exactly what James Harden was capable of, it was him. And in February 2022, running the Sixers, he bought him again.
 
@@ -166,7 +166,7 @@ Three months later Miami knocked Philly out, Harden scored eleven in the closeou
 🎬 **CLIP 14** (6 s) · Joel Embiid, May 12, 2022:
 > "Everybody expected the Houston James Harden, but that's not who he is anymore. He's more of a playmaker." *(check by ear)*
 
-🎨 Receipt card: "PHILADELPHIA · SIMMONS + 2 FIRSTS"
+🎨 Receipt card (stylized): "PHILADELPHIA · SIMMONS + 2 FIRSTS" · source line "via ESPN"
 
 Harden's answer that summer was to turn down a forty-seven million dollar option and take about fifteen million less, so Philly could sign P.J. Tucker and Danuel House.
 
@@ -184,13 +184,13 @@ Then the man who built his career became the villain in Harden's story. In the s
 🎬 **CLIP 16** (6 s) · Harden, China, Aug. 14, 2023 (he says it twice):
 > "Daryl Morey is a liar, and I will never be a part of an organization that he's a part of." *(The Athletic's video; check by ear)*
 
-The league fined him a hundred thousand dollars for public comments indicating he wouldn't fulfill his contract, and the players' union challenged it. Then Harden gave league investigators his side, as Shams Charania reported it: he said Morey had told him he'd trade him quickly after the opt-in. That's Harden's account, and it's never been proven. Some executives speculated about a bigger side promise, and there's no evidence of one. Either way, the man on trial for conning everybody said he was the one who got conned. Ten weeks later, he was a Clipper.
+The league fined him a hundred thousand dollars for public comments indicating he wouldn't fulfill his contract, and the players' union challenged it. Then Harden gave league investigators his side, as Shams Charania reported it: he said Morey had told him he'd trade him quickly after the opt-in. That's Harden's account, and it's never been proven. Either way, the man on trial for conning everybody said he was the one who got conned. Ten weeks later, he was a Clipper.
 
-🎨 Fine headline · quote card "HIS SIDE (REPORTED)" · "NEVER PROVEN" stamp · receipt card "CLIPPERS · 2028 FIRST + PICKS + 4 VETS"
+🎨 Fine headline · quote card "HIS SIDE (REPORTED)" (source line: "Shams Charania, The Athletic, Aug. 2023") · "NEVER PROVEN" stamp · receipt card (stylized) "CLIPPERS · 2028 FIRST + PICKS + 4 VETS" · source line "via team release"
 
 Then came Cleveland, this February, for Darius Garland. One of Harden's first requests puzzled his new coach. On road game days with no shootaround, Harden wanted walk-throughs in hotel ballrooms, with a court taped on the carpet and players in slides. Kenny Atkinson was skeptical, went along with it, and later said it helped the team's communication.
 
-🎨 B-roll: tape on a hotel ballroom carpet, players in slides · receipt card "CLEVELAND · GARLAND + 2ND"
+🎨 B-roll: tape on a hotel ballroom carpet, players in slides · receipt card (stylized) "CLEVELAND · GARLAND + 2ND" · source line "via ESPN"
 
 The prosecution says four franchises paid for the Houston Harden and got somebody else. The defense says he showed each of them who he'd become, a playmaker who'd take less money and walk through coverages in a ballroom, and they paid for the highlight tape anyway. Both sides agree the tape gets tested in May.
 
@@ -225,7 +225,7 @@ Sustained. That win put them up three games to two, and they never won again. By
 
 It wasn't the first time a series went like that. In the 2015 West Finals, Harden scored forty-five to keep Houston alive in Game 4. The next game, he committed thirteen turnovers, a playoff record, and afterwards called it unacceptable. Then a rapper named Lil B went online and announced the turnovers were his BasedGod curse. A few days later, he offered to lift it.
 
-🎨 Turnover counter 1→13 · Lil B's real tweets: the curse, then the "lift the curse" offer
+🎨 Turnover counter 1→13 · Lil B's real tweets (screenshots, no recreations): the curse, then the "lift the curse" offer
 
 Then came 2018, Game 7 against Golden State. Houston missed twenty-seven threes in a row, and ten of them were Harden's.
 
@@ -258,7 +258,7 @@ Harden's old teammate Patrick Beverley said it on his podcast after the series.
 🎬 **CLIP 20** (5 s) · Patrick Beverley, Pat Bev Pod, May 2025:
 > "When you got a chance to close people out, you've got to do it." *(check by ear)*
 
-Then a Harden defender came in with a defense nobody expected. Asked whether Harden was the biggest choker in modern sports, Gilbert Arenas said no. Then he made the case with a number: fifty-five career playoff games with five or fewer made field goals, against nine for LeBron, eight for Curry and four for Durant.
+Then a Harden defender came in with a defense nobody expected. Asked whether Harden was the biggest choker in modern sports, Gilbert Arenas said no. Then he made the case with a number, by his count: fifty-five career playoff games with five or fewer made field goals, against nine for LeBron, eight for Curry and four for Durant.
 
 🎬 **CLIP 21** (6 s) · Gilbert Arenas, Gil's Arena, May 2025:
 > "No." … then the 55-games comparison *(one secondary source; check by ear)*
@@ -314,5 +314,40 @@ James Harden spent years figuring out exactly how much he could get away with on
 
 - **Length:** about 2,890 narration words ≈ 15:40 at 185 wpm, plus about 2:10 of clips and freeze-frames ≈ 17–18 min total. Easiest trims if needed: the Marcus Smart paragraph, and the "master baiter" clip (Arenas also appears in Charges 3 and 4).
 - **Clip rule (same as the Curry episode):** every clip must be the real moment its label names, quoted exactly as said. Anything that can't be confirmed word for word gets dropped or replaced with a quote card that credits the source.
-- **Unproven items stay labelled:** the fat-suit theory ("UNPROVEN"), Harden's account of Morey's trade promise ("HIS SIDE (REPORTED)", "NEVER PROVEN"), Arenas's $150M (his estimate).
+- **Unproven items stay labelled:** Harden's account of Morey's trade promise ("HIS SIDE (REPORTED)", "NEVER PROVEN"), Arenas's $150M (his estimate).
 - **Still open:** no verified broadcaster clip calling a Harden flop was found, so the cold open uses Harden's own "Are you calling me a flopper?" Stephen A. Smith's 2026 reaction, Jeff Teague and the deleted Brian Dameris segment are left out.
+
+## Description disclaimer (paste into the YouTube description)
+
+> This video is a dramatized mock trial for basketball commentary and entertainment. The "charges," "court," and "verdicts" are fictional. Words like "con," "fraud," and "deception" refer to basketball strategy and public perception, not criminal or financial wrongdoing. Quotes and footage are real and sourced; opinions are labelled as opinions.
+
+## Graphics rules (from the risk audit)
+
+- Tweets, headlines, reports: real screenshots only, never recreated. Quote cards carry a source line.
+- Receipt cards are stylized show graphics with a source line, so they can't be mistaken for real trade paperwork.
+- The out-of-shape segment uses only NBA.com's reporting and the Jan. 12, 2021 press conference. No fan "fat suit" posts and no claim about his intentions.
+- Harden's account of Morey's trade promise stays labelled "HIS SIDE (REPORTED)" / "NEVER PROVEN." No speculation about side deals.
+
+## Source log (every potentially damaging claim)
+
+| Claim in script | Source |
+|---|---|
+| 2013 flop warning, then $5,000 fine (first that season), said he'd appeal | [SI, warning](https://www.si.com/nba/2013/11/07/james-harden-flop-warning-video-rockets-blazers) · [SI, fine](https://www.si.com/si-wire/2013/11/11/james-harden-fined-flopping) |
+| Bickerstaff: Harden practiced foul-baiting in one-on-ones | [Yardbarker, May 2026](https://www.yardbarker.com/nba/articles/jb_bickerstaff_had_an_intriguing_comment_about_james_harden/s1_127_43851355) |
+| 26 fouled threes after 2025 All-Star break vs. no one above 11; 0.43 → 0.29 three-shot fouls in Game 7s; 22.4% 3P and 45 misses in Game 7s; Denver Game 7 possession | [Tom Haberstroh, May 5, 2025](https://www.tomthefinder.com/p/the-mystery-of-james-hardens-game) |
+| 2021 "non-basketball moves" change; interpretations, not rules; "for sure" + "call what they see"; Nash quote | [SI](https://www.si.com/nba/2021/10/25/james-harden-feels-like-poster-boy-nba-rule-change-fouls) · [theScore](https://www.thescore.com/nba/news/2205307/harden-feels-targeted-by-rule-change-i-just-ask-officials-to-call-what-they-see) · [SNY](https://www.sny.tv/articles/steve-nash-james-harden-poster-boy-rule-changes) · [CBS](https://www.cbssports.com/nba/news/how-the-nbas-newly-imposed-harden-rule-will-impact-james-harden-this-season) |
+| Rockets report (81 calls, 18.6 pts), draft memo never formally sent, NBA reply | [SI](https://www.si.com/nba/2019/04/29/rockets-warriors-2018-western-conference-finals-game-7-officiating-memo) · [ESPN](https://es.pn/2W9ikc0) |
+| Dec. 2018 Utah travel, Rubio foul and 3 FTs, refs' "We missed this one" | [theScore](https://www.thescore.com/nba/news/1680477) · [SI](https://www.si.com/nba/2018/12/18/james-harden-rockets-step-back-travel-andre-iguodala-tweet-officials) · [NBC](https://www.nbcsports.com/nba/news/nba-refs-admit-they-missed-james-hardens-shuffle-step-travel) |
+| Step-back ruled legal; D'Antoni and Harden quotes | [NBA.com](https://www.nba.com/news/harden-referee-roundtable-nba-all-star-2019) · [NBC](https://www.nbcsports.com/nba/news/mike-dantoni-on-james-harden-his-patented-move-is-not-a-travel) · [B/R](https://bleacherreport.com/articles/2855857-james-harden-rips-criticism-of-step-back-im-tired-of-hearing-thats-a-travel) |
+| Late to camp, NBA.com "appears to be out of shape"; "can't be fixed" | [NBA.com](https://www.nba.com/news/rockets-star-james-harden-arrives-in-houston-after-delay) · [theScore](https://www.thescore.com/nba/news/2090631/harden-rockets-are-something-that-i-dont-think-can-be-fixed) |
+| Trade packages (Nets, Sixers, Clippers, Cavs) | [Nets release](https://www.nba.com/nets/news/2021/01/14/brooklyn-nets-acquire-james-harden) · [ESPN/6abc](https://6abc.com/sports/espn-trade-deal-sends-ben-simmons-to-nets-james-harden-to-76ers/11551866/) · [CBS](https://www.cbssports.com/nba/news/james-harden-trade-clippers-land-76ers-star-and-pj-tucker-for-multiple-picks-swap-four-veterans) · [ESPN](https://www.espn.com/nba/story/_/id/47820850/clippers-deal-james-harden-cavs-land-darius-garland) |
+| Embiid quotes | [Yahoo](https://sports.yahoo.com/sixers-joel-embiid-says-houston-040651938.html?src=rss) · [Fadeaway World](https://fadeawayworld.net/nba-media/joel-embiid-quickly-changed-his-mind-about-james-harden-after-their-first-game-he-said-he-was-never-more-open-in-his-career-now-says-we-should-not-expect-the-same-james-harden-from-houston) |
+| 2022 pay cut quote | [NBC](https://www.nbcsports.com/nba/news/james-harden-i-told-76ers-sign-who-we-needed-to-sign-and-give-me-whatever-is-left-over) |
+| "Liar" remark, $100K fine (official wording), union challenge, Harden's account to investigators | [CBS](https://www.cbssports.com/nba/news/james-harden-fined-100k-by-nba-after-public-comments-about-76ers-trade-request-nbpa-to-challenge-ruling/) · [NBC](https://www.nbcsports.com/nba/news/report-harden-tells-nba-his-morey-liar-comment-about-trade-not-contract) |
+| 2015: 13 turnovers record, "unacceptable," Lil B curse | [SI](https://www.si.com/nba/2015/05/28/james-harden-turnovers-record-nba-playoffs) · [theScore](https://www.thescore.com/news/771363) |
+| 2023 Boston: 45, 42, 0 Q4 points in G5–7, 9 in G7 | [CBS](https://www.cbssports.com/nba/news/james-hardens-fourth-quarter-scoring-drought-vs-celtics-worse-than-ben-simmons-infamous-2021-performance) · [Yahoo](https://sports.yahoo.com/nba-playoffs-vintage-james-harden-scores-45-leads-76ers-to-game-1-stunner-over-celtics-without-joel-embiid-015157222.html) |
+| Stephen A. Smith beard line | [SI](https://www.si.com/extra-mustard/2023/05/15/stephen-a-smith-blasts-james-harden-awful-game-7-performance) · [Fadeaway World](https://fadeawayworld.net/stephen-a-smith-says-james-harden-should-shave-his-beard-to-hide-his-identity-after-an-embarrassing-performance-against-the-celtics) |
+| Game 7 losses with four teams (record) | [Fox Sports](https://www.foxsports.com/stories/nba/james-harden-game-7-loss-clippers-rockets-nets-76ers) |
+| Arenas: "No," 55-games stat (his count), $150M (his estimate), "master baiter" | [SI](https://www.si.com/nba/clippers/onsi/news/3x-nba-all-star-defends-james-harden-amid-massive-criticism-01jv0ga1s6jm) · [Fadeaway World](https://fadeawayworld.net/nba/cleveland-cavaliers/gilbert-arenas-claims-james-harden-left-at-least-150-million-on-the-table-to-win-championships) · [Sportskeeda](https://sportskeeda.com/basketball/news-he-s-master-baiter-ex-warriors-guard-accidentally-drops-slick-nsfw-praise-james-harden) |
+| 2026 Knicks sweep: 17.9% 3P, 17 TO, "I think I did pretty good"; Sharpe; Mitchell | [Yahoo](https://sports.yahoo.com/articles/james-harden-faces-backlash-comments-132731595.html) · [EssentiallySports](https://www.essentiallysports.com/nba-active-basketball-news-no-better-than-luka-doncic-lebron-james-close-friend-blasts-james-hardens-embarrassing-playoff-stats-after-cleveland-cavaliers-new-york-knicks/) · [B/R](https://bleacherreport.com/articles/25431114-donovan-mitchell-defends-james-hardens-nba-playoff-legacy-video-after-knicks-sweep) |
+| "Lost millions chasing a championship" / regret quote | [Dunkest](https://www.dunkest.com/en/nba/news/244783/harden-i-lost-millions-chasing-an-nba-championship/) (find original interview) |
