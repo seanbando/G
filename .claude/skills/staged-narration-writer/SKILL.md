@@ -37,6 +37,8 @@ If the user gives a title together with a detailed brief or voice notes, Stage 1
 
 ## Stage 1: orient and ask
 
+If the script is for Sheroski or any NBA video, read "Channel rule: Sheroski" near the end of this file before Stage 1. It overrides the default opening and adds a required check.
+
 The user may know little about the topic and owes you no research packet. This stage does the initial legwork and gives them enough to steer.
 
 If you have a search tool, verify key facts and look past surface summaries or Wikipedia recaps for concrete primary records: original interviews, filings, contemporary press, logs, transcripts, rulebooks, or data releases. When multiple articles repeat the same claim, trace it to the earliest named source so reposts are not mistaken for independent proof.
@@ -146,19 +148,61 @@ When one of these phrases wants to appear, that sentence carries zero new inform
 
 ### Audit & visual receipts
 
-Before outputting, run five checks against your draft:
+Before outputting, run five checks against your draft (six for Sheroski, see the channel rule below):
 1. **Transplant test:** Could the opening three sentences or closing three sentences fit another topic in this niche by swapping nouns? If yes, fail.
 2. **Swap test:** Could any two adjacent middle sections swap places without breaking cause-and-effect or a later reference? If yes, fail and name the join.
 3. **Coupling check:** Does every ~150-word stretch of narration anchor to a specific date, figure, named source, quote, or mechanism from the Fact Bank rather than floating in generalities? If not, fail.
 4. **AI-tell scan:** Scan every line against the disallowed patterns and zero-information filler rule. List any hit.
 5. **Planting & fact check:** For each second-half payoff, verify the earlier sentence that planted it, confirm zero concrete claims drifted outside the Fact Bank, and verify every `[INFERENCE]` sounds like an inference.
 
-**Fixing rule:** If all five pass, touch nothing. If any check fails, fix *only* the failing sentences (or insert the single missing plant sentence) in **one targeted pass**. Never re-polish passing paragraphs.
+**Fixing rule:** If every check passes, touch nothing. If any check fails, fix *only* the failing sentences (or insert the single missing plant sentence) in **one targeted pass**. Never re-polish passing paragraphs.
+
+## Channel rule: Sheroski (NBA videos)
+
+Applies whenever the script is for the Sheroski channel (NBA all-time lineups, players who changed the game, hypothetical teams). It overrides the default opening of every option in Stage 2 and every draft in Stage 3. **The Curry video ("The Man Who Made Basketball Unfair") is the channel's best performer and the bar to beat** (about 80% still watching at 0:30, 48% average viewed on a 20-minute video, 40,000 viewers (reported by the creator, 2026-12-28)). **Match:** its title promise, its hype-commentator, party-chat voice and its storytelling. The timings below come from the breakout NBA story videos studied in Dec 2026, which all name the player and say the title's promise in the first few seconds.
+
+- **First 5 seconds:** the main player's name and the title's claim, said over the play that proves it. No side characters, no screenshots, no context.
+- **By 0:10:** the claim restated as a concrete charge (a number, a rule change, a named witness saying it on tape).
+- **By 0:30:** two to four specific payoffs planted as facts the viewer has not been told the end of (for example: "he went 0 for 14 in a Finals Game 7, and a year later he was Finals MVP"). This is planting, not teasing: each one is a concrete fact from the Fact Bank, never "what happened next shocked everyone".
+- **Nothing slow before 0:30:** no stat tables, no backstory, no "to understand this we go back to 1986". Backstory starts only after the hook has paid its first fact.
+- **Every 30 to 60 seconds:** a turn the viewer did not see coming (a reversal, a new witness, a number that contradicts the last one).
+- **Stage 2:** every option, A to D, keeps this opening, and its "Opens on" line quotes the actual first sentence so the user can judge it before locking. Options may differ in where the timeline enters afterwards, never in delaying the premise. A side story such as a teammate's post or a witness may come back as evidence around minute 2.
+- **The title's own promise word** ("unfair", "broke", "dumbest", "illegal") is spoken in the first two sentences. A strong stat is not a substitute: the listener must hear what they clicked on before the numbers that prove it.
+- **Under about 45 seconds in total** (roughly 125 words at this channel's pace of 185 words per minute), then the logo and the title. The last line before the logo may ask the title's question once. This is the only exception to the ban on rhetorical questions.
+- **Vary the wording, not the timing.** The channel rotation check changes how the opening is said and what it shows. It never delays the claim.
+
+**Worked example ("Is Basketball About to Be Unfair Again?", Dec 2026).** The first draft opened on Wembanyama's playoff stats and did not say "unfair" until word 193, over a minute in. It passed the five normal checks and still failed the channel. The approved opening is about 115 words. Copy the order, never the wording:
+
+1. Claim: "Curry made basketball unfair once. Victor Wembanyama is about to do it again."
+2. Proof: sixteen threes and nineteen blocks in one series, which nobody in NBA history had done.
+3. Reversal: up twenty-nine in a Finals game, and they lost.
+4. Three planted facts, left unexplained: the Thunder's answer they couldn't keep on the floor, the coach who said his plan out loud and still won, fifty-eight seconds of rest.
+5. The title's question, then the logo and the title.
+
+**Hook test (sixth check, required for Sheroski, run before showing any draft).** Count the words; do not estimate.
+- The main player's name and the title's promise word are both spoken by word 30.
+- A concrete number, rule or witness lands by about word 45.
+- At least two unexplained payoffs are planted by about word 95 (0:30 at this pace), and each is paid off later in the script.
+- The logo comes by about word 125.
+
+If any line fails, rewrite only the opening, then count again. Never hand over a Sheroski script with a failed hook test. In the Audit block, write the result with the real numbers, for example: `Hook test: pass (name word 7, "unfair" word 4, first number word 21, 2 payoffs by word 95, logo after word 117)`.
+
+### Sheroski playbook (read before Stage 2 for any Sheroski long-form video)
+
+The Harden episode (Dec 2026) set the channel's working method: every narrator line is either proved by a real clip, witness, freeze-frame or graphic right after it, or it is cut. Read these files in `references/` and `examples/` next to this skill:
+
+- `references/sheroski-playbook.md`: the full workflow (research → title check → angle → Fact Bank + Clip Bank → structure → clip-slot script → balance pass → fact and logic audit → risk audit → save and push), and the core rules ("say it, then the clip proves it", the narrator never says a clip's words, one moment per paragraph, both sides in every chapter).
+- `references/sheroski-trial-format.md`: the courtroom series (Curry was episode 1, Harden episode 2): cold open, charges, "you make the call" exhibits, objections in one narrator's voice, witnesses, callbacks, verdict. Also how to reuse the same toolkit when a video is **not** a trial.
+- `references/sheroski-script-format.md`: the deliverable layout: narration paragraphs with inline 🎬 clip slots that quote exactly what each clip says, 🎨 visuals, ⏸️ freeze-frames, check-by-ear tags, clip table, graphics rules, description disclaimer and source log.
+- `references/sheroski-lessons.md`: retention data and every round of creator feedback from the Curry and Harden episodes, so the next video starts from where these ended.
+- `examples/sheroski-harden-con-artist.md`: the finished Harden script in that format.
+
+For Sheroski, those files override the Stage 3 "Script format" and "What the user receives" sections below: the script is delivered as a file in the clip-slot format (saved to `scripts/<slug>.md`, committed and pushed), with the Audit, clip table and source log inside it.
 
 ## What the user receives in Stage 3
 
 Output **only** these three cleanly separated blocks—no greeting, no preamble, and no closing offer to revise:
 
 1. **The clean spoken narration** (plain paragraphs, ready to read or record).
-2. **`---` followed by `Audit`** (under 150 words unless reporting fixes: locked option name, pass/fail on the 5 checks, exact sentences repaired if any, and any beat adjusted to protect a fact).
+2. **`---` followed by `Audit`** (under 150 words unless reporting fixes: locked option name, pass/fail on the 5 checks (plus the Hook test with its word counts for Sheroski), exact sentences repaired if any, and any beat adjusted to protect a fact).
 3. **`Visual Receipts`** (5 to 8 one-line bullets mapping key moments in the script to the specific Fact Bank documents, quotes, data points, or archival moments an editor should put on screen instead of generic stock or AI filler).
