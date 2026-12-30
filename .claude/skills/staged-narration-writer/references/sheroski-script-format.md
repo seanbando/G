@@ -30,7 +30,7 @@ Format:
 ```
 Then reporters put the question to Harden himself.
 
-🎬 **CLIP 6** (7 s) · Harden after the Hornets loss, Oct. 25, 2021, asked if he feels like the poster boy:
+🎬 **CLIP 6** (7 s) · Harden after the Hornets loss, Oct. 24, 2021, asked if he feels like the poster boy:
 > "For sure." … "I just ask officials to call what they see." *(check by ear; DON'T cut before the second line)*
 ```
 

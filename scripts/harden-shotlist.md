@@ -44,7 +44,7 @@ Every asset the Harden episode needs, in script order. Tick the box when you hav
 | ☐ | CLIP 4 | CLIP | Gilbert Arenas: "He's a master baiter." ⚠️ | Gil's Arena, the episode after Harden's 50 against the Pistons on Mar. 5, 2025 (so about Mar. 6–7, 2025) | 4 s |
 | ☐ | R-10 | SHOT | 2021 "non-basketball moves" or "Harden Rule" headline | CBS Sports, AP, Aug.–Oct. 2021 | — |
 | ☐ | CLIP 5 | CLIP | Steve Nash: "unfairly become the poster boy…" ⚠️ | Nets press conference, late Oct. 2021 | 5 s |
-| ☐ | CLIP 6 | CLIP | Harden: "For sure." … "I just ask officials to call what they see." ⚠️ **Don't cut before the second line** | Nets postgame after the Hornets loss, Oct. 25, 2021 | 7 s |
+| ☐ | CLIP 6 | CLIP | Harden: "For sure." … "I just ask officials to call what they see." ⚠️ **Don't cut before the second line** | Nets postgame after the Hornets loss, Oct. 24, 2021 | 7 s |
 | ☐ | CLIP 7 | GAME | Harden's sarcastic celebration of a foul call | Nets, 2021-22 season (game named in CBS's "sarcastically celebrates" article) | 3 s |
 | ☐ | R-11 | GFX | "OBJECTION" stamp, plus quote card: "changes to interpretations, not the rules" with source line "NBA head of referee development, 2021" | Make | — |
 | ☐ | R-12 | STILL | Daryl Morey, Rockets GM era | Getty or AP | The plant: "a general manager named Daryl Morey" |
@@ -62,8 +62,8 @@ Every asset the Harden episode needs, in script order. Tick the box when you hav
 | ☐ | D-4 | GFX | "THE CALL: FOUL ON RUBIO · 3 FTs" | Make | — |
 | ☐ | D-5 | SHOT | Andre Iguodala's tweet at the referees' account | X/Twitter, Dec. 2018 | Real screenshot |
 | ☐ | D-6 | SHOT | NBA referees' reply: "We missed this one - it is a traveling violation." | X/Twitter, Dec. 2018 | Real screenshot |
-| ☐ | D-7 | GAME | Curry called for traveling on his own step-back | Kings at Warriors, Jan. 5, 2019 | Before CLIP 8 |
-| ☐ | CLIP 8 | CLIP | Curry: he'd have gotten away with it "if I was somebody different" ⚠️ | Warriors postgame, Jan. 5, 2019 | 5 s · 🎨 "FORMER DEFENDANT" tag |
+| ☐ | D-7 | GAME | Curry called for traveling on his own step-back | Warriors at Kings (Sacramento), Jan. 5, 2019 — 127-123 win, Curry 42 | Before CLIP 8 |
+| ☐ | CLIP 8 | CLIP | Curry: he'd have gotten away with it "if I was somebody different" ⚠️ | Warriors postgame in Sacramento, Jan. 5, 2019 | 5 s · 🎨 "FORMER DEFENDANT" tag |
 | ☐ | D-8 | GAME | Eric Bledsoe guarding Harden from his left hip | Rockets at Bucks, Mar. 26, 2019, plus the other Bucks game that season | ⏸️ freeze and slow zoom · 🎨 "22-56", then "OBJECTION · 32.5 PPG" |
 | ☐ | D-9 | GAME | Smart slides for a charge, Harden stops, Smart crashes; then Harden's shimmy and brick | 76ers at Celtics, opening night, Oct. 18, 2022 | 🎨 "FLOP OFF" split screen, then "NOBODY WINS" |
 | ☐ | CLIP 9 | CLIP | Mike D'Antoni: "[The NBA] made a point to tell every head coach that it is not traveling… defined in the rulebook." ⚠️ | Rockets first day of camp, about Oct. 1, 2019 | 5 s |
