@@ -139,9 +139,9 @@ According to the prosecution, that's the player four franchises believed they we
 
 ## CHARGE 3 · THE FRANCHISES
 
-Four different franchises traded for James Harden, and apparently none of them read the scouting report. It starts with Harden trying to leave Houston. In December 2020 he reported late to training camp, and when he finally played, even NBA.com wrote that he appeared to be out of shape. What *is* on tape is January 12th, 2021, after a loss to the Lakers.
+Four different franchises traded for James Harden, and apparently none of them read the scouting report. It starts with Harden trying to leave Houston. In December 2020 he reported late to training camp, and his first game back was a preseason game against the Spurs on December 15th. What *is* on tape is January 12th, 2021, after a loss to the Lakers.
 
-🎨 NBA.com Dec. 2020 headline (real screenshot)
+🎨 Harden's Dec. 15, 2020 preseason return vs the Spurs (game footage)
 
 🎬 **CLIP 12** (8 s) · Harden, Jan. 12, 2021, then he walks out:
 > "I love this city; I literally have done everything that I can. I mean, this situation is crazy. It's something that I don't think can be fixed." *(check by ear)*

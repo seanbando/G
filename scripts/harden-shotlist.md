@@ -35,13 +35,13 @@ Every asset the Harden episode needs, in script order. Tick the box when you hav
 | ☐ | R-3 | GAME | Harden drawing fouls on threes, 2024-25 Clippers | Any post-All-Star 2025 Clippers game | Under "26 vs 11", and reused in Charge 4's callback |
 | ☐ | R-4 | GFX | "26 vs 11 (fouled threes after the 2025 All-Star break)", source line "Tom Haberstroh" | Make | — |
 | ☐ | R-5 | STILL | J.B. Bickerstaff as a Rockets assistant (2011–15), ideally next to Harden | Getty or AP archive | Before CLIP 2 |
-| ☐ | CLIP 2 | CLIP | Bickerstaff: "He would foul-bait me. He would practice those things…" ⚠️ | Pistons press conference during the Cavs series, about May 15–16, 2026 | 6 s |
+| ☐ | CLIP 2 | CLIP | Bickerstaff: "He would foul-bait me. He would practice those things…" ⚠️ | Pistons media availability, Friday, May 15, 2026 (reported May 16), during the Cavs series | 6 s |
 | ☐ | R-6 | GAME | The flop that drew the warning | Blazers at Rockets, Nov. 5, 2013, 3rd quarter, 6:28 | Under "flopping warning" |
 | ☐ | R-7 | GAME | The flop that drew the fine, with Blake Griffin guarding | Clippers vs Rockets, Nov. 2013 | — |
 | ☐ | R-8 | SHOT | "Harden fined $5,000 for flopping" headline | SI or NBA PR, Nov. 11, 2013 | 🎨 "FIRST FLOP FINE · 2013-14 · $5,000" |
 | ☐ | CLIP 3 | CLIP | Drew League fan: "You flopping out there, bro… James, he hit you?" ⚠️ | Viral fan video, Drew League, mid-Aug. 2016 | 5 s |
 | ☐ | R-9 | GAME | Harden walking over to the fan, then scoring at the Drew League | Same video or other Drew League footage from that day | ⏸️ freeze on him walking over |
-| ☐ | CLIP 4 | CLIP | Gilbert Arenas: "He's a master baiter." ⚠️ | Gil's Arena, episode after Harden's 50 against the Pistons (likely March 2025) | 4 s |
+| ☐ | CLIP 4 | CLIP | Gilbert Arenas: "He's a master baiter." ⚠️ | Gil's Arena, the episode after Harden's 50 against the Pistons on Mar. 5, 2025 (so about Mar. 6–7, 2025) | 4 s |
 | ☐ | R-10 | SHOT | 2021 "non-basketball moves" or "Harden Rule" headline | CBS Sports, AP, Aug.–Oct. 2021 | — |
 | ☐ | CLIP 5 | CLIP | Steve Nash: "unfairly become the poster boy…" ⚠️ | Nets press conference, late Oct. 2021 | 5 s |
 | ☐ | CLIP 6 | CLIP | Harden: "For sure." … "I just ask officials to call what they see." ⚠️ **Don't cut before the second line** | Nets postgame after the Hornets loss, Oct. 25, 2021 | 7 s |
@@ -75,8 +75,7 @@ Every asset the Harden episode needs, in script order. Tick the box when you hav
 
 | ✓ | ID | Type | What | Where to find it | Use |
 |---|---|---|---|---|---|
-| ☐ | F-1 | SHOT | NBA.com, Dec. 2020: Harden "appears to be out of shape" | NBA.com article around his Dec. 15, 2020 return | Real screenshot. **No fan "fat suit" posts.** |
-| ☐ | F-2 | GAME | Harden's preseason return | Spurs vs Rockets, Dec. 15, 2020 | — |
+| ☐ | F-2 | GAME | Harden's preseason return (he scored 12 in a 112-98 win) | Spurs at Rockets, Dec. 15, 2020 | No weight commentary and no fan posts |
 | ☐ | CLIP 12 | CLIP | Harden: "I love this city… this situation is crazy. It's something that I don't think can be fixed," then the walk-out ⚠️ | Rockets postgame after the Lakers loss, Jan. 12, 2021 | 8 s |
 | ☐ | F-3 | STILL | Harden, Durant and Irving together | Nets 2021 photo | — |
 | ☐ | F-4 | GFX | Receipt card "BROOKLYN · 3 FIRSTS + 4 SWAPS" (source line "via Nets team release") | Make, stylized | — |
@@ -86,11 +85,11 @@ Every asset the Harden episode needs, in script order. Tick the box when you hav
 | ☐ | F-8 | STILL | Harden's 2012 Rockets introduction, with Morey if possible | Oct. 2012 | — |
 | ☐ | F-9 | STILL | Harden with the Sixth Man of the Year trophy, and Olympic gold in London | 2012 | Quick flashes on "months after…" |
 | ☐ | F-10 | STILL | Morey introducing Harden in Philadelphia | Feb. 2022 | 🎨 "BOUGHT TWICE" stamp |
-| ☐ | CLIP 13 | CLIP | Embiid: "That was probably the most wide-open I've ever been in my career." ⚠️ | 76ers postgame after Harden's first game, late Feb. 2022 | 4 s |
+| ☐ | CLIP 13 | CLIP | Embiid: "That was probably the most wide-open I've ever been in my career." ⚠️ | 76ers postgame at Minnesota, Feb. 25, 2022 (Harden's debut, 133-102 win) ✅ wording confirmed in NBA.com's recap | 4 s |
 | ☐ | F-11 | GAME | Philly's elimination game | Heat at 76ers, Game 6, May 12, 2022 | — |
 | ☐ | CLIP 14 | CLIP | Embiid: "Everybody expected the Houston James Harden, but that's not who he is anymore. He's more of a playmaker." ⚠️ | 76ers postgame, May 12, 2022 | 6 s |
 | ☐ | F-12 | GFX | Receipt card "PHILADELPHIA · SIMMONS + 2 FIRSTS" (source line "via ESPN") | Make | — |
-| ☐ | CLIP 15 | CLIP | Harden: "Sign who we needed to sign and give me whatever is left over." | Original 2022 interview (find). **Quote card if there's no video.** | 5 s |
+| ☐ | CLIP 15 | CLIP | Harden: "Sign who we needed to sign and give me whatever is left over." | Yahoo Sports interview with Chris Haynes, July 2022 (also quoted by NBC Sports Philadelphia). **Quote card if there's no video.** | 5 s |
 | ☐ | F-13 | GFX | "10.7 APG · LEAGUE LEADER" | Make | — |
 | ☐ | CLIP 26 | CLIP | Gilbert Arenas: the "$150 million left on the table" estimate ⚠️ | Gil's Arena (find the episode) | 5 s, labelled as his estimate |
 | ☐ | CLIP 16 | CLIP | Harden: "Daryl Morey is a liar, and I will never be a part of an organization that he's a part of." (said twice) ⚠️ | Adidas event in China, Aug. 14, 2023 (The Athletic or Shams video) | 6 s |
@@ -108,7 +107,7 @@ Every asset the Harden episode needs, in script order. Tick the box when you hav
 | ☐ | CLIP 17 | GAME | The go-ahead three over Al Horford, real broadcast call | 76ers at Celtics, Game 1, May 1, 2023 | 5 s |
 | ☐ | CLIP 18 | GAME | The overtime winner, real broadcast call | Celtics at 76ers, Game 4, May 7, 2023 | 5 s |
 | ☐ | H-2 | GFX | Game 7 box score "9 PTS · 3-11"; Game 5 final "W BY 12"; "OBJECTION" then "SUSTAINED" | Make | — |
-| ☐ | CLIP 19 | CLIP | Stephen A. Smith: "James Harden was so awful, so bad, he should actually shave his beard so he can hide his identity." ⚠️ | ESPN, May 14–15, 2023 (SportsCenter or First Take; find which) | 5 s |
+| ☐ | CLIP 19 | CLIP | Stephen A. Smith: "James Harden was so awful, so bad, he should actually shave his beard so he can hide his identity." ⚠️ | ESPN SportsCenter, Sunday night, May 14, 2023 (per SI) | 5 s |
 | ☐ | H-3 | GAME | Harden's 45 to stay alive | Warriors at Rockets, 2015 West Finals Game 4, May 25, 2015 | — |
 | ☐ | H-4 | GAME | The 13-turnover game, as a montage | Rockets at Warriors, Game 5, May 27, 2015 | 🎨 turnover counter 1→13 |
 | ☐ | H-5 | SHOT | Lil B's BasedGod curse tweet, then his "lift the curse" offer | X/Twitter, May 2015 | Real screenshots only |
@@ -120,12 +119,12 @@ Every asset the Harden episode needs, in script order. Tick the box when you hav
 | ☐ | H-11 | GAME | A regular-season three-shot foul Harden drew (for contrast) | Same footage as R-3 | End of the film room |
 | ☐ | CLIP 20 | CLIP | Patrick Beverley: "When you got a chance to close people out, you've got to do it." ⚠️ | Pat Bev Pod, early May 2025 | 5 s |
 | ☐ | CLIP 21 | CLIP | Gilbert Arenas: "No." then the 55-games comparison ⚠️ | Gil's Arena, May 7, 2025, segment "Is James Harden The Biggest Choker In Sports?" (about 2:06:52 in the full episode) | 6 s · 🎨 "55 · 9 · 8 · 4" |
-| ☐ | CLIP 25 | CLIP | Harden: lost millions chasing a ring, regrets "giving up on being James Harden" ⚠️ | Original interview (find; reported by Dunkest) | 6 s |
+| ☐ | CLIP 25 | CLIP | Harden: lost millions chasing a ring, regrets "giving up on being James Harden" ⚠️ | Earn Your Leisure podcast (per Bolavip and Dunkest). The "lost millions" idea is confirmed; the exact phrase "giving up on being James Harden" is NOT confirmed, so use only what he actually says on the episode | 6 s |
 | ☐ | H-12 | GAME | Harden at the line, 11 of 13, in the Game 7 win | Raptors at Cavaliers, Game 7, May 3, 2026 | — |
 | ☐ | H-13 | GAME | Harden's 30 in the overtime Game 5 win | Pistons vs Cavaliers, Game 5, mid-May 2026 | — |
 | ☐ | H-14 | GAME | Cleveland celebrating the Game 7 win in Detroit | Cavaliers at Pistons, May 17, 2026 | 🎨 "2 GAME 7 WINS" |
 | ☐ | H-15 | GAME | The Knicks sweep: Harden misses and turnovers | 2026 East Finals, Games 1–4 | 🎨 "17.9% 3P · 17 TO" |
-| ☐ | CLIP 22 | CLIP | Shannon Sharpe on Nightcap: Harden's defense "atrocious," more turnovers than baskets ⚠️ | Nightcap episode after the 2026 East Finals Game 1 (confirm the year) | 6 s |
+| ☐ | CLIP 22 | CLIP | Shannon Sharpe on Nightcap: Harden's defense "atrocious," more turnovers than baskets ⚠️ | Nightcap, hour 1, "Unc & Ise Joe call James Harden trash after Cavs fumble a 22-point lead to Knicks" (2026: Cleveland only met the Knicks in the 2026 East Finals) | 6 s |
 | ☐ | CLIP 23 | CLIP | Harden: "I think I did pretty good." | Cavs postgame after Game 4 of the Knicks sweep, May 2026 | 3 s |
 | ☐ | CLIP 24 | CLIP | Donovan Mitchell: "I think we ignore leadership by him." ⚠️ | Cavs media, the week after the sweep, May 2026 | 5 s |
 
@@ -158,11 +157,9 @@ Every asset the Harden episode needs, in script order. Tick the box when you hav
 
 - **Exact words, checked by ear:** every quote marked ⚠️.
 - **Clips that need their source located:**
-  - CLIP 4 (Arenas, episode date)
-  - CLIP 15 (Harden's pay-cut interview)
-  - CLIP 25 (Harden's regret interview)
+  - CLIP 4 (Arenas, the Mar. 2025 episode)
+  - CLIP 15 (Yahoo/Chris Haynes video, if it exists)
+  - CLIP 25 (the Earn Your Leisure episode; confirm his exact words)
   - CLIP 26 (Arenas, $150M episode)
-  - CLIP 19 (which ESPN show)
-  - CLIP 22 (2025 or 2026 episode)
 - **The ballroom photo (F-17).**
 - **If something can't be found:** replace it with a quote card that credits the source, or cut the line.

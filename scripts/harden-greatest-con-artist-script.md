@@ -139,9 +139,9 @@ According to the prosecution, that's the player four franchises believed they we
 
 ## CHARGE 3 · THE FRANCHISES
 
-Four different franchises traded for James Harden, and apparently none of them read the scouting report. It starts with Harden trying to leave Houston. In December 2020 he reported late to training camp, and when he finally played, even NBA.com wrote that he appeared to be out of shape. What *is* on tape is January 12th, 2021, after a loss to the Lakers.
+Four different franchises traded for James Harden, and apparently none of them read the scouting report. It starts with Harden trying to leave Houston. In December 2020 he reported late to training camp, and his first game back was a preseason game against the Spurs on December 15th. What *is* on tape is January 12th, 2021, after a loss to the Lakers.
 
-🎨 NBA.com Dec. 2020 headline (real screenshot)
+🎨 Harden's Dec. 15, 2020 preseason return vs the Spurs (game footage)
 
 🎬 **CLIP 12** (8 s) · Harden, Jan. 12, 2021, then he walks out:
 > "I love this city; I literally have done everything that I can. I mean, this situation is crazy. It's something that I don't think can be fixed." *(check by ear)*
@@ -325,7 +325,7 @@ James Harden spent years figuring out exactly how much he could get away with on
 
 - Tweets, headlines, reports: real screenshots only, never recreated. Quote cards carry a source line.
 - Receipt cards are stylized show graphics with a source line, so they can't be mistaken for real trade paperwork.
-- The out-of-shape segment uses only NBA.com's reporting and the Jan. 12, 2021 press conference. No fan "fat suit" posts and no claim about his intentions.
+- The Houston-exit segment uses only the late arrival, the Dec. 15, 2020 game and the Jan. 12, 2021 press conference. No weight claims, no fan "fat suit" posts, no claim about his intentions.
 - Harden's account of Morey's trade promise stays labelled "HIS SIDE (REPORTED)" / "NEVER PROVEN." No speculation about side deals.
 
 ## Source log (every potentially damaging claim)
@@ -339,7 +339,7 @@ James Harden spent years figuring out exactly how much he could get away with on
 | Rockets report (81 calls, 18.6 pts), draft memo never formally sent, NBA reply | [SI](https://www.si.com/nba/2019/04/29/rockets-warriors-2018-western-conference-finals-game-7-officiating-memo) · [ESPN](https://es.pn/2W9ikc0) |
 | Dec. 2018 Utah travel, Rubio foul and 3 FTs, refs' "We missed this one" | [theScore](https://www.thescore.com/nba/news/1680477) · [SI](https://www.si.com/nba/2018/12/18/james-harden-rockets-step-back-travel-andre-iguodala-tweet-officials) · [NBC](https://www.nbcsports.com/nba/news/nba-refs-admit-they-missed-james-hardens-shuffle-step-travel) |
 | Step-back ruled legal; D'Antoni and Harden quotes | [NBA.com](https://www.nba.com/news/harden-referee-roundtable-nba-all-star-2019) · [NBC](https://www.nbcsports.com/nba/news/mike-dantoni-on-james-harden-his-patented-move-is-not-a-travel) · [B/R](https://bleacherreport.com/articles/2855857-james-harden-rips-criticism-of-step-back-im-tired-of-hearing-thats-a-travel) |
-| Late to camp, NBA.com "appears to be out of shape"; "can't be fixed" | [NBA.com](https://www.nba.com/news/rockets-star-james-harden-arrives-in-houston-after-delay) · [theScore](https://www.thescore.com/nba/news/2090631/harden-rockets-are-something-that-i-dont-think-can-be-fixed) |
+| Late to camp; Dec. 15, 2020 preseason return; "can't be fixed" | [NBA.com](https://www.nba.com/news/rockets-star-james-harden-arrives-in-houston-after-delay) · [theScore](https://www.thescore.com/nba/news/2090631/harden-rockets-are-something-that-i-dont-think-can-be-fixed) |
 | Trade packages (Nets, Sixers, Clippers, Cavs) | [Nets release](https://www.nba.com/nets/news/2021/01/14/brooklyn-nets-acquire-james-harden) · [ESPN/6abc](https://6abc.com/sports/espn-trade-deal-sends-ben-simmons-to-nets-james-harden-to-76ers/11551866/) · [CBS](https://www.cbssports.com/nba/news/james-harden-trade-clippers-land-76ers-star-and-pj-tucker-for-multiple-picks-swap-four-veterans) · [ESPN](https://www.espn.com/nba/story/_/id/47820850/clippers-deal-james-harden-cavs-land-darius-garland) |
 | Embiid quotes | [Yahoo](https://sports.yahoo.com/sixers-joel-embiid-says-houston-040651938.html?src=rss) · [Fadeaway World](https://fadeawayworld.net/nba-media/joel-embiid-quickly-changed-his-mind-about-james-harden-after-their-first-game-he-said-he-was-never-more-open-in-his-career-now-says-we-should-not-expect-the-same-james-harden-from-houston) |
 | 2022 pay cut quote | [NBC](https://www.nbcsports.com/nba/news/james-harden-i-told-76ers-sign-who-we-needed-to-sign-and-give-me-whatever-is-left-over) |
