@@ -99,7 +99,7 @@ The officials didn't call a travel. They called a foul on Ricky Rubio, and Harde
 
 A few weeks later, a surprise witness took the stand. In January 2019, Steph Curry, our last defendant, got whistled for traveling on his own step-back against Sacramento, and after the game he had a theory about why.
 
-🎬 **CLIP 8** (5 s) · Steph Curry postgame, Jan. 5, 2019:
+🎬 **CLIP 8** (5 s) · Steph Curry postgame in Sacramento, Jan. 5, 2019:
 > He'd have gotten away with it "if I was somebody different." *(exact wording by ear)*
 
 🎨 "FORMER DEFENDANT" tag on Curry
