@@ -179,90 +179,90 @@ SH=[ # ---------------- cold open
  (549.22,'c16e',2.0,{}),                                 # the man on trial for conning everybody said he got conned
  (554.12,'r03',260.0,{}),                                # ten weeks later he was a Clipper
  (556.32,'black',0,{'img':'f18'}),                       # then came Cleveland, this February, for Darius Garland
- (576.92,'d1',98.0,{}),                                  # the prosecution: paid for the Houston Harden
- (582.42,'r03',184.6,{}),                                # the defense (Harden takes it end to end, Clippers 2025; was a dunk by someone else): a playmaker who'd take less money
- (589.57,'d1',260.0,{}),                                 # and they paid for the highlight tape anyway
- (591.87,'h07',100.0,{}),                                # the tape gets tested in May
+ (576.83,'d1',98.0,{}),                                  # the prosecution: paid for the Houston Harden
+ (582.24,'r03',184.6,{}),                                # the defense (Harden takes it end to end, Clippers 2025; was a dunk by someone else): a playmaker who'd take less money
+ (587.96,'d1',260.0,{}),                                 # and they paid for the highlight tape anyway
+ (589.86,'h07',100.0,{}),                                # the tape gets tested in May
  # ---------------- Charge 4 · himself
- (595.02,'h13',104.0,{}),                                # the victim might be Harden himself
- (600.17,'h01a',169.0,{'r':.45,'z':1.3,'x':.5,'y':.15}),                        # three games (Harden close-up, Game 5 in Boston), three fourth quarters, zero points
- (604.17,'h01a',170.75,{'freeze':1,'z':1.3,'x':.4,'y':.15}),  # Boston 2023: held on him while the fourth-quarter board builds, games 5, 6 and 7
- (608.17,'h01c',534.45,{'r':.55,'z':1.2,'x':0,'y':.3}),                       # 32 minutes without a point: Harden on the bench, Game 7, 2:36 left (was Jaylen Brown)
- (612.65,'c17',400.0,{}),                                # OBJECTION. Game 1, Embiid out, Harden dropped 45 in Boston
- (620.37,'c18',0.0,{}),                                  # Game 4, back in Philly
- (624.85,'h01c',300.0,{}),                               # Game 7: 9 on 3 of 11
- (628.72,'h01c',420.0,{}),                               # a 24-point loss
- (632.02,'h01a',551.8,{}),                               # OBJECTION. Game 5, Philly won by 12 in Boston. Sustained.
- (638.62,'h01b',400.0,{}),                               # up three games to two, and they never won again
- (642.92,'c19',180.0,{}),                                # by Sunday night, Stephen A. had a suggestion
- (646.62,'h03',60.0,{}),                                 # the 2015 West Finals: 45 to keep Houston alive
- (651.25,'h03',118.0,{}),
- (654.82,'h04',36.0,{}),                                 # 13 turnovers, a playoff record
- (658.93,'h04',80.0,{}),                                 # afterwards called it unacceptable
- (661.07,'black',0,{'img':'h5b'}),                       # Lil B: the turnovers were his curse
- (666.30,'black',0,{'img':'h5c'}),                       # he offered to lift it
- (668.61,'h06',12.0,{}),                                 # 2018, Game 7 against Golden State
- (672.01,'h06',40.0,{}),                                 # 27 threes in a row
- (677.01,'h06',34.0,{}),                                 # OBJECTION. 32 that night, Chris Paul out hurt
- (681.51,'h07',100.0,{}),                                # 2025: 7 points in a Game 7 in Denver
- (685.71,'h07',300.0,{}),
- (688.71,'black',0,{'img':'t1'}),                        # the first player to lose a Game 7 with four teams (StatMuse)
- (693.71,'black',0,{'img':'h8'}),                        # the defense calls a reporter: Haberstroh
- (699.71,'h07',150.0,{}),                                # every player since 1983-84 with five Game 7s
- (707.51,'h07',400.0,{}),                                # 1st in steals, 4th in assists, Duncan in blocks
- (716.11,'h07',500.0,{}),                                # scoring down about 8 percent
- (723.81,'r01',177.134,{'freeze':1,'snap':1,'z':1.45,'x':0,'y':1,'pop':[(560,60,1240,1080)]}), # back to charge one: the Hezonja contact, frozen again
- (729.31,'h07',600.0,{}),                                # .433 a game, .29 in Game 7s
- (739.21,'h07',620.0,{}),                                # OBJECTION. Do the math
- (752.99,'h10',2170.0,{}),                               # stop counting whistles and watch one possession
- (756.35,'h10',2176.0,{'r':.68}),                        # Denver, Game 7, 2025: the whole possession runs, matched to the words (Westbrook on the hip, the shot, no whistle, the run-out)
- (781.10,'h10',2186.0,{'freeze':1}),                     # Harden never got back to box him out
- (785.83,'h10',2245.0,{}),                               # a one-possession game turned into a bigger one
- (794.95,'c21',0.0,{}),                                  # a defense nobody expected: Arenas
- (806.46,'c21',20.0,{}),                                 # 55 games, against 9, 8 and 4
- (815.46,'c25',3050.0,{}),                               # Harden has testified on this himself
- (827.26,'co1',30.0,{}),                                 # hunting the call that worked in January
- (832.16,'h07',604.0,{}),                                # and trusting it to show up in May
- (835.36,'h12b',224.0,{'z':1.3,'x':.4,'y':.45}),                                # 2026 punched a hole in the theory
- (838.76,'h12b',30.5,{'z':1.3,'x':.4,'y':.45}),                               # Game 7 against Toronto (was Jaylon Tyson's interview)
- (842.16,'h12b',38.5,{'z':1.3,'x':.4,'y':.45}),                       # Harden went 11 for 13: Harden close up beside Scottie Barnes, same game
- (844.76,'h12',944.0,{}),                                # Cleveland won (the broadcast's own final, both logos)
- (847.16,'h12b',227.5,{'z':1.3,'x':.4,'y':.45,'r':.66}),
- (852.96,'h13',20.0,{}),                                 # 30 in an overtime Game 5 against the Pistons
- (855.76,'h13',102.0,{}),                                # (his real stat line on the broadcast)
- (858.16,'h14',816.0,{}),                                # Game 7 in Detroit by 31
- (861.66,'h14',895.0,{}),                                # two Game 7 wins in two weeks (the broadcast's own graphic)
- (864.26,'h15',331.0,{}),                                # then the Knicks swept them
- (866.76,'h15',66.0,{}),                                 # 17.9 percent from three, 17 turnovers
- (871.46,'c22',300.0,{}),                                # Nightcap had already seen enough
- (874.76,'c23',190.0,{}),                                # after Game 4, Harden graded himself
- (877.46,'c24e',10.0,{}),                                # his co-star took his side
+ (593.11,'h13',104.0,{}),                                # the victim might be Harden himself
+ (598.26,'h01a',169.0,{'r':.45,'z':1.3,'x':.5,'y':.15}),                        # three games (Harden close-up, Game 5 in Boston), three fourth quarters, zero points
+ (602.26,'h01a',170.75,{'freeze':1,'z':1.3,'x':.4,'y':.15}),  # Boston 2023: held on him while the fourth-quarter board builds, games 5, 6 and 7
+ (606.26,'h01c',534.45,{'r':.55,'z':1.2,'x':0,'y':.3}),                       # 32 minutes without a point: Harden on the bench, Game 7, 2:36 left (was Jaylen Brown)
+ (610.74,'c17',400.0,{}),                                # OBJECTION. Game 1, Embiid out, Harden dropped 45 in Boston
+ (618.46,'c18',0.0,{}),                                  # Game 4, back in Philly
+ (622.94,'h01c',300.0,{}),                               # Game 7: 9 on 3 of 11
+ (626.81,'h01c',420.0,{}),                               # a 24-point loss
+ (630.11,'h01a',551.8,{}),                               # OBJECTION. Game 5, Philly won by 12 in Boston. Sustained.
+ (636.71,'h01b',400.0,{}),                               # up three games to two, and they never won again
+ (641.01,'c19',180.0,{}),                                # by Sunday night, Stephen A. had a suggestion
+ (644.71,'h03',60.0,{}),                                 # the 2015 West Finals: 45 to keep Houston alive
+ (649.34,'h03',118.0,{}),
+ (652.91,'h04',36.0,{}),                                 # 13 turnovers, a playoff record
+ (657.02,'h04',80.0,{}),                                 # afterwards called it unacceptable
+ (659.16,'black',0,{'img':'h5b'}),                       # Lil B: the turnovers were his curse
+ (664.39,'black',0,{'img':'h5c'}),                       # he offered to lift it
+ (666.70,'h06',12.0,{}),                                 # 2018, Game 7 against Golden State
+ (670.10,'h06',40.0,{}),                                 # 27 threes in a row
+ (675.10,'h06',34.0,{}),                                 # OBJECTION. 32 that night, Chris Paul out hurt
+ (679.60,'h07',100.0,{}),                                # 2025: 7 points in a Game 7 in Denver
+ (683.80,'h07',300.0,{}),
+ (686.80,'black',0,{'img':'t1'}),                        # the first player to lose a Game 7 with four teams (StatMuse)
+ (691.80,'black',0,{'img':'h8'}),                        # the defense calls a reporter: Haberstroh
+ (697.80,'h07',150.0,{}),                                # every player since 1983-84 with five Game 7s
+ (705.60,'h07',400.0,{}),                                # 1st in steals, 4th in assists, Duncan in blocks
+ (714.20,'h07',500.0,{}),                                # scoring down about 8 percent
+ (721.90,'r01',177.134,{'freeze':1,'snap':1,'z':1.45,'x':0,'y':1,'pop':[(560,60,1240,1080)]}), # back to charge one: the Hezonja contact, frozen again
+ (727.40,'h07',600.0,{}),                                # .433 a game, .29 in Game 7s
+ (737.30,'h07',620.0,{}),                                # OBJECTION. Do the math
+ (750.16,'h10',2170.0,{}),                               # stop counting whistles and watch one possession
+ (753.52,'h10',2176.0,{'r':.68}),                        # Denver, Game 7, 2025: the whole possession runs, matched to the words (Westbrook on the hip, the shot, no whistle, the run-out)
+ (778.27,'h10',2186.0,{'freeze':1}),                     # Harden never got back to box him out
+ (783.00,'h10',2245.0,{}),                               # a one-possession game turned into a bigger one
+ (792.12,'c21',0.0,{}),                                  # a defense nobody expected: Arenas
+ (803.63,'c21',20.0,{}),                                 # 55 games, against 9, 8 and 4
+ (812.63,'c25',3050.0,{}),                               # Harden has testified on this himself
+ (824.43,'co1',30.0,{}),                                 # hunting the call that worked in January
+ (829.33,'h07',604.0,{}),                                # and trusting it to show up in May
+ (832.53,'h12b',224.0,{'z':1.3,'x':.4,'y':.45}),                                # 2026 punched a hole in the theory
+ (835.93,'h12b',30.5,{'z':1.3,'x':.4,'y':.45}),                               # Game 7 against Toronto (was Jaylon Tyson's interview)
+ (839.33,'h12b',38.5,{'z':1.3,'x':.4,'y':.45}),                       # Harden went 11 for 13: Harden close up beside Scottie Barnes, same game
+ (841.93,'h12',944.0,{}),                                # Cleveland won (the broadcast's own final, both logos)
+ (844.33,'h12b',227.5,{'z':1.3,'x':.4,'y':.45,'r':.66}),
+ (850.13,'h13',20.0,{}),                                 # 30 in an overtime Game 5 against the Pistons
+ (852.93,'h13',102.0,{}),                                # (his real stat line on the broadcast)
+ (855.33,'h14',816.0,{}),                                # Game 7 in Detroit by 31
+ (858.83,'h14',895.0,{}),                                # two Game 7 wins in two weeks (the broadcast's own graphic)
+ (861.43,'h15',331.0,{}),                                # then the Knicks swept them
+ (863.93,'h15',66.0,{}),                                 # 17.9 percent from three, 17 turnovers
+ (868.63,'c22',300.0,{}),                                # Nightcap had already seen enough
+ (871.93,'c23',190.0,{}),                                # after Game 4, Harden graded himself
+ (874.63,'c24e',10.0,{}),                                # his co-star took his side
  # ---------------- closing argument and verdict (VO 880.3 to the end)
- (880.30,'v01',14.5,{}),                                   # the defense gets the last word: Harden walking up to the MVP stage (black and white, film.js)
- (884.30,'d10b',97.0,{'flash':1}),                         # colour back, the resume runs fast: 11 All-Star teams
- (887.05,'v01',66.5,{'flash':1}),                          # an MVP: the trophy in his hands
- (888.35,'r01b',2905.0,{'flash':1}),                       # three scoring titles
- (889.55,'d09',404.0,{'flash':1}),                         # two assists titles
- (891.15,'v02',812.5,{'flash':1}),                         # the 75th anniversary team: his own walk-out, the ceremony's caption
- (894.30,'v03',7.0,{}),                                    # passing Shaq for ninth: the three, then the broadcast's own caption
- (899.95,'v03',32.0,{}),                                   # second all-time in made threes
- (902.40,'cur',9.0,{'flash':1}),                           # behind only our last defendant: the Curry episode's ON TRIAL
- (904.05,'v04',149.0,{}),                                  # Christmas Eve 2026, Cleveland at Washington
- (906.10,'v04',151.2,{}),                                  # top ten in points and assists, the other one is LeBron
- (913.00,'r01',177.134,{'freeze':1,'z':1.45,'x':0,'y':1,'pop':[(560,60,1240,1080)]}),   # Here's our verdict. On the referees (the Hezonja print again)
- (919.10,'d8b',36.78,{'z':1.15,'x':1,'y':0,'freeze':1,'pop':[(440,240,1380,1080)]}),  # on the defenders
- (926.50,'p12a',30.0,{}),                                  # on the franchises
- (931.80,'h13',104.0,{}),                                  # on conning himself
- (938.65,'v01',140.0,{'r':.4}),                           # James Harden spent years figuring out... (the quiet close-up, MVP night)
- (945.00,'d8b',36.0,{}),                                   # he fooled defenders
- (946.30,'d03',14.53,{'r':.4}),                            # he fooled officials, at least once on the record
- (949.05,'c7',0.0,{}),                                     # the league rethinking how it calls the game
- (951.75,'r15b',58.0,{}),                                  # his own front office arguing he was the one being robbed
- (955.05,'h10',2184.3,{'r':.5}),                           # the same tricks would be there when he needed them most: no whistle in Denver
- (961.25,'h01c',535.0,{'r':.3}),                           # his biggest victim might be James Harden: the bench, Game 7 in Boston, slowed
- (968.40,'d1',55.86,{}),                                   # or he understood basketball better than everyone who tried to stop him
- (971.90,'r01',188.686,{'r':.6}),                          # the rest of us got conned into calling it a trick
- (975.55,'v03',11.0,{'r':.5}),                             # You're the jury. Your verdict goes in the comments.
+ (877.47,'v01',14.5,{}),                                   # the defense gets the last word: Harden walking up to the MVP stage (black and white, film.js)
+ (881.47,'d10b',97.0,{'flash':1}),                         # colour back, the resume runs fast: 11 All-Star teams
+ (884.22,'v01',66.5,{'flash':1}),                          # an MVP: the trophy in his hands
+ (885.52,'r01b',2905.0,{'flash':1}),                       # three scoring titles
+ (886.72,'d09',404.0,{'flash':1}),                         # two assists titles
+ (888.32,'v02',812.5,{'flash':1}),                         # the 75th anniversary team: his own walk-out, the ceremony's caption
+ (891.47,'v03',7.0,{}),                                    # passing Shaq for ninth: the three, then the broadcast's own caption
+ (897.12,'v03',32.0,{}),                                   # second all-time in made threes
+ (899.57,'cur',9.0,{'flash':1}),                           # behind only our last defendant: the Curry episode's ON TRIAL
+ (901.22,'v04',149.0,{}),                                  # Christmas Eve 2026, Cleveland at Washington
+ (903.27,'v04',151.2,{}),                                  # top ten in points and assists, the other one is LeBron
+ (910.17,'r01',177.134,{'freeze':1,'z':1.45,'x':0,'y':1,'pop':[(560,60,1240,1080)]}),   # Here's our verdict. On the referees (the Hezonja print again)
+ (916.27,'d8b',36.78,{'z':1.15,'x':1,'y':0,'freeze':1,'pop':[(440,240,1380,1080)]}),  # on the defenders
+ (923.67,'p12a',30.0,{}),                                  # on the franchises
+ (928.97,'h13',104.0,{}),                                  # on conning himself
+ (935.82,'v01',140.0,{'r':.4}),                           # James Harden spent years figuring out... (the quiet close-up, MVP night)
+ (942.17,'d8b',36.0,{}),                                   # he fooled defenders
+ (943.47,'d03',14.53,{'r':.4}),                            # he fooled officials, at least once on the record
+ (946.22,'c7',0.0,{}),                                     # the league rethinking how it calls the game
+ (948.92,'r15b',58.0,{}),                                  # his own front office arguing he was the one being robbed
+ (952.22,'h10',2184.3,{'r':.5}),                           # the same tricks would be there when he needed them most: no whistle in Denver
+ (958.42,'h01c',535.0,{'r':.3}),                           # his biggest victim might be James Harden: the bench, Game 7 in Boston, slowed
+ (965.57,'d1',55.86,{}),                                   # or he understood basketball better than everyone who tried to stop him
+ (969.07,'r01',188.686,{'r':.6}),                          # the rest of us got conned into calling it a trick
+ (972.72,'v03',11.0,{'r':.5}),                             # You're the jury. Your verdict goes in the comments.
  (VO_END,'black',0,{'end':1})]
 assert all(a[0]<=b[0] for a,b in zip(SH,SH[1:]))
 SEG=R+'/render/segs'; fr=lambda t:round(t*30)

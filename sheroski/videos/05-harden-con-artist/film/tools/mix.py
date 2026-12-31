@@ -32,7 +32,7 @@ for a,i,k,ss,d,o,s in plan.INS+[(plan.VO_END,'_',None,0,0,{},{})]:
     if not s.get('crowd'): hush(t,d)
 # music: a different cue for every section's energy (sb, 2026-12-31), ElevenLabs (tools/make_music_el.py, cue sheet music-cues.md).
 # Each cue is levelled 19 dB under the voice, starts on its section, crossfades 1.2 s into the next; out under clips and holds (env); rings out over the end card.
-CUE=[('M1',0.0),('M2',35.30),('M3',104.20),('M4',175.10),('M5',213.50),('M6',291.90),('M7a',389.38),('M7b',447.50),('M8',595.0),('M9',693.25),('M10',815.15),('M11',880.30),('M12',913.0),('M13',938.65)]
+CUE=[('M1',0.0),('M2',35.30),('M3',104.20),('M4',175.10),('M5',213.50),('M6',291.90),('M7a',389.38),('M7b',447.50),('M8',593.09),('M9',691.34),('M10',812.32),('M11',877.47),('M12',910.17),('M13',935.82)]
 bed=np.zeros_like(out); XF=1.2
 for k,(name,v) in enumerate(CUE):
     a=plan.film(0.01) if v==0 else plan.ins_start(v); b=(plan.ins_start(CUE[k+1][1]) if k+1<len(CUE) else plan.DUR)+XF
@@ -43,7 +43,7 @@ for k,(name,v) in enumerate(CUE):
     i0=int(a*SR); bed[i0:i0+len(seg)]+=seg[:len(bed)-i0]
 e=int(plan.ins_start(plan.VO_END)*SR); env[e:]=np.linspace(1,2.5,len(env)-e); bed[:int(.05*SR)]*=0
 # creative pass: the music cuts out dead for punchlines and reveals, then comes back
-for v0,v1 in [(62.40,63.10),(90.34,91.30),(339.90,342.60),(400.30,401.50),(481.60,482.70),(549.00,549.60),(772.30,773.96),(794.60,795.60)]:
+for v0,v1 in [(62.40,63.10),(90.34,91.30),(339.90,342.60),(400.30,401.50),(481.60,482.70),(549.00,549.60),(769.47,771.13),(791.77,792.77)]:
     hush(plan.film(v0),plan.film(v1)-plan.film(v0),.08)
 out+=bed*env[:,None]
 # effects (real recordings already in the kit): logo hit, the camera shutter on the exact frame of each snap (sb's keeper), hit on OBJECTION
@@ -53,16 +53,16 @@ for f,at,v,d in [(X+'hit',plan.ins_start(35.37),-9,0),(X+'shutter',plan.film(55.
                  (P+'clock',plan.ins_start(252.42),-13,2.1),  # the 2 s to decide after "Is this legal?"
                  (P+'whistle',plan.film(285.74),-16,0),       # Curry "got whistled for traveling"
                  (P+'gavel',plan.film(313.87),-10,0),         # OBJECTION (Charge 2)
-                 (P+'gavel',plan.film(612.62),-10,0),(P+'gavel',plan.film(632.02),-11,0),(P+'gavel',plan.film(637.62),-12,0),(P+'gavel',plan.film(677.01),-11,0),(P+'gavel',plan.film(739.21),-11,0),   # Charge 4 objections, "Sustained."
-                 (X+'shutter',plan.film(723.81),-9,0),(P+'gavel',plan.film(913.55),-9,0),(P+'gavel',plan.film(976.00),-8,0),
+                 (P+'gavel',plan.film(610.71),-10,0),(P+'gavel',plan.film(630.11),-11,0),(P+'gavel',plan.film(635.71),-12,0),(P+'gavel',plan.film(675.10),-11,0),(P+'gavel',plan.film(737.30),-11,0),   # Charge 4 objections, "Sustained."
+                 (X+'shutter',plan.film(721.90),-9,0),(P+'gavel',plan.film(910.72),-9,0),(P+'gavel',plan.film(973.17),-8,0),
                  (X+'whoosh',plan.film(35.87),-22,0),(X+'stamp',plan.film(35.87)+.42,-17,.5),
                  (X+'whoosh',plan.film(213.69),-22,0),(X+'stamp',plan.film(213.69)+.42,-17,.5),
                  (X+'whoosh',plan.film(394.68),-22,0),(X+'stamp',plan.film(394.68)+.42,-17,.5),
-                 (X+'whoosh',plan.film(595.02),-22,0),(X+'stamp',plan.film(595.02)+.42,-17,.5),
-                 (X+'stamp',plan.film(915.9),-13,.6),
-                 (X+'stamp',plan.film(920.5),-13,.6),
-                 (X+'stamp',plan.film(928.1),-13,.6),
-                 (X+'stamp',plan.film(933.4),-13,.6),
+                 (X+'whoosh',plan.film(593.11),-22,0),(X+'stamp',plan.film(593.11)+.42,-17,.5),
+                 (X+'stamp',plan.film(913.07),-13,.6),
+                 (X+'stamp',plan.film(917.67),-13,.6),
+                 (X+'stamp',plan.film(925.27),-13,.6),
+                 (X+'stamp',plan.film(930.57),-13,.6),
                  (X+'hit',plan.film(62.62),-12,0),            # creative: "Foul." in the silence
                  (X+'swish',plan.film(129.02),-15,0),         # the 42 drops through the net
                  (X+'buzzer',plan.film(160.04),-15,1.2),      # "like he'd hit a game winner": the game-winner horn, on a free throw
@@ -70,7 +70,7 @@ for f,at,v,d in [(X+'hit',plan.ins_start(35.37),-9,0),(X+'shutter',plan.film(55.
                  (X+'REVSWISH',plan.film(252.47),-14,0),      # Run it back: the tape rewinds
                  (X+'hit',plan.film(553.22),-14,0),           # "...who got conned."
                  (X+'whoosh',plan.film(554.10),-20,0),        # Ten weeks later, a Clipper
-                 (X+'hit',plan.film(797.54),-14,0)]:          # "a defense nobody expected"    # charge cards and verdict strips (sb, 2026-12-31)        # the Hezonja snap, back again
+                 (X+'hit',plan.film(794.71),-14,0)]:          # "a defense nobody expected"    # charge cards and verdict strips (sb, 2026-12-31)        # the Hezonja snap, back again
     x=(rd(X+'whoosh.mp3')[::-1].copy() if f.endswith('REVSWISH') else rd(f+'.mp3'))*10**(v/20)
     if d: x=fade(x[:int(d*SR)].copy(),.02,.3)
     put(x,at)

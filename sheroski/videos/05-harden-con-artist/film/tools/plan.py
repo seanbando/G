@@ -26,7 +26,7 @@ S={ # sources by shot-list ID
  'h01a':H+'H-01a nba 76ers at celtics game 5 2023.mp4','h01c':H+'H-01c nba 76ers at celtics game 7 2023.mp4','h07':H+'H-07 nba clippers at nuggets game 7 2025.mp4','h12':H+'H-12 nba raptors at cavaliers game 7 2026.mp4',
  'c12w':H+'CLIP12 harden it cant be fixed postgame.mp4','c12':H+'_editpack/Video/CLIP-12.mp4','c13':H+'CLIP13 nbcsp harden embiid react minneapolis debut.mp4','c14':H+'CLIP14 embiid everybody expected houston harden.mp4',
  'c16':H+'CLIP16 harden morey is a liar.mp4','c16e':H+'_editpack/Video/CLIP-16.mp4','c26':H+'_editpack/Video/CLIP-26.mp4'}
-VO_END=978.55          # this pass: cold open and all four charges (the closing argument starts at VO 14:41.7)
+VO_END=975.72          # this pass: cold open and all four charges (the closing argument starts at VO 14:41.7)
 # (VO second the clip follows, id, source, in-second, seconds, picture options, sound) · every one sits after a finished sentence
 INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are you calling me a flopper?" before the first word
  # the rapid-fire open (sb, 2026-12-31): after "flopper?", real voices and real plays, about a second each, a flash on every cut, before the narrator's first word
@@ -58,28 +58,28 @@ INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are y
  #(509.92,'CLIP 26','c26',17.00,13.10,{'frame':1},{}),                 # Arenas: "it's been at least 150 million that he's left on the table trying to win the championship" (his estimate)
  (529.72,'CLIP 16','c16', 0.00, 6.40,{'z':1.0},{}),                   # Harden: "Daryl Morey is a liar, and I will never be a part of an organization that he's a part of."
  (529.73,'T7','black',0, 2.20,{'img':'t7'},{'quiet':1}),              # Kyrie's real reply under Woj's tweet, read in silence
- (620.26,'CLIP 17','c17',535.50,10.20,{'z':1.0},{}),                 # Game 1 2023: "Harden's got forty-five! Time out, Boston!"
- (624.80,'CLIP 18','c18',230.80,11.20,{'z':1.0},{}),                 # Game 4 2023 overtime: out to Harden for the three
- (646.12,'CLIP 19','c19',193.40,10.40,{'z':1.0},{}),                 # Stephen A.: "so awful, so bad, he should actually shave his beard so he could hide his identity"
- (815.20,'CLIP 21','c21', 7.10,11.70,{'z':1.0},{}),                  # Arenas: "you know what you're looking for to paint the picture you want to paint"
- (826.96,'CLIP 25','c25',3078.10,15.20,{'z':1.0},{}),                # Harden: "long story short, it's for nothing. I lost a lot of money and I lost a lot of swagger"
- (874.39,'CLIP 22','c22',327.70,10.80,{'z':1.0},{}),                 # Nightcap: six turnovers, five buckets, "the sixth game in which he's had more turnovers than buckets"
- (877.11,'CLIP 23','c23',200.30, 6.20,{'z':1.0},{}),                 # Harden: "I think I did pretty good... I don't grade myself off shot making"
- (879.91,'CLIP 24','c24e',29.20,19.80,{'z':1.0},{}),                 # Mitchell: "I think we ignore leadership by him... the human... the empowerment"
+ (618.35,'CLIP 17','c17',535.50,10.20,{'z':1.0},{}),                 # Game 1 2023: "Harden's got forty-five! Time out, Boston!"
+ (622.89,'CLIP 18','c18',230.80,11.20,{'z':1.0},{}),                 # Game 4 2023 overtime: out to Harden for the three
+ (644.21,'CLIP 19','c19',193.40,10.40,{'z':1.0},{}),                 # Stephen A.: "so awful, so bad, he should actually shave his beard so he could hide his identity"
+ (812.37,'CLIP 21','c21', 7.10,11.70,{'z':1.0},{}),                  # Arenas: "you know what you're looking for to paint the picture you want to paint"
+ (824.13,'CLIP 25','c25',3078.10,15.20,{'z':1.0},{}),                # Harden: "long story short, it's for nothing. I lost a lot of money and I lost a lot of swagger"
+ (871.56,'CLIP 22','c22',327.70,10.80,{'z':1.0},{}),                 # Nightcap: six turnovers, five buckets, "the sixth game in which he's had more turnovers than buckets"
+ (874.28,'CLIP 23','c23',200.30, 6.20,{'z':1.0},{}),                 # Harden: "I think I did pretty good... I don't grade myself off shot making"
+ (877.08,'CLIP 24','c24e',29.20,19.80,{'z':1.0},{}),                 # Mitchell: "I think we ignore leadership by him... the human... the empowerment"
  # breathers (sb, 2026-12-31: "let certain moments breathe to land harder"): the narrator stops, the real broadcast plays with its own sound
  (202.95,'AIR 1','r15',241.60,9.40,{'z':1.0},{}),                    # 2018 Game 7 call: "This crowd has stunned... the 65-win Rockets..."
- #(612.60,'AIR 2','h01c',527.60,10.40,{'z':1.0},{}),   # cut (sb: the objection after it came too late)                  # 2023 Game 7 call: "...the MVP... They've fallen short, not closed out"
- (676.81,'AIR 5','h06',155.00,7.10,{'z':1.0},{}),                   # 2018 Game 7 call during the 27 misses: "Cannot find the range. Is there a point... where you stop shooting?"
- (693.25,'AIR 3','h07',646.40,9.20,{'z':1.0},{}),                    # 2025 Game 7 call: "Christie got it. Denver dominates Game 7, on to the second round"
- (781.05,'AIR 4','h10',2184.30,9.40,{'z':1.0},{}),                   # the film-room play at full speed with the real call: "step-back... off... Westbrook... to the line"
+ #(610.69,'AIR 2','h01c',527.60,10.40,{'z':1.0},{}),   # cut (sb: the objection after it came too late)                  # 2023 Game 7 call: "...the MVP... They've fallen short, not closed out"
+ (674.90,'AIR 5','h06',155.00,7.10,{'z':1.0},{}),                   # 2018 Game 7 call during the 27 misses: "Cannot find the range. Is there a point... where you stop shooting?"
+ (691.34,'AIR 3','h07',646.40,9.20,{'z':1.0},{}),                    # 2025 Game 7 call: "Christie got it. Denver dominates Game 7, on to the second round"
+ (778.22,'AIR 4','h10',2184.30,9.40,{'z':1.0},{}),                   # the film-room play at full speed with the real call: "step-back... off... Westbrook... to the line"
  (322.40,'BREATH 1',None,0,0.30,{},{'quiet':1}),          # sb note 29: a beat after 'Opening night,' so the line doesn't rush
  (323.30,'BREATH 2',None,0,0.20,{},{'quiet':1}),          # and after '2022,'
  (389.34,'BREATH 3',None,0,0.60,{},{'quiet':1}),          # sb: the CTA came in rushed: a beat before 'If you're still on this jury'
  (393.70,'BREATH 4',None,0,0.50,{},{'quiet':1}),          # and SUBSCRIBE holds a little longer before Charge 3
- (755.97,'BREATH 5',None,0,0.60,{},{'quiet':1}),          # sb: 'Denver' came in rushed right after 'one possession.'
+ (753.14,'BREATH 5',None,0,0.60,{},{'quiet':1}),          # sb: 'Denver' came in rushed right after 'one possession.'
  (VO_END,'END',None,0,2.5,{},{'mute':1})]
 INS.sort(key=lambda i:i[0])   # the mix walks the inserts in VO order
-SKIP=[(502.12,510.37),(559.56,576.92),(587.20,589.51),(790.51,794.95)]   # + Arenas's $150M setup (CLIP 26 cut), the ballroom story and its callback (no real footage of it)   # also: "Harden's old teammate Patrick Beverley said it on his podcast" (CLIP 20 has no video)  # VO left out: "A few games into that season, his own coach stepped up to a microphone." (CLIP 5 missing; CLIP 6's question covers it)
+SKIP=[(502.12,510.37),(559.56,576.74),(787.68,792.12)]   # + Arenas's $150M setup (CLIP 26 cut), the ballroom story and its callback (no real footage of it)   # also: "Harden's old teammate Patrick Beverley said it on his podcast" (CLIP 20 has no video)  # VO left out: "A few games into that season, his own coach stepped up to a microphone." (CLIP 5 missing; CLIP 6's question covers it)
 def _sk(t): return sum(b-a for a,b in SKIP if b<=t)+sum(t-a for a,b in SKIP if a<t<b)
 def ins_start(a): return a+sum(i[4] for i in INS if i[0]<a)-_sk(a)          # film second an insert at VO a starts
 def film(t): return t+sum(i[4] for i in INS if i[0]<=t)-_sk(t)               # film second of VO second t (after any insert at t)
