@@ -28,7 +28,7 @@ SH=[ # ---------------- cold open
  (50.70,'r01',188.686,{'r':.52}),                        # rocks him, steps back, rises, Hezonja comes flying in
  (55.15,'r01',177.134,{'freeze':1,'snap':1,'z':1.45,'x':0,'y':1}), # SNAP on the contact: live angle, punched in (Hezonja's body into Harden). Make your call (+3 s hold)
  (60.90,'r01',176.9,{}),                               # The referee made his. Foul.
- (63.60,'r01',192.45,{}),                              # Harden drains the three (baseline replay, ball through the net)
+ (63.60,'r01',191.0,{'r':1.3}),                              # Harden drains the three (baseline replay, ball through the net)
  (64.75,'r01b',2926.0,{}),                              # hits the free throw
  (65.70,'r01',183.5,{}),                               # the four-point play
  (68.20,'r01',228.0,{}),                               # 60 / 10 / 11 (the broadcast's own record graphic)
@@ -134,7 +134,7 @@ SH=[ # ---------------- cold open
  (398.10,'r03',200.0,{'flash':1}),                       # the Clippers
  (399.30,'h12',50.0,{'flash':1}),                        # Cleveland; none of them read the scouting report
  (401.80,'f02',420.0,{}),                                 # trying to leave Houston: December 2020, late to camp
- (407.45,'c12w',2.0,{'frame':1}),                        # what is on tape is January 12, 2021
+ (407.45,'c12w',3.3,{'frame':1}),                        # what is on tape is January 12, 2021
  (412.60,'black',0,{'img':'f3w'}),                       # two days later he was traded
  (414.80,'black',0,{'img':'f3c'}),                       # Brooklyn wanted a superteam: Harden, Durant, Irving
  (418.20,'p12a',200.0,{}),                               # a mountain of picks
@@ -157,7 +157,7 @@ SH=[ # ---------------- cold open
  (477.90,'p12b',84.0,{}),                                # after their first game together
  (481.45,'f11',300.0,{}),                                # three months later, Miami knocked Philly out
  (484.20,'f11',400.0,{}),                                # Harden scored 11 in the closeout game
- (486.20,'f11',558.0,{}),                                # the same center got asked about him again
+ (486.20,'c14',4.6,{'z':1.0}),                                # the same center got asked about him again
  (488.80,'h01a',100.0,{}),                               # turned down a $47 million option
  (493.10,'d09',186.0,{}),                                # so Philly could sign P.J. Tucker and Danuel House (runs through the quote)
  (498.30,'d09',404.0,{}),                                # the next season he led the league in assists
@@ -183,7 +183,7 @@ SH=[ # ---------------- cold open
  (612.25,'c17',400.0,{}),                                # OBJECTION. Game 1, Embiid out, Harden dropped 45 in Boston
  (620.05,'c18',0.0,{}),                                  # Game 4, back in Philly
  (624.20,'h01c',300.0,{}),                               # Game 7: 9 on 3 of 11
- (628.40,'h01c',430.0,{}),                               # a 24-point loss
+ (628.40,'h01c',420.0,{}),                               # a 24-point loss
  (631.70,'h01a',551.8,{}),                               # OBJECTION. Game 5, Philly won by 12 in Boston. Sustained.
  (638.30,'h01b',400.0,{}),                               # up three games to two, and they never won again
  (642.60,'c19',180.0,{}),                                # by Sunday night, Stephen A. had a suggestion
@@ -205,7 +205,7 @@ SH=[ # ---------------- cold open
  (716.60,'h07',500.0,{}),                                # scoring down about 8 percent
  (724.30,'r01',177.134,{'freeze':1,'snap':1,'z':1.45,'x':0,'y':1}), # back to charge one: the Hezonja contact, frozen again
  (729.80,'h07',600.0,{}),                                # .433 a game, .29 in Game 7s
- (739.70,'h07',650.0,{}),                                # OBJECTION. Do the math
+ (739.70,'h07',620.0,{}),                                # OBJECTION. Do the math
  (753.50,'h10',2170.0,{}),                               # stop counting whistles and watch one possession
  (757.10,'h10',2176.0,{'r':.68}),                        # Denver, Game 7, 2025: the whole possession runs, matched to the words (Westbrook on the hip, the shot, no whistle, the run-out)
  (782.60,'h10',2186.0,{'freeze':1}),                     # Harden never got back to box him out
@@ -214,16 +214,16 @@ SH=[ # ---------------- cold open
  (807.70,'c21',20.0,{}),                                 # 55 games, against 9, 8 and 4
  (816.70,'c25',3050.0,{}),                               # Harden has testified on this himself
  (828.50,'co1',30.0,{}),                                 # hunting the call that worked in January
- (833.40,'h07',700.0,{}),                                # and trusting it to show up in May
+ (833.40,'h07',604.0,{}),                                # and trusting it to show up in May
  (836.60,'h12',133.0,{}),                                # 2026 punched a hole in the theory
  (840.00,'h12',49.75,{}),                               # Game 7 against Toronto (was Jaylon Tyson's interview)
  (843.40,'h12',53.35,{'r':.45}),                       # Harden went 11 for 13: Harden close up beside Scottie Barnes, same game
  (846.00,'h12',944.0,{}),                                # Cleveland won (the broadcast's own final, both logos)
- (848.40,'h12',300.0,{}),
+ (848.40,'h12',304.0,{}),
  (854.20,'h13',20.0,{}),                                 # 30 in an overtime Game 5 against the Pistons
  (857.00,'h13',102.0,{}),                                # (his real stat line on the broadcast)
  (859.40,'h14',816.0,{}),                                # Game 7 in Detroit by 31
- (862.90,'h14',897.6,{}),                                # two Game 7 wins in two weeks (the broadcast's own graphic)
+ (862.90,'h14',895.0,{}),                                # two Game 7 wins in two weeks (the broadcast's own graphic)
  (865.50,'h15',331.0,{}),                                # then the Knicks swept them
  (868.00,'h15',66.0,{}),                                 # 17.9 percent from three, 17 turnovers
  (872.70,'c22',300.0,{}),                                # Nightcap had already seen enough
