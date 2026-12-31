@@ -64,6 +64,7 @@
   function type(t) {
     // the four objections (sb: "keep the objections since viewers dont know when they're coming"): never the same look twice
     typed(t, F(447.85), F(449.20), 'Objection.', W / 2, 980, 72);
+    shade(t, F(660.02), F(661.10), 'r', .5); serif(t, F(660.02), F(661.10), '“unacceptable.”', 1800, 620, 110, { align: 'right' });   // Harden's own word, 2015, in the quote face
     land(t, F(313.88), F(314.70), 'OBJECTION!', W / 2, 170, 110, { align: 'center', sx: 1.5, ls: 4 });                  // stretched wide across the top
     serif(t, F(631.96), F(632.80), 'Objection!', 160, 560, 170, { w: 700 });                                              // the big italic one                                        // typed out like a court stenographer
     if (t >= F(612.62) && t < F(613.80)) { const k = cl((t - F(612.62)) / .12); g.save(); g.translate((1 - k) * 14 * Math.sin(t * 90), 0); shade(t, F(612.62), F(613.80), 'c', .45); land(t, F(612.62), F(613.80), 'OBJECTION!', W / 2, 620, 250, { align: 'center', from: 2 }); g.restore(); }   // slammed in with the gavel, one shake
@@ -114,12 +115,12 @@
     // OBJECTION on his celebration
     if (t >= F(161.07) && t < F(161.80)) { const j = (1 - cl((t - F(161.07)) / .25)) * 14; g.save(); g.translate(K.hash(Math.floor(t * 30)) * j - j / 2, K.hash(Math.floor(t * 30) + 7) * j - j / 2); shade(t, F(161.07), F(161.80), 'c', .55); land(t, F(161.07), F(161.80), 'OBJECTION.', W / 2, 640, 290, { align: 'center', from: 1.7, col: BONE }); g.restore(); }
     // the league's own words
-    if (t >= F(166.31) - .1 && t < F(170.00)) { shade(t, F(166.31), F(170.00), 'b', .7);
-      words(t, WD('“changes to interpretations, not to the rules themselves.”', [169.81, 170.07, 170.39, 171.53, 171.83, 172.05, 172.15, 172.35]), F(170.00), 110, 880, 68, 1650); }
+    if (t >= F(166.31) - .1 && t < F(170.00)) { shade(t, F(166.31), F(170.00), 'l', .7);
+      words(t, WD('“changes to interpretations, not to the rules themselves.”', [166.32, 166.58, 166.90, 168.06, 168.34, 168.56, 168.66, 168.86]), F(170.00), 110, 700, 68, 1650); }
     // the case flips: the word turns over
     if (t >= F(176.00) && t < F(177.10)) { const p = eo((t - F(176.00)) / .35); shade(t, F(176.00), F(177.10), 'c', .5); serif(t, F(175.56), F(177.10), 'then the case', W / 2, 400, 58, { align: 'center' }); land(t, F(176.00), F(177.10), 'FLIPS', W / 2, 660, 300, { align: 'center', from: 1, sy: lerp(-1, 1, p) }); }
-    if (t >= F(210.88) - .1 && t < F(213.50)) { shade(t, F(210.88), F(213.50), 'b', .7);
-      words(t, WD('“We do not agree with their methodology.”', [214.38, 214.48, 214.60, 214.92, 215.28, 215.50, 215.66]), F(213.50), 110, 930, 76, 1700); }
+    if (t >= F(210.88) - .1 && t < F(213.50)) { shade(t, F(210.88), F(213.50), 'l', .7);
+      words(t, WD('“We do not agree with their methodology.”', [210.84, 210.98, 211.12, 211.42, 211.78, 212.00, 212.16]), F(213.50), 110, 720, 76, 1700); }
     // ---- Charge 2
     // a legal one: the count lands beside him, left to right
     if (t >= F(239.00) && t < F(244.90)) { shade(t, F(239.00), F(244.90), 'r', .45);
