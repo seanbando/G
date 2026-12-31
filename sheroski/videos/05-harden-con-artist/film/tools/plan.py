@@ -31,6 +31,7 @@ INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are y
  (60.45,'HOLD', None, 0,    3.00,{},{'mute':1}),                      # 3 s of silence after "Make your call" (the freeze shot runs through it)
  (104.20,'CLIP 2','c2',13.40,12.15,{'z':1.0},{}),                     # Bickerstaff: "he would foul bait me ... even just playing one on one versus me"
  (125.33,'CLIP 3','c3',11.90, 9.10,{'z':1.2,'y':0},{}),              # the Drew League fan
+ (137.47,'YT4','black',0, 1.20,{'img':'yt4'},{'quiet':1}),                 # the episode's YouTube page for a beat: where the clip comes from (sb's list #10)
  (137.48,'CLIP 4','c4',642.40,7.50,{'z':1.0},{}),                     # Arenas: "he's a master baiter, dammit" + the room
  (154.45,'CLIP 6','c6', 0.00,15.55,{'frame':1},{}),                   # the poster-boy question, "Yeah, for sure ... just call the foul"
  (160.65,'CLIP 7','c7', 1.10, 9.05,{'z':1.0},{}),                     # the call, the celebration, "thank you Lord, I have a whistle" (trimmed, sb)
@@ -52,8 +53,10 @@ INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are y
  (624.80,'CLIP 18','c18',230.80,11.20,{'z':1.0},{}),                 # Game 4 2023 overtime: out to Harden for the three
  (646.12,'CLIP 19','c19',193.40,10.40,{'z':1.0},{}),                 # Stephen A.: "so awful, so bad, he should actually shave his beard so he could hide his identity"
  (693.26,'T8','black',0, 3.00,{'img':'t8'},{'quiet':1}),             # Shea Serrano's real tweet, read in silence after StatMuse's
+ (815.15,'YT21','black',0, 1.20,{'img':'yt21'},{'quiet':1}),
  (815.16,'CLIP 21','c21', 7.10,11.70,{'z':1.0},{}),                  # Arenas: "you know what you're looking for to paint the picture you want to paint"
  (826.96,'CLIP 25','c25',3078.10,15.20,{'z':1.0},{}),                # Harden: "long story short, it's for nothing. I lost a lot of money and I lost a lot of swagger"
+ (874.35,'YTNC','black',0, 1.20,{'img':'ytnc'},{'quiet':1}),
  (874.36,'CLIP 22','c22',327.70,10.80,{'z':1.0},{}),                 # Nightcap: six turnovers, five buckets, "the sixth game in which he's had more turnovers than buckets"
  (876.86,'CLIP 23','c23',200.30, 6.20,{'z':1.0},{}),                 # Harden: "I think I did pretty good... I don't grade myself off shot making"
  (879.91,'CLIP 24','c24e',29.20,19.80,{'z':1.0},{}),                 # Mitchell: "I think we ignore leadership by him... the human... the empowerment"
