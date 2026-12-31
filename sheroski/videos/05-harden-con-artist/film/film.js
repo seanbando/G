@@ -143,6 +143,51 @@
     if (t >= END) serif(t, END + .2, DUR + 1, 'The verdict comes next.', W / 2, H / 2 + 20, 44, { align: 'center', a: .6 });
   }
 
+  // ---- the Houston Harden scale: 36.1, the player every team traded for, then what each franchise got.
+  // Points a game over his whole stay with each team (Basketball-Reference, checked 2026-12-31). One row that grows; no extra big number (Charge 3 already has three of those).
+  const TEAMS = [['HOUSTON ’19', '36.1', BONE], ['BROOKLYN', '23.4', BONE], ['PHILADELPHIA', '21.0', '#2D8FE0'], ['CLIPPERS', '21.1', '#E8464A'], ['CLEVELAND', '20.1', '#FDBB30']];
+  const STEPS = [[414.30, 421.80, 1, 414.40, 'points a game in Brooklyn'], [470.85, 475.10, 2, 472.15], [553.80, 556.00, 3, 554.90], [556.00, 558.95, 4, 556.45]];   // [from, to, team, lands on its word, unit line]
+  function scaleRow(t, a, b, n, at, unit) {
+    if (t < F(a) || t >= F(b)) return; shade(t, F(a), F(b), 't', .62);
+    const sw = 300, x0 = W / 2 - (n + 1) * sw / 2;
+    for (let i = 0; i <= n; i++) { const cx = x0 + i * sw + sw / 2, cur = i === n, [nm, v, c] = TEAMS[i], dim = cur || i === 0 ? 1 : .62;
+      if (i) { const p = cl((t - F(a)) / .2); g.save(); g.globalAlpha = .28 * p; g.fillStyle = BONE; g.fillRect(x0 + i * sw, 78, 2, cur ? 190 : 120); g.restore(); }
+      land(t, cur ? F(at) : F(a), F(b), nm, cx, 108, cur ? 30 : 24, { align: 'center', ls: 6, from: 1, a: dim });
+      if (cur) land(t, F(at), F(b), v, cx, 262, 150, { align: 'center', col: c });
+      else land(t, F(a), F(b), v, cx, 186, i === 0 ? 74 : 58, { align: 'center', from: 1, a: dim }); }
+    if (unit) serif(t, F(at) + .3, F(b), unit, W / 2 + (n + 1) * sw / 2 - sw / 2, 322, 34, { align: 'center' });
+  }
+  function scaleAll(t) {   // "four franchises paid for the Houston Harden and got somebody else": the whole row at once, Houston turns red on its word
+    const a = F(576.62), b = F(582.10), hou = F(579.40); if (t < a || t >= b) return; shade(t, a, b, 'c', .55);
+    const sw = 330, x0 = W / 2 - 5 * sw / 2;
+    TEAMS.forEach(([nm, v, c], i) => { const cx = x0 + i * sw + sw / 2, at = a + .1 + i * .14, red = i === 0 && t >= hou;
+      if (i) { g.save(); g.globalAlpha = .28 * cl((t - at) / .2); g.fillStyle = BONE; g.fillRect(x0 + i * sw, 420, 2, 200); g.restore(); }
+      land(t, at, b, nm, cx, 455, 28, { align: 'center', ls: 6, from: 1 });
+      if (red) land(t, hou, b, v, cx, 600, 150, { align: 'center', col: ROCK, from: 1.25 });
+      else land(t, at, b, v, cx, 600, i === 0 ? 150 : 118, { align: 'center', col: i === 0 ? BONE : c }); });
+    serif(t, a + .9, b, 'points a game, his whole stay with each team', W / 2, 690, 38, { align: 'center', a: .85 });
+  }
+
+  // ---- evidence markers: numbered yellow tents standing on the real floor, only on the frozen frames. [VO second of the freeze, number, floor point x, y, size]
+  // The count runs through the whole trial; the Hezonja freeze comes back in Charge 4 with its 1 still standing.
+  const MARKS = [[55.15, 1, 980, 1015, 130], [255.30, 2, 652, 905, 100], [304.95, 3, 610, 1010, 120], [724.30, 1, 980, 1015, 130], [782.60, 4, 1045, 972, 82]];
+  function tent(t, s, n, x, y, S) {
+    const a = s.t0 + .35, p = eo((t - a) / .18); if (p <= 0) return;
+    const z = lerp(1, 1.08, K.eio(cl((t - s.t0) / s.d)));   // follow the freeze's slow push, which scales about the centre
+    const X = W / 2 + (x - W / 2) * z, Y = H / 2 + (y - H / 2) * z, sz = S * z, fy = Y - (1 - p) * sz * .45, w = sz * .95, h = sz * 1.05, top = fy - h;
+    g.save(); g.globalAlpha = cl(p * 2.5);
+    g.filter = `blur(${(sz * .09).toFixed(1)}px)`; g.fillStyle = `rgba(10,8,6,${.55 * p})`; g.beginPath(); g.ellipse(X + sz * .06, Y + sz * .02, sz * .78 * (.6 + .4 * p), sz * .13, 0, 0, 7); g.fill();   // contact shadow, grows as it lands
+    g.filter = 'blur(0.6px)';
+    const L = X - w / 2, R = X + w / 2, t1x = X - w * .3, t2x = X + w * .3;
+    g.fillStyle = '#9C7006'; g.beginPath(); g.moveTo(R, fy); g.lineTo(R + w * .18, fy - sz * .06); g.lineTo(t2x + w * .14, top + sz * .04); g.lineTo(t2x, top); g.closePath(); g.fill();   // side face, in shade
+    const gr = g.createLinearGradient(0, top, 0, fy); gr.addColorStop(0, '#FFD94A'); gr.addColorStop(1, '#E2AE10');
+    g.fillStyle = gr; g.beginPath(); g.moveTo(L, fy); g.lineTo(R, fy); g.lineTo(t2x, top); g.lineTo(t1x, top); g.closePath(); g.fill();                                                    // front face
+    g.strokeStyle = '#FFE98E'; g.lineWidth = Math.max(2, sz * .03); g.beginPath(); g.moveTo(t1x, top); g.lineTo(t2x, top); g.stroke();                                                  // lit top edge
+    g.strokeStyle = 'rgba(60,40,0,.35)'; g.lineWidth = 1.5; g.beginPath(); g.moveTo(L, fy); g.lineTo(R, fy); g.stroke();
+    g.fillStyle = '#15120E'; g.font = `${Math.round(sz * .62)}px ${K.ANTON}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(n), X, fy - h * .45);
+    g.restore();
+  }
+
   window.renderOut = function (t) {
     t = cl(+t || 0, 0, DUR - .001); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none';
     const s = K.picture(t), o = s.o || {};
@@ -152,8 +197,11 @@
     if (o.ph === 'FT') missing('R-1 FT', 'Harden at the free-throw line, Jan. 30, 2018 vs Orlando');
     if (o.end) { g.fillStyle = '#000'; g.fillRect(0, 0, W, H); }
     if (o.flash) flash(t, s.t0, .12);
+    if (o.freeze) for (const [vo, n, x, y, S] of MARKS) if (Math.abs(F(vo) - s.t0) < .05) tent(t, s, n, x, y, S);
     if (o.snap) flash(t, s.t0, .1);   // the camera flash on the frame the shutter clicks
     type(t);
+    for (const [a, b, n, at, unit] of STEPS) scaleRow(t, a, b, n, at, unit);
+    scaleAll(t);
   };
   window.VH_SCENES = [['Cold open', 0], ['Logo and title', TITLE], ['Charge 1: Exhibit 1, the 60-point night', F(35.3)], ['The freeze: your call', F(55.15)], ['Free throws and fouled threes', F(74.8)],
     ['Bickerstaff', F(91.3)], ['Flopping warning and fine', F(104.2)], ['Drew League and Arenas', F(116.75)], ['The Harden Rule', F(137.55)], ['The bonus question and the whistle', F(155.25)],
