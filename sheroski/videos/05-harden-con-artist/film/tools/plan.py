@@ -14,6 +14,7 @@ S={ # sources by shot-list ID
  'r15b':H+'R-15b rockets missed foul calls game 7 2018.mp4','h13':H+'H-13 nba harden 30 vs pistons game 5 2026.mp4','f06':H+'F-06 nba bucks at nets june 15 2021.mp4','r03b':H+'R-03b nba harden 50 vs pistons mar 5 2025.mp4','r01b':H+'R-01b nba harden 60 vs magic 2018 FULL GAME.mp4',
  'd1':H+'D-1 harden step backs 2018-19.mp4','f05':H+'F-05 nba bucks at nets june 5 2021.mp4','f07':H+'F-07 nba bucks at nets game 7 june 19 2021.mp4','h01b':H+'H-01b nba celtics at 76ers game 6 2023.mp4','h03':H+'H-03 nba harden 45 game 4 2015.mp4','h04':H+'H-04 harden 13 turnovers game 5 2015.mp4','h06':H+'H-06 espn all 27 missed threes game 7 2018.mp4',
  'h10':H+'H-10 clippers at nuggets game 7 2025 FULL GAME.mp4','h14':H+'H-14 nba cavaliers at pistons game 7 2026.mp4','h15':H+'H-15 nba extended knicks at cavaliers game 4 2026.mp4',
+ 'v01':H+'V-01 nba harden wins 2018 mvp.mp4','v02':H+'V-02 nba 75 team ceremony.mp4','v03':H+'V-03 espn harden passes shaq 9th.mp4','v04':H+'V-04 nba harden passes isiah thomas assists dec 2026.mp4',
  'c17':H+'CLIP17 nba 76ers at celtics game 1 2023.mp4','c18':H+'CLIP18 nba overtime ending celtics 76ers game 4 2023.mp4','c19':H+'CLIP19 espn stephen a harden shave beard sportscenter.mp4',
  'c21':H+'CLIP21 gils arena defends harden playoff failure.mp4','c22':H+'CLIP22 nightcap unc iso joe call harden trash.mp4','c23':H+'CLIP23 harden postgame after knicks sweep.mp4',
  'c24e':H+'_editpack/Video/CLIP-24.mp4','c25':H+'CLIP25 earn your leisure harden first podcast.mp4','d03':H+'D-03 harden double step back rubio.mp4','d07':H+'D-07 curry travel imitates harden kings 1-5-19.mp4',
@@ -24,7 +25,7 @@ S={ # sources by shot-list ID
  'h01a':H+'H-01a nba 76ers at celtics game 5 2023.mp4','h01c':H+'H-01c nba 76ers at celtics game 7 2023.mp4','h07':H+'H-07 nba clippers at nuggets game 7 2025.mp4','h12':H+'H-12 nba raptors at cavaliers game 7 2026.mp4',
  'c12w':H+'CLIP12 harden it cant be fixed postgame.mp4','c12':H+'_editpack/Video/CLIP-12.mp4','c13':H+'CLIP13 nbcsp harden embiid react minneapolis debut.mp4','c14':H+'CLIP14 embiid everybody expected houston harden.mp4',
  'c16':H+'CLIP16 harden morey is a liar.mp4','c16e':H+'_editpack/Video/CLIP-16.mp4','c26':H+'_editpack/Video/CLIP-26.mp4'}
-VO_END=880.36          # this pass: cold open and all four charges (the closing argument starts at VO 14:41.7)
+VO_END=978.55          # this pass: cold open and all four charges (the closing argument starts at VO 14:41.7)
 # (VO second the clip follows, id, source, in-second, seconds, picture options, sound) · every one sits after a finished sentence
 INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are you calling me a flopper?" before the first word
  (35.30,'TITLE','co1',42.0, 3.60,{'z':1.0},{'crowd':1}),              # gavel, logo, title (sound: the building)

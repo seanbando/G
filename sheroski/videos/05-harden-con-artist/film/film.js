@@ -50,6 +50,15 @@
     for (const [at, s, x, y, size, o] of Q) { const a = t0 + at; if (t < a) continue; serif(t, a, end, s, x, y - 16 * cl((t - a) / 4), size, o || {}); }
   }
   function type(t) {
+    // ---- closing: the resume lands one line per cut (sb's list #8/#11), then TOP 10, then YOUR VERDICT
+    shade(t, F(885.30), F(887.05), 'l', .5); land(t, F(885.30), F(887.05), '11×', 120, 640, 300); serif(t, F(886.10), F(887.05), 'All-Star', 132, 740, 64);
+    shade(t, F(887.20), F(888.35), 'r', .5); land(t, F(887.20), F(888.35), 'MVP', 1800, 640, 300, { align: 'right' });
+    shade(t, F(888.50), F(889.55), 'l', .5); land(t, F(888.50), F(889.55), '3', 120, 640, 300); serif(t, F(888.70), F(889.55), 'scoring titles', 300, 600, 64);
+    shade(t, F(889.70), F(891.15), 'r', .5); land(t, F(889.70), F(891.15), '2', 1800, 640, 300, { align: 'right' }); serif(t, F(890.00), F(891.15), 'assists titles', 1620, 600, 64, { align: 'right' });
+    shade(t, F(892.40), F(894.30), 't', .5); land(t, F(892.40), F(894.30), '75', W / 2, 330, 240, { align: 'center' }); serif(t, F(892.70), F(894.30), 'th anniversary team', W / 2, 410, 56, { align: 'center' });
+    shade(t, F(908.20), F(913.00), 't', .55); land(t, F(908.20), F(913.00), 'TOP 10', W / 2, 300, 200, { align: 'center', ls: 8 }); serif(t, F(909.20), F(913.00), 'in points and in assists', W / 2, 380, 52, { align: 'center' });
+    land(t, F(911.70), F(913.00), 'LEBRON · HARDEN', W / 2, 520, 110, { align: 'center', ls: 6 });
+    if (t >= F(976.70)) { shade(t, F(976.70), F(978.55), 'c', .6); land(t, F(976.70), F(978.55), 'YOUR VERDICT', W / 2, 600, 210, { align: 'center', ls: 6 }); serif(t, F(977.70), F(978.55), 'in the comments.', W / 2, 690, 60, { align: 'center' }); }
     // ---- cold open
     shade(t, F(1.88), F(4.40), 'l', .5);
     land(t, F(1.88), F(2.24), 'CON', 120, 640, 300, { ls: 4 });
@@ -164,7 +173,6 @@
       [[811.76, '9', 'LeBron'], [812.96, '8', 'Curry'], [814.06, '4', 'Durant']].forEach(([v, n, l], i) => { land(t, F(v), F(815.16), n, 900 + i * 300, 900, 160); serif(t, F(v) + .1, F(815.16), l, 905 + i * 300, 980, 40); }); }
     shade(t, F(842.66), F(844.76), 'r', .55); land(t, F(842.66), F(844.76), '11-13', 1800, 620, 220, { align: 'right' }); serif(t, F(843.36), F(844.76), 'at the line, Game 7', 1790, 710, 48, { align: 'right' });
     shade(t, F(867.06), F(871.46), 'l', .55); land(t, F(867.06), F(871.46), '17.9%', 120, 600, 220); serif(t, F(868.26), F(871.46), 'from three', 130, 690, 46); land(t, F(869.46), F(871.46), '17', 120, 880, 180, { col: RED }); serif(t, F(869.76), F(871.46), 'turnovers, four games', 130, 950, 44);
-    if (t >= END) serif(t, END + .2, DUR + 1, 'The verdict comes next.', W / 2, H / 2 + 20, 44, { align: 'center', a: .6 });
   }
 
   // Haberstroh's Game 7 ranks, set like a broadcast stat card (sb: "show it like actual stat card")
@@ -234,6 +242,11 @@
     [213.69, 219.10, 2, 'THE DEFENDERS', '#0E2240', 3.5, .58],  // Utah navy: the defenders' side of the floor
     [394.68, 398.99, 3, 'THE FRANCHISES', '#1E1E22', -2, .5],    // Brooklyn black: the first team that paid
     [595.02, 600.17, 4, 'HIMSELF', '#5A1A2C', 4, .4],            // Cleveland wine: where it ends
+    // the verdicts: each charge's board comes back with what the court found, written on a second strip as it's said
+    [914.20, 919.10, 1, 'THE REFEREES', '#8E1328', 3, .5, 'GUILTY*', 915.90, '*of working them. Not of breaking a rule.', 917.10],
+    [919.20, 926.40, 2, 'THE DEFENDERS', '#0E2240', -3, .5, 'NOT GUILTY', 920.50, 'they lost to a real move', 924.30],
+    [926.60, 931.70, 3, 'THE FRANCHISES', '#1E1E22', 2.5, .5, 'NOT PROVEN', 928.10, 'they bought him anyway', 930.60],
+    [931.90, 938.60, 4, 'HIMSELF', '#5A1A2C', -2, .5, 'GUILTY?', 933.40, 'small sample, two Game 7 wins pushing back', 935.40],
   ];
   const SNAP = document.createElement('canvas'); SNAP.width = W; SNAP.height = H; const sg = SNAP.getContext('2d');
   const GRAIN = (() => { const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d'), d = x.createImageData(256, 256);
@@ -247,7 +260,7 @@
     g.closePath();
   }
   function caseCard(t) {
-    for (const [va, vb, n, title, col, tilt, cxr] of CARDS) {
+    for (const [va, vb, n, title, col, tilt, cxr, vd, vat, vnote, vnat] of CARDS) {
       const a = F(va), b = F(vb); if (t < a || t >= b) continue;
       const u = K.eio(cl((t - a) / .5)), sc = lerp(1, .5, u), rot = tilt * Math.PI / 180 * u, cx = lerp(W / 2, W * cxr, u), cy = lerp(H / 2, H * .40, u);
       sg.setTransform(1, 0, 0, 1, 0, 0); sg.drawImage(g.canvas, 0, 0);                       // this frame of the footage becomes the print
@@ -275,6 +288,11 @@
         g.fillStyle = ROCK; g.font = `42px ${K.ANTON}`; if ('letterSpacing' in g) g.letterSpacing = '14px'; g.fillText('CHARGE ' + n, 7, -lh / 2 + 62);
         if ('letterSpacing' in g) g.letterSpacing = '2px'; g.fillStyle = '#17130E'; g.font = `112px ${K.ANTON}`; g.fillText(title, 0, lh / 2 - 28);
         g.restore(); }
+      if (vd && t >= F(vat)) { const q = K.eo(cl((t - F(vat)) / .16)), y0 = cy + 150;   // the verdict lands like a pen hitting paper: fast, a little overshoot
+        g.save(); g.translate(cx + W * .5 * .5 - 150, y0); g.rotate((-8 + tilt) * Math.PI / 180); g.scale(lerp(1.25, 1, q), lerp(1.25, 1, q)); g.globalAlpha = q;
+        g.font = `120px ${K.ANTON}`; const vw = g.measureText(vd).width + 90; g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 20; g.shadowOffsetY = 8; g.fillStyle = '#ECE4D2'; torn(-vw / 2, -82, vw / 2, 70, n * 31); g.fill(); g.shadowColor = 'transparent';
+        g.fillStyle = vd.startsWith('NOT') ? '#17130E' : '#B3122E'; g.textAlign = 'center'; if ('letterSpacing' in g) g.letterSpacing = '3px'; g.fillText(vd, 0, 42); g.restore();
+        if (vnote) serif(t, F(vnat), F(vb), vnote, cx, H - 40, 40, { align: 'center' }); }
     }
   }
   window.renderOut = function (t) {
@@ -291,6 +309,7 @@
     // the cold open plays in black and white after his "flopper?" line; colour snaps back on "court's in session" (sb's list #7)
     { const a = INS(0) + 2.55, b = F(34.60); if (t >= a && t < b) { sg.setTransform(1, 0, 0, 1, 0, 0); sg.drawImage(g.canvas, 0, 0); g.save(); g.filter = 'grayscale(1) contrast(1.14) brightness(.94)'; g.drawImage(SNAP, 0, 0); g.restore(); }
       if (t >= b && t < b + .1) flash(t, b, .1); }
+    { const a = F(880.30), b = F(884.30); if (t >= a && t < b) { sg.setTransform(1, 0, 0, 1, 0, 0); sg.drawImage(g.canvas, 0, 0); g.save(); g.filter = 'grayscale(1) contrast(1.14) brightness(.9)'; g.drawImage(SNAP, 0, 0); g.restore(); } }
     caseCard(t);
     type(t);
     for (const [a, b, n, at, unit] of STEPS) scaleRow(t, a, b, n, at, unit);

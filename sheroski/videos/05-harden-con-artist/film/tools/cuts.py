@@ -235,6 +235,32 @@ SH=[ # ---------------- cold open
  (871.46,'c22',300.0,{}),                                # Nightcap had already seen enough
  (874.76,'c23',190.0,{}),                                # after Game 4, Harden graded himself
  (877.46,'c24e',10.0,{}),                                # his co-star took his side
+ # ---------------- closing argument and verdict (VO 880.3 to the end)
+ (880.30,'v01',14.5,{}),                                   # the defense gets the last word: Harden walking up to the MVP stage (black and white, film.js)
+ (884.30,'d10b',97.0,{'flash':1}),                         # colour back, the resume runs fast: 11 All-Star teams
+ (887.05,'v01',66.5,{'flash':1}),                          # an MVP: the trophy in his hands
+ (888.35,'r01b',2905.0,{'flash':1}),                       # three scoring titles
+ (889.55,'d09',404.0,{'flash':1}),                         # two assists titles
+ (891.15,'v02',812.5,{'flash':1}),                         # the 75th anniversary team: his own walk-out, the ceremony's caption
+ (894.30,'v03',7.0,{}),                                    # passing Shaq for ninth: the three, then the broadcast's own caption
+ (899.95,'v03',32.0,{}),                                   # second all-time in made threes
+ (902.40,'cur',9.0,{'flash':1}),                           # behind only our last defendant: the Curry episode's ON TRIAL
+ (904.05,'v04',149.0,{}),                                  # Christmas Eve 2026, Cleveland at Washington
+ (906.10,'v04',151.2,{}),                                  # top ten in points and assists, the other one is LeBron
+ (913.00,'r01',177.134,{'freeze':1,'z':1.45,'x':0,'y':1,'pop':[(560,60,1240,1080)]}),   # Here's our verdict. On the referees (the Hezonja print again)
+ (919.10,'d8b',36.78,{'z':1.15,'x':1,'y':0,'freeze':1,'pop':[(440,240,1380,1080)]}),  # on the defenders
+ (926.50,'p12a',30.0,{}),                                  # on the franchises
+ (931.80,'h13',104.0,{}),                                  # on conning himself
+ (938.65,'v01',140.0,{'r':.4}),                           # James Harden spent years figuring out... (the quiet close-up, MVP night)
+ (945.00,'d8b',36.0,{}),                                   # he fooled defenders
+ (946.30,'d03',14.53,{'r':.4}),                            # he fooled officials, at least once on the record
+ (949.05,'c7',0.0,{}),                                     # the league rethinking how it calls the game
+ (951.75,'r15b',58.0,{}),                                  # his own front office arguing he was the one being robbed
+ (955.05,'h10',2184.3,{'r':.5}),                           # the same tricks would be there when he needed them most: no whistle in Denver
+ (961.25,'h01c',535.0,{'r':.3}),                           # his biggest victim might be James Harden: the bench, Game 7 in Boston, slowed
+ (968.40,'d1',55.86,{}),                                   # or he understood basketball better than everyone who tried to stop him
+ (971.90,'r01',188.686,{'r':.6}),                          # the rest of us got conned into calling it a trick
+ (975.55,'v03',11.0,{'r':.5}),                             # You're the jury. Your verdict goes in the comments.
  (VO_END,'black',0,{'end':1})]
 assert all(a[0]<=b[0] for a,b in zip(SH,SH[1:]))
 SEG=R+'/render/segs'; fr=lambda t:round(t*30)
