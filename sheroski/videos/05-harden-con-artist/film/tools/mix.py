@@ -1,0 +1,58 @@
+# Sound of the cold open + Charge 1: the voice in pieces, each clip with its own sound between them (loudness-matched to the voice),
+# footage silent under narration, music 19 dB under the voice and gone under every clip and the hold, a few real effects. -14 LUFS.
+import subprocess,os,sys,numpy as np
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0,R+'/tools'); import plan
+SR=48000; X=R+'/media/sfx/'
+rd=lambda p,*a:np.frombuffer(subprocess.run(['ffmpeg','-v','error',*a,'-i',p,'-ar','48000','-ac','2','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2).copy()
+def lufs(x):
+    r=subprocess.run(['ffmpeg','-hide_banner','-f','f32le','-ar','48000','-ac','2','-i','-','-af','ebur128','-f','null','-'],input=x.astype(np.float32).tobytes(),capture_output=True).stderr.decode(errors='replace'); return float(r.rsplit('I:',1)[1].split('LUFS')[0])
+def fade(x,i=.03,o=.06):
+    n=int(i*SR); x[:n]*=np.linspace(0,1,n,dtype=np.float32)[:,None]; n=int(o*SR); x[-n:]*=np.linspace(1,0,n,dtype=np.float32)[:,None]; return x
+V=rd(R+'/audio/vo-fixed.wav'); ref=lufs(V[:int(217*SR)])
+out=np.zeros((int(plan.DUR*SR)+SR,2),np.float32); env=np.ones(len(out),np.float32)   # env: where the music may play
+def put(x,at): i=int(round(at*SR)); out[i:i+len(x)]+=x[:len(out)-i]
+def hush(a,d,f=.25):
+    i,j,n=int(a*SR),int((a+d)*SR),int(f*SR); env[max(0,i-n):i]=np.minimum(env[max(0,i-n):i],np.linspace(1,0,i-max(0,i-n))); env[i:j]=0; env[j:j+n]=np.minimum(env[j:j+n],np.linspace(0,1,len(env[j:j+n])))
+# the voice, cut at every insert
+p=0.0
+for a,i,k,ss,d,o,s in plan.INS+[(plan.VO_END,'_',None,0,0,{},{})]:
+    if a>p+.04:   # (two inserts back to back leave no voice between them)
+        q=p
+        for x,y in plan.SKIP+[(a,a)]:   # the voice from p to a, minus any line left out
+            if q<x<=a: put(fade(V[int(q*SR):int(x*SR)].copy(),.012,.02),plan.film(q)); q=max(q,y)
+            elif x<=q<y: q=y
+    p=a
+    if i=='_': break
+    t=plan.ins_start(a)
+    if s.get('quiet'): continue   # a pause with no clip sound: the music carries it
+    if s.get('mute') or not k: hush(t,d,.4 if i=='HOLD' else .25); continue
+    x=rd(plan.S[k],'-ss',f'{ss:.3f}','-t',f'{d:.3f}')
+    g=ref-(6 if s.get('crowd') else 0)-lufs(x); x*=10**(g/20); x=np.tanh(x) if np.abs(x).max()>1 else x
+    put(fade(x,.05,.15),t); print(i,'at',round(t,2),'gain',round(g,1),'dB')
+    if not s.get('crowd'): hush(t,d)
+# music: one bed, looped with a 1 s crossfade, 19 dB under the voice, out under clips and the hold; rings out over the end card
+m=rd(R+'/media/music/tension.mp3'); m*=10**((ref-19-lufs(m))/20); L=len(m); c=SR
+bed=np.zeros_like(out); pos=0; src=int(25*SR)
+while pos<len(bed):
+    n=min(L-src,len(bed)-pos); seg=m[src:src+n].copy()
+    if pos: seg[:c]*=np.linspace(0,1,c,dtype=np.float32)[:,None]
+    if n==L-src and pos+n<len(bed): seg[-c:]*=np.linspace(1,0,c,dtype=np.float32)[:,None]; bed[pos:pos+n]+=seg; pos+=n-c; src=int(5*SR); continue
+    bed[pos:pos+n]+=seg; pos+=n
+e=int(plan.ins_start(plan.VO_END)*SR); env[e:]=np.linspace(1,2.5,len(env)-e); bed[:int(.05*SR)]*=0
+out+=bed*env[:,None]
+# effects (real recordings already in the kit): logo hit, the camera shutter on the exact frame of each snap (sb's keeper), hit on OBJECTION
+P=X+'px/'
+for f,at,v,d in [(X+'hit',plan.ins_start(35.30),-9,0),(X+'shutter',plan.film(55.15),-9,0),(X+'shutter',plan.film(126.85),-9,0),(X+'hit',plan.film(164.57),-12,0),
+                 (P+'gavel',plan.film(34.86),-10,0),          # Court's in session
+                 (P+'clock',plan.ins_start(255.62),-13,2.1),  # the 2 s to decide after "Is this legal?"
+                 (P+'whistle',plan.film(289.24),-16,0),       # Curry "got whistled for traveling"
+                 (P+'gavel',plan.film(317.37),-10,0),         # OBJECTION (Charge 2)
+                 (P+'gavel',plan.film(612.3),-10,0),(P+'gavel',plan.film(631.7),-11,0),(P+'gavel',plan.film(637.3),-12,0),(P+'gavel',plan.film(677.5),-11,0),(P+'gavel',plan.film(739.7),-11,0),   # Charge 4 objections, "Sustained."
+                 (X+'shutter',plan.film(724.3),-9,0)]:        # the Hezonja snap, back again
+    x=rd(f+'.mp3')*10**(v/20)
+    if d: x=fade(x[:int(d*SR)].copy(),.02,.3)
+    put(x,at)
+out=out[:int(plan.DUR*SR)]
+subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar','48000','-ac','2','-i','-','-c:a','pcm_f32le',R+'/audio/raw.wav'],input=out.tobytes(),check=True)
+subprocess.run([sys.executable,'C:/Users/owner/G/sheroski/tools/level.py',R+'/audio/raw.wav',R+'/audio/mix.wav','-14','-1.8'],check=True)
+print(subprocess.run(f'ffmpeg -hide_banner -i "{R}/audio/mix.wav" -af ebur128=peak=true -f null -',shell=True,capture_output=True,text=True).stderr[-300:])
