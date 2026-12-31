@@ -30,14 +30,17 @@ for a,i,k,ss,d,o,s in plan.INS+[(plan.VO_END,'_',None,0,0,{},{})]:
     g=ref-(6 if s.get('crowd') else 0)-lufs(x); x*=10**(g/20); x=np.tanh(x) if np.abs(x).max()>1 else x
     put(fade(x,.05,.15),t); print(i,'at',round(t,2),'gain',round(g,1),'dB')
     if not s.get('crowd'): hush(t,d)
-# music: one bed, looped with a 1 s crossfade, 19 dB under the voice, out under clips and the hold; rings out over the end card
-m=rd(R+'/media/music/tension.mp3'); m*=10**((ref-19-lufs(m))/20); L=len(m); c=SR
-bed=np.zeros_like(out); pos=0; src=int(25*SR)
-while pos<len(bed):
-    n=min(L-src,len(bed)-pos); seg=m[src:src+n].copy()
-    if pos: seg[:c]*=np.linspace(0,1,c,dtype=np.float32)[:,None]
-    if n==L-src and pos+n<len(bed): seg[-c:]*=np.linspace(1,0,c,dtype=np.float32)[:,None]; bed[pos:pos+n]+=seg; pos+=n-c; src=int(5*SR); continue
-    bed[pos:pos+n]+=seg; pos+=n
+# music: a different cue for every section's energy (sb, 2026-12-31), ElevenLabs (tools/make_music_el.py, cue sheet music-cues.md).
+# Each cue is levelled 19 dB under the voice, starts on its section, crossfades 1.2 s into the next; out under clips and holds (env); rings out over the end card.
+CUE=[('M1',0.0),('M2',35.30),('M3',104.20),('M4',175.10),('M5',213.50),('M6',291.90),('M7a',389.38),('M7b',447.50),('M8',595.0),('M9',693.25),('M10',815.15),('M11',880.30),('M12',913.0),('M13',938.65)]
+bed=np.zeros_like(out); XF=1.2
+for k,(name,v) in enumerate(CUE):
+    a=2.55 if v==0 else plan.ins_start(v); b=(plan.ins_start(CUE[k+1][1]) if k+1<len(CUE) else plan.DUR)+XF
+    m=rd(R+f'/media/music/{name}.mp3'); m*=10**((ref-19-lufs(m))/20); n=int((b-a)*SR)
+    while len(m)<n: m=np.concatenate([m,m])   # a cue shorter than its section repeats
+    seg=m[:n].copy(); f=int(XF*SR); seg[:f]*=np.linspace(0,1,f,dtype=np.float32)[:,None]
+    if k+1<len(CUE): seg[-f:]*=np.linspace(1,0,f,dtype=np.float32)[:,None]
+    i0=int(a*SR); bed[i0:i0+len(seg)]+=seg[:len(bed)-i0]
 e=int(plan.ins_start(plan.VO_END)*SR); env[e:]=np.linspace(1,2.5,len(env)-e); bed[:int(.05*SR)]*=0
 out+=bed*env[:,None]
 # effects (real recordings already in the kit): logo hit, the camera shutter on the exact frame of each snap (sb's keeper), hit on OBJECTION
