@@ -76,7 +76,7 @@ SH=[ # ---------------- cold open
  (190.90,'r15b',143.0,{}),                             # 81 potential missed calls: Harden hit and on the floor, no whistle
  (195.30,'black',0,{'img':'r13'}),                     # 18.6 points by their math
  (198.10,'black',0,{'img':'r13'}),                     # Referees likely changed the NBA champion
- (200.90,'r15',258.0,{}),                              # the champion: the Warriors celebrate Game 7
+ (200.90,'r15',239.5,{}),     # changed the NBA champion: the last seconds, Harden on the floor                              # the champion: the Warriors celebrate Game 7
  (203.00,'black',0,{'img':'r13'}),                     # never formally sent
  (205.10,'r15b',216.0,{}),                             # argued in meetings instead
  (208.30,'r15b',58.0,{}),                              # We do not agree with their methodology
@@ -91,9 +91,10 @@ SH=[ # ---------------- cold open
  (240.40,'d1',58.55,{'r':.22,'hold':1}),             # one (58.7) on 244.6, two (58.9) on 245.4, shot (59.1) on 246.2
  (243.10,'d1',59.14,{'hold':1}),                     # Legal: the ball flies
  (244.90,'d03',4.6,{}),                               # December 2018, Utah in Houston, final minute. Watch his feet.
- (251.80,'d03',11.0,{'freeze':1}),                    # Is this legal? (+2 s hold)
- (252.22,'d03',14.53,{'r':.254,'hold':1}),            # Run it back: gather (15.0) on 257.6, one (15.2), two (15.45), three (15.65) on 260.1
- (257.70,'d03',15.92,{'r':.5,'hold':1}),              # The officials didn't call a travel (stops before the camera whip at 16.8 and the channel card at 17.6)
+ (251.80,'d03',15.30,{'freeze':1}),       # Is this legal? frozen on the third step (replay angle, feet checked frame by frame)                    # Is this legal? (+2 s hold)
+ (252.22,'d03',14.53,{'r':.135,'hold':1}),   # Run it back: gather (14.78) lands on 'gather' 254.08
+ (255.12,'d03',14.92,{'r':.25,'hold':1}),    # step 1 (14.92) on 'one', step 2 (15.10) on 'two', step 3 (15.30) on 'three'            # Run it back: gather (15.0) on 257.6, one (15.2), two (15.45), three (15.65) on 260.1
+ (257.70,'d03',15.57,{'r':.5,'hold':1}),              # The officials didn't call a travel (stops before the camera whip at 16.8 and the channel card at 17.6)
  (259.36,'d03',9.7,{'r':.3}),                          # a foul on Rubio: the live angle, the release and the contact, slowed
  (264.80,'black',0,{'img':'d5'}),                     # Iguodala tweeted at the referees' account
  (269.30,'black',0,{'img':'d6'}),                     # the refs answered him in public: "We missed this one"
@@ -131,14 +132,14 @@ SH=[ # ---------------- cold open
  (373.18,'d1',186.0,{}),                              # his step-back threes: 1.20 a shot
  (376.98,'d1',222.0,{}),                              # better than the Warriors' league-leading 1.15
  (380.28,'c11',28.0,{}),                              # That November, Westbrook was asked what he thought
- (384.88,'d10b',96.0,{}),                             # the player four franchises believed they were getting
+ (384.88,'d10b',42.0,{}),                             # the player four franchises believed they were getting
  (387.38,'d10b',117.5,{}),
  (389.38,'d10b',120.4,{'freeze':1}),                       # If you're still on this jury, SUBSCRIBE: his grin, frozen
  # ---------------- Charge 3 · the franchises
  (394.26,'p12a',30.0,{'flash':1}),                       # Four different franchises traded for James Harden: Brooklyn
  (396.00,'p12b',126.0,{'flash':1}),                      # Philadelphia
  (397.79,'r03',200.0,{'flash':1}),                       # the Clippers
- (398.99,'h12',50.0,{'flash':1}),                        # Cleveland; none of them read the scouting report
+ (398.99,'h12b',33.0,{'flash':1,'z':1.15,'x':.45,'y':.4}),                        # Cleveland; none of them read the scouting report
  (401.32,'f02',420.0,{}),                                 # trying to leave Houston: December 2020, late to camp
  (407.46,'c12w',3.3,{'frame':1}),                        # what is on tape is January 12, 2021
  (412.92,'black',0,{'img':'f3w'}),                       # two days later he was traded
@@ -221,11 +222,11 @@ SH=[ # ---------------- cold open
  (815.46,'c25',3050.0,{}),                               # Harden has testified on this himself
  (827.26,'co1',30.0,{}),                                 # hunting the call that worked in January
  (832.16,'h07',604.0,{}),                                # and trusting it to show up in May
- (835.36,'h12',133.0,{}),                                # 2026 punched a hole in the theory
- (838.76,'h12',49.75,{}),                               # Game 7 against Toronto (was Jaylon Tyson's interview)
- (842.16,'h12',53.35,{'r':.45}),                       # Harden went 11 for 13: Harden close up beside Scottie Barnes, same game
+ (835.36,'h12b',224.0,{'z':1.15,'x':.45,'y':.4}),                                # 2026 punched a hole in the theory
+ (838.76,'h12b',30.5,{'z':1.15,'x':.45,'y':.4}),                               # Game 7 against Toronto (was Jaylon Tyson's interview)
+ (842.16,'h12b',38.5,{'z':1.15,'x':.45,'y':.4}),                       # Harden went 11 for 13: Harden close up beside Scottie Barnes, same game
  (844.76,'h12',944.0,{}),                                # Cleveland won (the broadcast's own final, both logos)
- (847.16,'h12',304.0,{}),
+ (847.16,'h12b',227.5,{'z':1.15,'x':.45,'y':.4,'r':.75}),
  (852.96,'h13',20.0,{}),                                 # 30 in an overtime Game 5 against the Pistons
  (855.76,'h13',102.0,{}),                                # (his real stat line on the broadcast)
  (858.16,'h14',816.0,{}),                                # Game 7 in Detroit by 31

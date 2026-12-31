@@ -14,6 +14,7 @@ S={ # sources by shot-list ID
  'r15b':H+'R-15b rockets missed foul calls game 7 2018.mp4','h13':H+'H-13 nba harden 30 vs pistons game 5 2026.mp4','f06':H+'F-06 nba bucks at nets june 15 2021.mp4','r03b':H+'R-03b nba harden 50 vs pistons mar 5 2025.mp4','r01b':H+'R-01b nba harden 60 vs magic 2018 FULL GAME.mp4',
  'd1':H+'D-1 harden step backs 2018-19.mp4','f05':H+'F-05 nba bucks at nets june 5 2021.mp4','f07':H+'F-07 nba bucks at nets game 7 june 19 2021.mp4','h01b':H+'H-01b nba celtics at 76ers game 6 2023.mp4','h03':H+'H-03 nba harden 45 game 4 2015.mp4','h04':H+'H-04 harden 13 turnovers game 5 2015.mp4','h06':H+'H-06 espn all 27 missed threes game 7 2018.mp4',
  'h10':H+'H-10 clippers at nuggets game 7 2025 FULL GAME.mp4','h14':H+'H-14 nba cavaliers at pistons game 7 2026.mp4','h15':H+'H-15 nba extended knicks at cavaliers game 4 2026.mp4',
+ 'h12b':H+'dl-h12b/H-12b courtvision harden game 7 raptors 2026.mp4',
  'v01':H+'V-01 nba harden wins 2018 mvp.mp4','v02':H+'V-02 nba 75 team ceremony.mp4','v03':H+'V-03 espn harden passes shaq 9th.mp4','v04':H+'V-04 nba harden passes isiah thomas assists dec 2026.mp4',
  'c17':H+'CLIP17 nba 76ers at celtics game 1 2023.mp4','c18':H+'CLIP18 nba overtime ending celtics 76ers game 4 2023.mp4','c19':H+'CLIP19 espn stephen a harden shave beard sportscenter.mp4',
  'c21':H+'CLIP21 gils arena defends harden playoff failure.mp4','c22':H+'CLIP22 nightcap unc iso joe call harden trash.mp4','c23':H+'CLIP23 harden postgame after knicks sweep.mp4',
@@ -45,16 +46,15 @@ INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are y
  (412.62,'CLIP 12','c12', 0.00,12.20,{'z':1.0},{}),                   # Harden: "this situation is crazy... something that I don't think can be fixed. So yeah, thanks." and the walk-out
  (481.52,'CLIP 13','c13',248.60,10.20,{'z':1.0},{}),                  # Embiid: "I've never had it really at any point in my career, to that level... someone else that can attract double teams"
  (488.62,'CLIP 14','c14', 6.80,11.50,{'z':1.0},{}),                   # Embiid: "everybody expected the Houston James Harden, but that's not who he is anymore. He's more of a playmaker."
- (498.02,'QUOTE 15',None,0,  4.50,{},{'quiet':1}),                    # no video exists: his words in the quote type, the music carries it
+ (498.02,'QUOTE 15','c13',258.90,3.60,{'z':1.0},{'quiet':1}),                    # no video exists: his words in the quote type, the music carries it
  # CLIP 26 (Arenas, $150M) cut: third Gil's Arena clip, and its line has no picture of its own
  #(509.92,'CLIP 26','c26',17.00,13.10,{'frame':1},{}),                 # Arenas: "it's been at least 150 million that he's left on the table trying to win the championship" (his estimate)
  (529.72,'CLIP 16','c16', 0.00, 6.40,{'z':1.0},{}),                   # Harden: "Daryl Morey is a liar, and I will never be a part of an organization that he's a part of."
- (529.73,'T7','black',0, 6.00,{'img':'t7'},{'quiet':1}),              # Kyrie's real reply under Woj's tweet, read in silence
+ (529.73,'T7','black',0, 3.50,{'img':'t7'},{'quiet':1}),              # Kyrie's real reply under Woj's tweet, read in silence
  (620.22,'CLIP 17','c17',535.50,10.20,{'z':1.0},{}),                 # Game 1 2023: "Harden's got forty-five! Time out, Boston!"
  (624.80,'CLIP 18','c18',230.80,11.20,{'z':1.0},{}),                 # Game 4 2023 overtime: out to Harden for the three
  (646.12,'CLIP 19','c19',193.40,10.40,{'z':1.0},{}),                 # Stephen A.: "so awful, so bad, he should actually shave his beard so he could hide his identity"
- (693.26,'T8','black',0, 3.00,{'img':'t8'},{'quiet':1}),             # Shea Serrano's real tweet, read in silence after StatMuse's
- (815.15,'YT21','black',0, 1.20,{'img':'yt21'},{'quiet':1}),
+  (815.15,'YT21','black',0, 1.20,{'img':'yt21'},{'quiet':1}),
  (815.16,'CLIP 21','c21', 7.10,11.70,{'z':1.0},{}),                  # Arenas: "you know what you're looking for to paint the picture you want to paint"
  (826.96,'CLIP 25','c25',3078.10,15.20,{'z':1.0},{}),                # Harden: "long story short, it's for nothing. I lost a lot of money and I lost a lot of swagger"
  (874.35,'YTNC','black',0, 1.20,{'img':'ytnc'},{'quiet':1}),
@@ -62,8 +62,8 @@ INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are y
  (876.86,'CLIP 23','c23',200.30, 6.20,{'z':1.0},{}),                 # Harden: "I think I did pretty good... I don't grade myself off shot making"
  (879.91,'CLIP 24','c24e',29.20,19.80,{'z':1.0},{}),                 # Mitchell: "I think we ignore leadership by him... the human... the empowerment"
  # breathers (sb, 2026-12-31: "let certain moments breathe to land harder"): the narrator stops, the real broadcast plays with its own sound
- (202.95,'AIR 1','r15',251.50,6.70,{'z':1.0},{}),                    # 2018 Game 7 call: "This crowd has stunned... the 65-win Rockets..."
- (612.60,'AIR 2','h01c',527.60,10.40,{'z':1.0},{}),                  # 2023 Game 7 call: "...the MVP... They've fallen short, not closed out"
+ (202.95,'AIR 1','r15',241.60,9.40,{'z':1.0},{}),                    # 2018 Game 7 call: "This crowd has stunned... the 65-win Rockets..."
+ #(612.60,'AIR 2','h01c',527.60,10.40,{'z':1.0},{}),   # cut (sb: the objection after it came too late)                  # 2023 Game 7 call: "...the MVP... They've fallen short, not closed out"
  (676.85,'AIR 5','h06',155.00,7.10,{'z':1.0},{}),                   # 2018 Game 7 call during the 27 misses: "Cannot find the range. Is there a point... where you stop shooting?"
  (693.25,'AIR 3','h07',646.40,9.20,{'z':1.0},{}),                    # 2025 Game 7 call: "Christie got it. Denver dominates Game 7, on to the second round"
  (781.05,'AIR 4','h10',2184.30,9.40,{'z':1.0},{}),                   # the film-room play at full speed with the real call: "step-back... off... Westbrook... to the line"

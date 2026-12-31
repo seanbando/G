@@ -28,14 +28,13 @@
     { img: 'f8p', vo: 465.77, keys: [[0, [0, 0, 2000, 1500]]] },
     { img: 'f10j', vo: 471.07, keys: [[0, [0, 0, 2400, 1600]]] },
     { img: 'f10p', vo: 510.37, keys: [[0, [0, 0, 1800, 1200]]] },
-    { img: 't7', vo: 529.73, ins: 1, keys: [[0, [0, 0, 744, 958]]] },                                                                  // Kyrie's reply under Woj's tweet (Aug 14, 2023)
+    { img: 't7', vo: 529.73, ins: 1, keys: [[0, [0, 560, 744, 900]]] },                                                                  // Kyrie's reply under Woj's tweet (Aug 14, 2023)
     { img: 'f14c', vo: 530.17, keys: [[0, [100, 80, 1600, 760]]], marks: [[530.72, 536, 876, 438, 60], [536.52, 1146, 1374, 512, 60], [536.82, 164, 580, 584, 60]] },   // CBS: fined $100K... NBPA to challenge ruling
     { img: 'f14c', vo: 541.82, keys: [[0, [100, 520, 1300, 760]]], marks: [[542.72, 164, 838, 642, 32]] },                                // "Harden says Morey promised him he would be traded"
     { img: 'f18', vo: 556.32, keys: [[0, [0, 0, 1280, 720]]] },
     { img: 'h5b', vo: 661.07, keys: [[0, [0, 0, 1656, 753]]] },                                                                         // Lil B, May 28, 2015
     { img: 'h5c', vo: 666.30, keys: [[0, [0, 0, 1656, 825]]] },                                                                         // "lift the curse... world record for turnovers"
     { img: 't1', vo: 688.71, keys: [[0, [0, 0, 744, 746]]] },                                                                           // StatMuse, May 3, 2025
-    { img: 't8', vo: 693.26, ins: 1, keys: [[0, [0, 0, 744, 1046]]] },                                                                 // Shea Serrano, same night
     { img: 'h8', vo: 693.71, keys: [[0, [500, 100, 1700, 1360]]] },                                                                     // Haberstroh: "The mystery of James Harden's Game 7s"
     { img: 'yt4', vo: 137.47, ins: 1, keys: [[0, [0, 0, 1376, 862]]] },                                                               // Gil's Arena page, before CLIP 4
     { img: 'yt21', vo: 815.15, ins: 1, keys: [[0, [0, 0, 1376, 862]]] },                                                              // Gil's Arena page, before CLIP 21
@@ -64,7 +63,9 @@
   }
   function type(t) {
     // the four objections (sb: "keep the objections since viewers dont know when they're coming"): never the same look twice
-    typed(t, F(447.85), F(449.20), 'Objection.', W / 2, 980, 72);                                        // typed out like a court stenographer
+    typed(t, F(447.85), F(449.20), 'Objection.', W / 2, 980, 72);
+    land(t, F(313.88), F(314.70), 'OBJECTION!', W / 2, 170, 110, { align: 'center', sx: 1.5, ls: 4 });                  // stretched wide across the top
+    serif(t, F(631.96), F(632.80), 'Objection!', 160, 560, 170, { w: 700 });                                              // the big italic one                                        // typed out like a court stenographer
     if (t >= F(612.62) && t < F(613.80)) { const k = cl((t - F(612.62)) / .12); g.save(); g.translate((1 - k) * 14 * Math.sin(t * 90), 0); shade(t, F(612.62), F(613.80), 'c', .45); land(t, F(612.62), F(613.80), 'OBJECTION!', W / 2, 620, 250, { align: 'center', from: 2 }); g.restore(); }   // slammed in with the gavel, one shake
     if (t >= F(677.01) && t < F(678.30)) { shade(t, F(677.01), F(678.30), 'r', .5); land(t, F(677.01), F(678.30), 'OBJECTION', 1700, 110, 150, { rot: Math.PI / 2, ls: 14 }); }   // down the right edge
     serif(t, F(739.21), F(740.60), '…objection.', 1840, 1040, 38, { align: 'right', a: .85 });           // a tired whisper in the corner, the fourth time
@@ -104,7 +105,7 @@
     if (t >= F(62.76) && t < F(63.60)) { shade(t, F(62.76), F(63.60), 'r', .55); land(t, F(62.76), F(63.60), 'FOUL.', 1810, 720, 380, { from: 1.8, align: 'right' }); }
     // 18 free throws, one miss: the 8 gives way to a 7
     shade(t, F(75.14), F(78.00), 'r', .55);
-    land(t, F(76.40), F(78.00), '17', 1800, 640, 400, { align: 'right', from: 1.15 }); serif(t, F(76.40), F(78.00), 'of 18. one miss.', 1790, 730, 52, { align: 'right' });
+    tally(t, F(75.14), F(75.14), F(78.00), 18, 1, 1180, 700); serif(t, F(76.40), F(78.00), '18 free throws. one miss.', 1180, 790, 52);
     // after the 2025 All-Star break: 26 and the next best at 11, small
     shade(t, F(83.96), F(86.30), 'l', .5); land(t, F(83.96), F(86.30), '26', 140, 700, 520, { col: BONE }); serif(t, F(84.74), F(86.30), 'fouls on threes', 160, 800, 54);
     serif(t, F(86.60), F(89.20), 'nobody else more than', 140, 930, 34); land(t, F(88.18), F(89.20), '11', 560, 935, 120);
@@ -142,7 +143,7 @@
     if (t >= F(434.44) && t < F(440.17)) { shade(t, F(434.44), F(440.17), 't', .65); const B = [[434.44, '53', 'MIN'], [435.96, '22', 'PTS'], [437.20, '9', 'REB'], [438.18, '9', 'AST']];
       B.forEach(([v, n, l], i) => { land(t, F(v), F(440.17), n, 160 + i * 360, 260, 170); land(t, F(v) + .05, F(440.17), l, 170 + i * 360, 320, 40, { ls: 10, from: 1, a: .8 }); });
     }
-    if (t >= F(491.29) && t < F(498.02)) { shade(t, F(491.29), Q15, 'r', .55); land(t, F(491.29), Q15, '$47M', 1800, 560, 260, { align: 'right' }); strike(t, F(493.60), 1800 - 560, 1800, 470); land(t, F(493.83), Q15, '−$15M', 1800, 760, 150, { align: 'right', col: RED }); serif(t, F(494.32), Q15, 'so Philly could sign two more', 1790, 840, 44, { align: 'right' }); }
+    if (t >= F(491.29) && t < Q15) { shade(t, F(491.29), Q15, 'r', .55); land(t, F(491.29), Q15, '$47M', 1800, 560, 260, { align: 'right' }); strike(t, F(493.60), 1800 - 560, 1800, 470); land(t, F(493.83), Q15, '−$15M', 1800, 760, 150, { align: 'right', col: RED }); serif(t, F(494.32), Q15, 'so Philly could sign two more', 1790, 840, 44, { align: 'right' }); }
     if (t >= Q15 && t < Q15 + 4.5) { shade(t, Q15, Q15 + 4.5, 'c', .62); const L = ['“Sign who we needed to sign', 'and give me whatever', 'is left over.”'];
       L.forEach((l, i) => serif(t, Q15 + .25 + i * .9, Q15 + 4.5, l, W / 2, 440 + i * 110, 84, { align: 'center' })); }
     serif(t, F(547.91), F(549.22), 'never proven.', 1780, 1000, 70, { align: 'right' });
@@ -186,7 +187,7 @@
   function statCard(t) {
     const a = F(707.11), b = F(716.11); if (t < a || t >= b) return; const p = eo((t - a) / .3), x = 1060, y = 230, w = 780, rh = 150;
     shade(t, a, b, 'r', .55); g.save(); g.globalAlpha = p; g.translate((1 - p) * 40, 0);
-    g.fillStyle = 'rgba(10,10,14,.82)'; g.fillRect(x, y, w, 150 + rh * 3); g.fillStyle = ROCK; g.fillRect(x, y, 8, 150 + rh * 3);
+    g.fillStyle = 'rgba(10,10,14,.82)'; g.fillRect(x, y, w, 150 + rh * 3); 
     g.font = `34px ${K.ANTON}`; g.letterSpacing = '6px'; g.fillStyle = BONE; g.textAlign = 'left'; g.fillText('JAMES HARDEN · GAME 7s', x + 48, y + 64);
     g.letterSpacing = '0px'; g.font = `italic 500 28px ${K.SERIF}`; g.fillStyle = 'rgba(241,237,227,.7)'; g.fillText('rank among 95 players with 5+ Game 7s since 1983-84', x + 48, y + 108); g.restore();
     const R = [[709.13, '1ST', 'STEALS', ''], [710.61, '4TH', 'ASSISTS', 'ahead of Jokic, Bird and LeBron'], [713.97, 'T-', 'BLOCKS', 'tied with Tim Duncan']];
