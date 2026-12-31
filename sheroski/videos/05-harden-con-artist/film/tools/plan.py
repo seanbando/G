@@ -60,6 +60,11 @@ INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are y
  (874.36,'CLIP 22','c22',327.70,10.80,{'z':1.0},{}),                 # Nightcap: six turnovers, five buckets, "the sixth game in which he's had more turnovers than buckets"
  (876.86,'CLIP 23','c23',200.30, 6.20,{'z':1.0},{}),                 # Harden: "I think I did pretty good... I don't grade myself off shot making"
  (879.91,'CLIP 24','c24e',29.20,19.80,{'z':1.0},{}),                 # Mitchell: "I think we ignore leadership by him... the human... the empowerment"
+ # breathers (sb, 2026-12-31: "let certain moments breathe to land harder"): the narrator stops, the real broadcast plays with its own sound
+ (202.95,'AIR 1','r15',251.50,6.70,{'z':1.0},{}),                    # 2018 Game 7 call: "This crowd has stunned... the 65-win Rockets..."
+ (612.60,'AIR 2','h01c',527.60,10.40,{'z':1.0},{}),                  # 2023 Game 7 call: "...the MVP... They've fallen short, not closed out"
+ (693.25,'AIR 3','h07',646.40,9.20,{'z':1.0},{}),                    # 2025 Game 7 call: "Christie got it. Denver dominates Game 7, on to the second round"
+ (781.05,'AIR 4','h10',2184.30,9.40,{'z':1.0},{}),                   # the film-room play at full speed with the real call: "step-back... off... Westbrook... to the line"
  (VO_END,'END',None,0,2.5,{},{'mute':1})]
 INS.sort(key=lambda i:i[0])   # the mix walks the inserts in VO order
 SKIP=[(502.22,510.37),(559.27,576.92),(587.20,589.51),(790.51,794.95)]   # + Arenas's $150M setup (CLIP 26 cut), the ballroom story and its callback (no real footage of it)   # also: "Harden's old teammate Patrick Beverley said it on his podcast" (CLIP 20 has no video)  # VO left out: "A few games into that season, his own coach stepped up to a microphone." (CLIP 5 missing; CLIP 6's question covers it)

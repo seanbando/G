@@ -77,7 +77,7 @@ SH=[ # ---------------- cold open
  (195.30,'black',0,{'img':'r13'}),                     # 18.6 points by their math
  (198.10,'black',0,{'img':'r13'}),                     # Referees likely changed the NBA champion
  (200.90,'r15',258.0,{}),                              # the champion: the Warriors celebrate Game 7
- (202.60,'black',0,{'img':'r13'}),                     # never formally sent
+ (203.00,'black',0,{'img':'r13'}),                     # never formally sent
  (205.10,'r15b',216.0,{}),                             # argued in meetings instead
  (208.30,'r15b',58.0,{}),                              # We do not agree with their methodology
  # ---------------- Charge 2 · the defenders
@@ -186,7 +186,7 @@ SH=[ # ---------------- cold open
  (600.17,'h01a',300.0,{}),                               # three games, three fourth quarters, zero points
  (604.17,'h01b',300.0,{}),                               # Boston 2023, games 5, 6 and 7
  (608.17,'h01c',536.0,{}),                               # 32 minutes of fourth quarter without a point (Harden on the bench, hand over his face)
- (612.57,'c17',400.0,{}),                                # OBJECTION. Game 1, Embiid out, Harden dropped 45 in Boston
+ (612.65,'c17',400.0,{}),                                # OBJECTION. Game 1, Embiid out, Harden dropped 45 in Boston
  (620.37,'c18',0.0,{}),                                  # Game 4, back in Philly
  (624.85,'h01c',300.0,{}),                               # Game 7: 9 on 3 of 11
  (628.72,'h01c',420.0,{}),                               # a 24-point loss
@@ -214,7 +214,7 @@ SH=[ # ---------------- cold open
  (739.21,'h07',620.0,{}),                                # OBJECTION. Do the math
  (752.99,'h10',2170.0,{}),                               # stop counting whistles and watch one possession
  (756.35,'h10',2176.0,{'r':.68}),                        # Denver, Game 7, 2025: the whole possession runs, matched to the words (Westbrook on the hip, the shot, no whistle, the run-out)
- (780.77,'h10',2186.0,{'freeze':1}),                     # Harden never got back to box him out
+ (781.10,'h10',2186.0,{'freeze':1}),                     # Harden never got back to box him out
  (785.83,'h10',2245.0,{}),                               # a one-possession game turned into a bigger one
  (794.95,'c21',0.0,{}),                                  # a defense nobody expected: Arenas
  (806.46,'c21',20.0,{}),                                 # 55 games, against 9, 8 and 4
