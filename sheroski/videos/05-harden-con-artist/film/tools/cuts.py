@@ -21,7 +21,7 @@ SH=[ # ---------------- cold open
  (26.70,'black',0,{'img':'morey','blur':1}),           # a GM who traded for him twice
  (33.30,'r01',156.0,{}),                               # You're the jury. Court's in session.
  # ---------------- Charge 1 (after the title insert)
- (35.30,'r01',6.0,{}),                                 # Exhibit one is a single possession
+ (35.38,'r01',6.0,{}),                                 # Exhibit one is a single possession
  (41.00,'r01',48.0,{}),                                # January 30th, 2018, Houston against Orlando
  (45.00,'r01',170.9,{}),                               # sitting on 56
  (47.45,'r01',173.0,{}),                               # Hezonja closes out on him behind the arc
@@ -60,7 +60,7 @@ SH=[ # ---------------- cold open
  (143.38,'c7',18.9,{}),                                # the leans and hooks and flails (Nets at Bulls, Nov 2021: the cut-through the call let go)
  (148.03,'co1',90.0,{}),                               # Reporters nicknamed it the Harden Rule (the moves it was named for)
  (152.24,'c6o',10.0,{'frame':1,'cut':(.085,.06)}),       # the Zoom bar (Recording / Remove Pin) and the 'Nets PR' tag trimmed off. Then reporters put the question to Harden himself
- (154.45,'f06',492.0,{}),                              # The free throws dried up: Harden alone at the line, close up
+ (154.58,'f06',492.0,{}),                              # The free throws dried up: Harden alone at the line, close up
  (157.15,'c7',0.0,{'r':.32}),                          # when a ref finally gave him one (runs straight into CLIP 7)
  (160.65,'c7',12.6,{'freeze':1}),                      # Objection.
  (161.80,'black',0,{'img':'r10'}),                     # The rulebook never changed
@@ -92,7 +92,7 @@ SH=[ # ---------------- cold open
  (243.10,'r01',191.22,{'hold':1}),              # legal: the ball goes in                     # Legal: the ball flies
  (244.90,'d03',4.6,{}),                               # December 2018, Utah in Houston, final minute. Watch his feet.
  (251.80,'d03',15.30,{'freeze':1}),       # Is this legal? frozen on the third step (replay angle, feet checked frame by frame)                    # Is this legal? (+2 s hold)
- (252.22,'d03',14.53,{'r':.135,'hold':1}),   # Run it back: gather (14.78) lands on 'gather' 254.08
+ (252.47,'d03',14.564,{'r':.135,'hold':1}),   # Run it back: gather (14.78) lands on 'gather' 254.08
  (255.12,'d03',14.92,{'r':.25,'hold':1}),    # step 1 (14.92) on 'one', step 2 (15.10) on 'two', step 3 (15.30) on 'three'            # Run it back: gather (15.0) on 257.6, one (15.2), two (15.45), three (15.65) on 260.1
  (257.70,'d03',15.57,{'r':.5,'hold':1}),              # The officials didn't call a travel (stops before the camera whip at 16.8 and the channel card at 17.6)
  (259.36,'d03',9.7,{'r':.3}),                          # a foul on Rubio: the live angle, the release and the contact, slowed

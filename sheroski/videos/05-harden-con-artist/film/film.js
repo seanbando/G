@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   const K = window.KIT, { g, W, H, F, INS, DUR, cl, eo, lerp, land, serif, shade, words, page, flash, missing, BONE, RED, ROCK } = K;
-  const TITLE = INS(35.30), END = INS(880.36), Q15 = INS(498.02);
+  const TITLE = INS(35.37), END = INS(880.36), Q15 = INS(498.17);
   // the real screenshots: where the camera looks (image pixels) and which words get the red pen
   const PAGES = [   // vo: the VO second the screenshot shot starts
     { img: 'r13', vo: 22.90, blur: 1, keys: [[0, [820, 240, 1800, 760]]] },
@@ -37,8 +37,8 @@
     { img: 't1', vo: 688.71, keys: [[0, [0, 0, 744, 746]]] },                                                                           // StatMuse, May 3, 2025
     { img: 'h8', vo: 693.71, keys: [[0, [500, 100, 1700, 1360]]] },                                                                     // Haberstroh: "The mystery of James Harden's Game 7s"
     { img: 'yt4', vo: 137.47, ins: 1, keys: [[0, [0, 0, 1376, 862]]] },                                                               // Gil's Arena page, before CLIP 4
-    { img: 'yt21', vo: 815.15, ins: 1, keys: [[0, [0, 0, 1376, 862]]] },                                                              // Gil's Arena page, before CLIP 21
-    { img: 'ytnc', vo: 874.35, ins: 1, keys: [[0, [0, 0, 1376, 862]]] },                                                              // Nightcap page, before CLIP 22
+    { img: 'yt21', vo: 815.19, ins: 1, keys: [[0, [0, 0, 1376, 862]]] },                                                              // Gil's Arena page, before CLIP 21
+    { img: 'ytnc', vo: 874.38, ins: 1, keys: [[0, [0, 0, 1376, 862]]] },                                                              // Nightcap page, before CLIP 22
   ];
   const pageFor = s => PAGES.find(p => p.img === s.o.img && Math.abs((p.ins ? INS(p.vo) : F(p.vo)) - s.t0) < .05);
   const WD = (s, t0) => s.split(' ').map((w, i, a) => [w, t0[i]]);
@@ -150,12 +150,12 @@
     // ---- Charge 4
     // Stephen A. (CLIP 19) and Nightcap (CLIP 22): offsets are seconds into each clip, read off the clip's own audio
     testimony(t, INS(646.12), INS(646.12) + 10.4, [[1.14, '“so awful,”', 560, 230, 62], [2.64, '“so bad,”', 1360, 230, 62, { align: 'right' }], [5.02, '“shave his beard”', W / 2, 400, 128, { align: 'center' }], [6.66, '“…hide his identity.”', W / 2, 480, 52, { align: 'center', a: .9 }]], 't');
-    testimony(t, INS(874.36), INS(874.36) + 10.8, [[0.68, '“six turnovers”', 300, 800, 62], [5.96, '“five.”', 1620, 800, 62, { align: 'right' }], [8.82, '“more turnovers than buckets.”', W / 2, 920, 96, { align: 'center' }]], 'b');
+    testimony(t, INS(874.39), INS(874.39) + 10.8, [[0.68, '“six turnovers”', 300, 800, 62], [5.96, '“five.”', 1620, 800, 62, { align: 'right' }], [8.82, '“more turnovers than buckets.”', W / 2, 920, 96, { align: 'center' }]], 'b');
     if (t >= F(602.72) && t < F(604.17)) { shade(t, F(602.72), F(604.17), 'c', .55); hollow(t, F(602.72), F(604.17), '0', W / 2, 700, 560); serif(t, F(602.92), F(604.17), 'fourth-quarter points', W / 2, 800, 52, { align: 'center' }); }
     if (t >= F(628.92) && t < F(632.02)) { shade(t, F(628.92), F(632.02), 'r', .55); dots(t, F(628.92), F(632.02), 11, 3, 1790, 560); serif(t, F(629.90), F(632.02), '3 of 11 in Game 7', 1790, 660, 54, { align: 'right' }); }
     serif(t, F(637.62), F(638.62), 'Sustained.', W / 2, 560, 130, { align: 'center' });
     shade(t, F(655.94), F(658.93), 'l', .55); land(t, F(655.94), F(658.93), '13', 120, 640, 400, { col: RED }); serif(t, F(656.62), F(658.93), 'turnovers, a playoff record', 140, 740, 50);
-    if (t >= F(673.01) && t < INS(676.85)) { shade(t, F(673.01), INS(676.85), 'b', .6); tally(t, F(673.01), F(675.21), INS(676.85), 27, 10, 120, 930); serif(t, F(673.81), INS(676.85), '27 threes missed in a row', 124, 1040, 46); serif(t, F(675.61), INS(676.85), 'ten of them his', 760, 1040, 46, { col: '#FF6B6B' }); }
+    if (t >= F(673.01) && t < INS(676.81)) { shade(t, F(673.01), INS(676.81), 'b', .6); tally(t, F(673.01), F(675.21), INS(676.81), 27, 10, 120, 930); serif(t, F(673.81), INS(676.81), '27 threes missed in a row', 124, 1040, 46); serif(t, F(675.61), INS(676.81), 'ten of them his', 760, 1040, 46, { col: '#FF6B6B' }); }
     statCard(t);
     // .433 then .29: a chart that builds as it's said (sb's list #9). The second bar starts at the first one's height and drops; the lost part burns off red.
     if (t >= F(731.51) && t < F(739.21)) { const a = F(731.51), b = F(739.21), d = F(735.71), e = F(737.11); shade(t, a, b, 'c', .62);
@@ -176,7 +176,7 @@
     if (t >= F(747.71) && t < F(752.99)) { shade(t, F(747.71), F(752.99), 'c', .6); land(t, F(747.71), F(752.99), '< ½ point', W / 2, 600, 200, { align: 'center' }); serif(t, F(748.91), F(752.99), 'over seven games', W / 2, 700, 54, { align: 'center' }); }
     serif(t, F(770.70), F(773.97), 'no whistle.', 1780, 980, 90, { align: 'right' });   // over the live play, which keeps running
     if (t >= F(785.83) && t < F(790.51)) { shade(t, F(785.83), F(790.51), 'b', .6); land(t, F(785.83), F(790.51), '−5', 140, 960, 220); land(t, F(788.41), F(790.51), '−7', 520, 960, 220, { col: RED }); serif(t, F(786.02), F(790.51), 'Clippers 43, Denver 48... then 50', 150, 1030, 40); }
-    if (t >= F(807.56) && t < F(815.16) && !(t >= INS(815.15) && t < INS(815.15) + 1.2)) {   // stands down for the page beat, back over his clip
+    if (t >= F(807.56) && t < F(815.16) && !(t >= INS(815.19) && t < INS(815.19) + 1.2)) {   // stands down for the page beat, back over his clip
  shade(t, F(807.56), F(815.16), 'b', .65); land(t, F(807.56), F(815.16), '55', 140, 900, 280); serif(t, F(808.06), F(815.16), 'playoff games, five makes or fewer', 150, 980, 40);
       [[811.76, '9', 'LeBron'], [812.96, '8', 'Curry'], [814.06, '4', 'Durant']].forEach(([v, n, l], i) => { land(t, F(v), F(815.16), n, 900 + i * 300, 900, 160); serif(t, F(v) + .1, F(815.16), l, 905 + i * 300, 980, 40); }); }
     shade(t, F(842.66), F(844.76), 'r', .55); land(t, F(842.66), F(844.76), '11-13', 1800, 620, 220, { align: 'right' }); serif(t, F(843.36), F(844.76), 'at the line, Game 7', 1790, 710, 48, { align: 'right' });

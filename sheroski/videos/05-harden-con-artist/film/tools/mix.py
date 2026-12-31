@@ -45,9 +45,9 @@ e=int(plan.ins_start(plan.VO_END)*SR); env[e:]=np.linspace(1,2.5,len(env)-e); be
 out+=bed*env[:,None]
 # effects (real recordings already in the kit): logo hit, the camera shutter on the exact frame of each snap (sb's keeper), hit on OBJECTION
 P=X+'px/'
-for f,at,v,d in [(X+'hit',plan.ins_start(35.30),-9,0),(X+'shutter',plan.film(55.15),-9,0),(X+'shutter',plan.film(126.78),-9,0),(X+'hit',plan.film(161.07),-12,0),
+for f,at,v,d in [(X+'hit',plan.ins_start(35.37),-9,0),(X+'shutter',plan.film(55.15),-9,0),(X+'shutter',plan.film(126.78),-9,0),(X+'hit',plan.film(161.07),-12,0),
                  (P+'gavel',plan.film(34.86),-10,0),          # Court's in session
-                 (P+'clock',plan.ins_start(252.12),-13,2.1),  # the 2 s to decide after "Is this legal?"
+                 (P+'clock',plan.ins_start(252.42),-13,2.1),  # the 2 s to decide after "Is this legal?"
                  (P+'whistle',plan.film(285.74),-16,0),       # Curry "got whistled for traveling"
                  (P+'gavel',plan.film(313.87),-10,0),         # OBJECTION (Charge 2)
                  (P+'gavel',plan.film(612.62),-10,0),(P+'gavel',plan.film(632.02),-11,0),(P+'gavel',plan.film(637.62),-12,0),(P+'gavel',plan.film(677.01),-11,0),(P+'gavel',plan.film(739.21),-11,0),   # Charge 4 objections, "Sustained."
