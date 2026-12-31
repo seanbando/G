@@ -48,7 +48,15 @@ for f,at,v,d in [(X+'hit',plan.ins_start(35.30),-9,0),(X+'shutter',plan.film(55.
                  (P+'whistle',plan.film(285.74),-16,0),       # Curry "got whistled for traveling"
                  (P+'gavel',plan.film(313.87),-10,0),         # OBJECTION (Charge 2)
                  (P+'gavel',plan.film(612.62),-10,0),(P+'gavel',plan.film(632.02),-11,0),(P+'gavel',plan.film(637.62),-12,0),(P+'gavel',plan.film(677.01),-11,0),(P+'gavel',plan.film(739.21),-11,0),   # Charge 4 objections, "Sustained."
-                 (X+'shutter',plan.film(723.81),-9,0),(P+'gavel',plan.film(913.55),-9,0),(P+'gavel',plan.film(976.00),-8,0)]:        # the Hezonja snap, back again
+                 (X+'shutter',plan.film(723.81),-9,0),(P+'gavel',plan.film(913.55),-9,0),(P+'gavel',plan.film(976.00),-8,0),
+                 (X+'whoosh',plan.film(35.87),-22,0),(X+'stamp',plan.film(35.87)+.42,-17,.5),
+                 (X+'whoosh',plan.film(213.69),-22,0),(X+'stamp',plan.film(213.69)+.42,-17,.5),
+                 (X+'whoosh',plan.film(394.68),-22,0),(X+'stamp',plan.film(394.68)+.42,-17,.5),
+                 (X+'whoosh',plan.film(595.02),-22,0),(X+'stamp',plan.film(595.02)+.42,-17,.5),
+                 (X+'stamp',plan.film(915.9),-13,.6),
+                 (X+'stamp',plan.film(920.5),-13,.6),
+                 (X+'stamp',plan.film(928.1),-13,.6),
+                 (X+'stamp',plan.film(933.4),-13,.6)]:   # charge cards and verdict strips (sb, 2026-12-31)        # the Hezonja snap, back again
     x=rd(f+'.mp3')*10**(v/20)
     if d: x=fade(x[:int(d*SR)].copy(),.02,.3)
     put(x,at)
