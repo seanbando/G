@@ -139,7 +139,7 @@ SH=[ # ---------------- cold open
  (394.26,'p12a',30.0,{'flash':1}),                       # Four different franchises traded for James Harden: Brooklyn
  (396.00,'p12b',126.0,{'flash':1}),                      # Philadelphia
  (397.79,'r03',200.0,{'flash':1}),                       # the Clippers
- (398.99,'h12b',33.0,{'flash':1,'z':1.15,'x':.45,'y':.4}),                        # Cleveland; none of them read the scouting report
+ (398.99,'h12b',33.0,{'flash':1,'z':1.3,'x':.4,'y':.45}),                        # Cleveland; none of them read the scouting report
  (401.32,'f02',420.0,{}),                                 # trying to leave Houston: December 2020, late to camp
  (407.46,'c12w',3.3,{'frame':1}),                        # what is on tape is January 12, 2021
  (412.92,'black',0,{'img':'f3w'}),                       # two days later he was traded
@@ -173,20 +173,20 @@ SH=[ # ---------------- cold open
  (519.32,'h01c',300.0,{}),                               # Philly kept him
  (523.72,'c16e',20.0,{}),                                # days later, an Adidas event in China
  (530.17,'black',0,{'img':'f14c'}),                      # fined $100,000; the players union challenged it (clean CBS capture)
- (538.22,'h01a',300.0,{}),                               # his side, as Shams Charania reported it
+ (538.22,'c1',27.2,{'z':1.35}),                          # his side (2023 sit-down, Harden alone; was Tatum), as Shams Charania reported it
  (541.82,'black',0,{'img':'f14c'}),                      # Morey told him he'd trade him quickly; never proven
  (549.22,'c16e',2.0,{}),                                 # the man on trial for conning everybody said he got conned
  (554.12,'r03',260.0,{}),                                # ten weeks later he was a Clipper
  (556.32,'black',0,{'img':'f18'}),                       # then came Cleveland, this February, for Darius Garland
  (576.92,'d1',98.0,{}),                                  # the prosecution: paid for the Houston Harden
- (582.42,'h12',800.0,{}),                                # the defense: a playmaker who'd take less money
+ (582.42,'r03',184.6,{}),                                # the defense (Harden takes it end to end, Clippers 2025; was a dunk by someone else): a playmaker who'd take less money
  (589.57,'d1',260.0,{}),                                 # and they paid for the highlight tape anyway
  (591.87,'h07',100.0,{}),                                # the tape gets tested in May
  # ---------------- Charge 4 · himself
  (595.02,'h13',104.0,{}),                                # the victim might be Harden himself
- (600.17,'h01a',300.0,{}),                               # three games, three fourth quarters, zero points
- (604.17,'h01b',300.0,{}),                               # Boston 2023, games 5, 6 and 7
- (608.17,'h01c',536.0,{}),                               # 32 minutes of fourth quarter without a point (Harden on the bench, hand over his face)
+ (600.17,'h01a',169.0,{'r':.45,'z':1.3,'x':.5,'y':.15}),                        # three games (Harden close-up, Game 5 in Boston), three fourth quarters, zero points
+ (604.17,'h01a',170.75,{'freeze':1,'z':1.3,'x':.4,'y':.15}),  # Boston 2023: held on him while the fourth-quarter board builds, games 5, 6 and 7
+ (608.17,'h01c',534.45,{'r':.55,'z':1.2,'x':0,'y':.3}),                       # 32 minutes without a point: Harden on the bench, Game 7, 2:36 left (was Jaylen Brown)
  (612.65,'c17',400.0,{}),                                # OBJECTION. Game 1, Embiid out, Harden dropped 45 in Boston
  (620.37,'c18',0.0,{}),                                  # Game 4, back in Philly
  (624.85,'h01c',300.0,{}),                               # Game 7: 9 on 3 of 11
@@ -222,11 +222,11 @@ SH=[ # ---------------- cold open
  (815.46,'c25',3050.0,{}),                               # Harden has testified on this himself
  (827.26,'co1',30.0,{}),                                 # hunting the call that worked in January
  (832.16,'h07',604.0,{}),                                # and trusting it to show up in May
- (835.36,'h12b',224.0,{'z':1.15,'x':.45,'y':.4}),                                # 2026 punched a hole in the theory
- (838.76,'h12b',30.5,{'z':1.15,'x':.45,'y':.4}),                               # Game 7 against Toronto (was Jaylon Tyson's interview)
- (842.16,'h12b',38.5,{'z':1.15,'x':.45,'y':.4}),                       # Harden went 11 for 13: Harden close up beside Scottie Barnes, same game
+ (835.36,'h12b',224.0,{'z':1.3,'x':.4,'y':.45}),                                # 2026 punched a hole in the theory
+ (838.76,'h12b',30.5,{'z':1.3,'x':.4,'y':.45}),                               # Game 7 against Toronto (was Jaylon Tyson's interview)
+ (842.16,'h12b',38.5,{'z':1.3,'x':.4,'y':.45}),                       # Harden went 11 for 13: Harden close up beside Scottie Barnes, same game
  (844.76,'h12',944.0,{}),                                # Cleveland won (the broadcast's own final, both logos)
- (847.16,'h12b',227.5,{'z':1.15,'x':.45,'y':.4,'r':.75}),
+ (847.16,'h12b',227.5,{'z':1.3,'x':.4,'y':.45,'r':.66}),
  (852.96,'h13',20.0,{}),                                 # 30 in an overtime Game 5 against the Pistons
  (855.76,'h13',102.0,{}),                                # (his real stat line on the broadcast)
  (858.16,'h14',816.0,{}),                                # Game 7 in Detroit by 31

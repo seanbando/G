@@ -64,7 +64,7 @@ window.KIT = (function () {
     g.save(); if (o.blur) g.filter = 'blur(9px) brightness(.5)'; g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 60; g.shadowOffsetY = 18;
     const c = o.crop || [0, 0, m.naturalWidth, m.naturalHeight]; g.drawImage(m, c[0], c[1], c[2] - c[0], c[3] - c[1], ox + c[0] * s, oy + c[1] * s, (c[2] - c[0]) * s, (c[3] - c[1]) * s); g.restore();   // crop: part of the page left out (a date that contradicts the narration)
     { const vg = g.createRadialGradient(W / 2, H / 2, H * .42, W / 2, H / 2, H * 1.02); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.62)'); g.fillStyle = vg; g.fillRect(0, 0, W, H); }   // soft vignette: the eye stays on the words
-    for (const [mt, x0, x1, y, h] of o.marks || []) pen(t, F(mt), ox + x0 * s, ox + x1 * s, oy + (y - 4) * s, (h || 32) * s);
+    for (const [mt, x0, x1, y, h] of o.marks || []) pen(t, mt < 0 ? t0 - mt : F(mt), ox + x0 * s, ox + x1 * s, oy + (y - 4) * s, (h || 32) * s);
     for (const [mt, x0, y0, x1, y1] of o.circles || []) circ(t, F(mt), ox + (x0 + x1) / 2 * s, oy + (y0 + y1) / 2 * s, (x1 - x0) / 2 * s, (y1 - y0) / 2 * s);
     return { s, ox, oy };
   }
@@ -113,10 +113,38 @@ window.KIT = (function () {
       if (p > 0) { g.globalAlpha = p; g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 20; g.fillStyle = o.col || BONE; g.fillText(w, cx, cy + (1 - p) * 8); } cx += ww; }
     g.restore(); return cy;
   }
+
+  // a designed pull quote (sb 2026-12-31: "make the quote texts look way better"): a big hanging quote mark in his red, the soft italic body with the
+  // key words set upright and heavier, each phrase wiped on left to right with its own voice time, and a small credit line under a red rule.
+  // L = [{at, parts: [[text, key, scale]]}], o = {x, y, size, align: 'l'|'c'|'r', who, whoAt, gap}
+  function pull(t, a, b, L, o) {
+    if (t < a - .12 || t >= b) return; const size = o.size, al = o.align || 'l';
+    const fontOf = (k, sc) => k ? `700 ${size * (sc || 1.06)}px ${SERIF}` : `italic 400 ${size * (sc || 1)}px ${SERIF}`;
+    g.save(); g.textBaseline = 'alphabetic'; let y = o.y, first = null, last = null;
+    L.forEach((ln, i) => {
+      const hs = ln.parts.map(([s, k, sc]) => (sc || 1) * (k ? 1.06 : 1)), lh = Math.max(...hs) * size;
+      if (i) y += lh * (o.gap || 1.12);
+      const ws = ln.parts.map(([s, k, sc]) => { g.font = fontOf(k, sc); return g.measureText(s).width; }), lw = ws.reduce((m, v) => m + v, 0);
+      const x0 = al === 'c' ? o.x - lw / 2 : al === 'r' ? o.x - lw : o.x; if (!first) first = { x0, y, lh }; last = { x0, y, lw, lh };
+      const p = eo(cl((t - ln.at) / .34)); if (p <= 0) return;
+      g.save(); g.beginPath(); g.rect(x0 - 40, y - lh * 1.2, (lw + 80) * p, lh * 1.6); g.clip(); g.translate(0, (1 - p) * 10);
+      let cx = x0; ln.parts.forEach(([s, k, sc], j) => { g.font = fontOf(k, sc); g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 26; g.fillStyle = k ? BONE : '#E6DFD1'; g.fillText(s, cx, y); cx += ws[j]; });
+      g.restore();
+    });
+    if (o.mark !== false) { const p = eo(cl((t - L[0].at + .12) / .22)), ms = size * 3.1; g.save(); g.globalAlpha = .95 * p; g.font = `700 ${ms}px ${SERIF}`; g.fillStyle = ROCK; g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 18;
+      if (al === 'c') { g.textAlign = 'center'; g.translate(o.x, first.y - first.lh * .95); } else { g.textAlign = 'right'; g.translate(first.x0 - size * .12, first.y + ms * .42); }
+      g.scale(lerp(1.35, 1, p), lerp(1.35, 1, p)); g.fillText('“', 0, al === 'c' ? ms * .3 : 0); g.restore(); }
+    if (o.who) { const wa = o.whoAt ?? (L[L.length - 1].at + .35), p = eo(cl((t - wa) / .3)); if (p > 0) {
+      const wy = last.y + size * .95, rw = 64 * p, wx = al === 'c' ? o.x : al === 'r' ? o.x : last.x0; g.save(); g.fillStyle = ROCK;
+      const rx = al === 'c' ? wx - rw / 2 : al === 'r' ? wx - rw : wx; g.fillRect(rx, wy - size * .34, rw, 3);
+      g.globalAlpha = p; g.font = `600 ${Math.round(size * .34)}px ${SERIF}`; g.letterSpacing = '5px'; g.fillStyle = BONE; g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 14;
+      g.textAlign = al === 'c' ? 'center' : al === 'r' ? 'right' : 'left'; g.fillText(o.who.toUpperCase(), wx, wy + size * .14); g.restore(); } }
+    g.restore();
+  }
   function flash(t, a, d = .12) { if (t < a || t > a + d) return; g.save(); g.globalCompositeOperation = 'screen'; g.globalAlpha = .8 * (1 - (t - a) / d); g.fillStyle = '#fff8ec'; g.fillRect(0, 0, W, H); g.restore(); }
   function missing(id, what) { // work-in-progress marker for footage we don't have yet
     g.fillStyle = '#0a0a0b'; g.fillRect(0, 0, W, H); g.textAlign = 'center'; g.fillStyle = '#8a857b'; g.font = `500 34px ${SERIF}`; g.letterSpacing = '6px'; g.fillText('MISSING FOOTAGE · ' + id, W / 2, H / 2 - 20);
     g.letterSpacing = '0px'; g.font = `italic 400 30px ${SERIF}`; g.fillStyle = '#5f5b54'; g.fillText(what, W / 2, H / 2 + 34); g.textAlign = 'left';
   }
-  return { W, H, DUR, g, F, INS, cl, eo, eio, lerp, hash, BONE, RED, ROCK, ANTON, SERIF, IM, img, fonts, loadPic, PIC, picture, page, pen, circ, shade, land, serif, words, flash, missing };
+  return { W, H, DUR, g, F, INS, cl, eo, eio, lerp, hash, BONE, RED, ROCK, ANTON, SERIF, IM, img, fonts, loadPic, PIC, picture, page, pen, circ, shade, land, serif, words, pull, flash, missing };
 })();

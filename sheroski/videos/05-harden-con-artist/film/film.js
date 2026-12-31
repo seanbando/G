@@ -1,7 +1,7 @@
 // Sheroski 05 · The Greatest Con Artist in NBA History? Cold open + Charge 1 (VO 0:00-3:37). All times below are VO seconds, F() turns them into film seconds.
 (function () {
   'use strict';
-  const K = window.KIT, { g, W, H, F, INS, DUR, cl, eo, lerp, land, serif, shade, words, page, flash, missing, BONE, RED, ROCK } = K;
+  const K = window.KIT, { g, W, H, F, INS, DUR, cl, eo, lerp, land, serif, shade, words, pull, page, flash, missing, BONE, RED, ROCK } = K;
   const TITLE = INS(35.37), END = INS(880.36), Q15 = INS(498.17);
   // the real screenshots: where the camera looks (image pixels) and which words get the red pen
   const PAGES = [   // vo: the VO second the screenshot shot starts
@@ -28,7 +28,7 @@
     { img: 'f8p', vo: 465.77, keys: [[0, [0, 0, 2000, 1500]]] },
     { img: 'f10j', vo: 471.07, keys: [[0, [0, 0, 2400, 1600]]] },
     { img: 'f10p', vo: 510.37, keys: [[0, [0, 0, 1800, 1200]]] },
-    { img: 't7', vo: 529.73, ins: 1, keys: [[0, [0, 560, 744, 900]]] },                                                                  // Kyrie's reply under Woj's tweet (Aug 14, 2023)
+    { img: 't7', vo: 529.73, ins: 1, keys: [[0, [0, 600, 744, 860]]], marks: [[-.45, 214, 684, 756, 30]] },                                                                  // Kyrie's reply under Woj's tweet (Aug 14, 2023)
     { img: 'f14c', vo: 530.17, keys: [[0, [100, 80, 1600, 760]]], marks: [[530.72, 536, 876, 438, 60], [536.52, 1146, 1374, 512, 60], [536.82, 164, 580, 584, 60]] },   // CBS: fined $100K... NBPA to challenge ruling
     { img: 'f14c', vo: 541.82, keys: [[0, [100, 520, 1300, 760]]], marks: [[542.72, 164, 838, 642, 32]] },                                // "Harden says Morey promised him he would be traded"
     { img: 'f18', vo: 556.32, keys: [[0, [0, 0, 1280, 720]]] },
@@ -61,7 +61,7 @@
   function type(t) {
     // the four objections (sb: "keep the objections since viewers dont know when they're coming"): never the same look twice
     typed(t, F(447.85), F(449.20), 'Objection.', W / 2, 980, 72);
-    shade(t, F(660.02), F(661.10), 'r', .5); serif(t, F(660.02), F(661.10), '“unacceptable.”', 1800, 620, 110, { align: 'right' });   // Harden's own word, 2015, in the quote face
+    shade(t, F(660.02), F(661.10), 'r', .5); pull(t, F(660.02), F(661.40), [{ at: F(660.02), parts: [['unacceptable.”', 1, 1.25]] }], { x: 1790, y: 600, size: 96, align: 'r', who: 'Harden, after 13 turnovers · 2015', whoAt: F(660.20) });   // Harden's own word, 2015, in the quote face
     land(t, F(313.88), F(314.70), 'OBJECTION!', W / 2, 170, 110, { align: 'center', sx: 1.5, ls: 4 });                  // stretched wide across the top
     serif(t, F(631.96), F(632.80), 'Objection!', 160, 560, 170, { w: 700 });                                              // the big italic one                                        // typed out like a court stenographer
     if (t >= F(612.62) && t < F(613.80)) { const k = cl((t - F(612.62)) / .12); g.save(); g.translate((1 - k) * 14 * Math.sin(t * 90), 0); shade(t, F(612.62), F(613.80), 'c', .45); land(t, F(612.62), F(613.80), 'OBJECTION!', W / 2, 620, 250, { align: 'center', from: 2 }); g.restore(); }   // slammed in with the gavel, one shake
@@ -85,7 +85,7 @@
     shade(t, F(12.90), F(14.55), 'r', .6); serif(t, F(12.90), F(14.55), 'conning the', 1810, 210, 54, { align: 'right' }); land(t, F(12.90), F(14.55), 'DEFENDERS', 1810, 430, 200, { align: 'right' });
     shade(t, F(14.55), F(16.30), 'l', .6); land(t, F(14.55), F(16.30), 'FOUR', 110, 560, 330); land(t, F(14.96), F(16.30), 'FRANCHISES', 118, 720, 130, { ls: 14 });
     if (t >= F(17.80) && t < F(18.90)) { shade(t, F(17.80), F(18.90), 'c', .45); land(t, F(17.80), F(18.90), 'HIMSELF', W / 2, 560, 250, { align: 'center' }); land(t, F(17.80), F(18.90), 'HIMSELF', W / 2, 600, 250, { align: 'center', sy: -1, a: .22 }); }
-    serif(t, F(31.84), F(33.30), '“liar.”', 1500, 620, 150, { align: 'center' });
+    pull(t, F(31.84), F(33.30), [{ at: F(31.84), parts: [['liar.”', 1, 1.3]] }], { x: 1500, y: 640, size: 120, align: 'c', who: 'Harden, on Morey · 2023', whoAt: F(32.20) });
     // ---- logo hit then the title over the building
     if (t >= TITLE && t < TITLE + .7) { const m = K.IM.banner, u = t - TITLE, s = eo(u / .3), q = cl((t - (TITLE + .57)) / .13), z = lerp(1.09, 1, s) * (1 + .5 * q * q);
       g.save(); g.globalAlpha = .55; g.fillStyle = '#000'; g.fillRect(0, 0, W, H); g.restore(); if (m) { g.save(); g.filter = `blur(${(9 * (1 - s) + 16 * q * q).toFixed(1)}px)`; g.translate(W / 2, H / 2); g.scale(z, z); g.drawImage(m, -W / 2, -H / 2, W, H); g.restore(); } flash(t, TITLE, .16); }
@@ -113,11 +113,11 @@
     if (t >= F(161.07) && t < F(161.80)) { const j = (1 - cl((t - F(161.07)) / .25)) * 14; g.save(); g.translate(K.hash(Math.floor(t * 30)) * j - j / 2, K.hash(Math.floor(t * 30) + 7) * j - j / 2); shade(t, F(161.07), F(161.80), 'c', .55); land(t, F(161.07), F(161.80), 'OBJECTION.', W / 2, 640, 290, { align: 'center', from: 1.7, col: BONE }); g.restore(); }
     // the league's own words
     if (t >= F(166.31) - .1 && t < F(170.00)) { shade(t, F(166.31), F(170.00), 'l', .7);
-      words(t, WD('“changes to interpretations, not to the rules themselves.”', [166.32, 166.32, 166.32, 168.06, 168.06, 168.06, 168.06, 168.06]), F(170.00), 110, 700, 68, 1650); }
+      pull(t, F(166.32), F(170.00), [{ at: F(166.32), parts: [['changes to ', 0], ['interpretations,', 1]] }, { at: F(168.06), parts: [['not to the rules themselves.”', 0]] }], { x: 190, y: 600, size: 74, align: 'l', who: 'NBA head of referee development', whoAt: F(168.70) }); }
     // the case flips: the word turns over
     if (t >= F(176.00) && t < F(177.10)) { const p = eo((t - F(176.00)) / .35); shade(t, F(176.00), F(177.10), 'c', .5); serif(t, F(175.56), F(177.10), 'then the case', W / 2, 400, 58, { align: 'center' }); { const q = eo(cl((t - F(176.00)) / .55)); land(t, F(176.00), F(177.10), 'FLIPS', W / 2, 660, 300, { align: 'center', from: 1, sy: Math.cos(Math.PI * 2 * (1 - q)) * (q < 1 ? 1 : 1), col: q < .5 ? ROCK : BONE }); } }
-    if (t >= F(210.88) - .1 && t < F(213.50)) { shade(t, F(210.88), F(213.50), 'l', .7);
-      words(t, WD('“We do not agree with their methodology.”', [210.84, 210.84, 210.84, 210.84, 210.84, 210.84, 210.84]), F(213.50), 110, 720, 76, 1700); }
+    if (t >= F(210.88) - .1 && t < F(213.50)) { shade(t, F(210.88), F(213.50), 'c', .66);
+      pull(t, F(210.84), F(213.50), [{ at: F(210.84), parts: [['We do not agree with their', 0]] }, { at: F(211.70), parts: [['methodology.”', 1, 1.9]] }], { x: W / 2, y: 470, size: 66, align: 'c', who: 'The NBA, to the Rockets', whoAt: F(212.30) }); }
     // ---- Charge 2
     // a legal one: the count lands beside him, left to right
     if (t >= F(239.00) && t < F(244.90)) { shade(t, F(239.00), F(244.90), 'r', .45);
@@ -141,19 +141,35 @@
       B.forEach(([v, n, l], i) => { land(t, F(v), F(440.17), n, 160 + i * 360, 260, 170); land(t, F(v) + .05, F(440.17), l, 170 + i * 360, 320, 40, { ls: 10, from: 1, a: .8 }); });
     }
     if (t >= F(491.29) && t < Q15) { shade(t, F(491.29), Q15, 'r', .55); land(t, F(491.29), Q15, '$47M', 1800, 560, 260, { align: 'right' }); strike(t, F(493.60), 1800 - 560, 1800, 470); land(t, F(493.83), Q15, '−$15M', 1800, 760, 150, { align: 'right', col: RED }); serif(t, F(494.32), Q15, 'so Philly could sign two more', 1790, 840, 44, { align: 'right' }); }
-    if (t >= Q15 && t < Q15 + 4.5) { shade(t, Q15, Q15 + 4.5, 'c', .62); const L = ['“Sign who we needed to sign', 'and give me whatever', 'is left over.”'];
-      L.forEach((l, i) => serif(t, Q15 + .25 + i * .9, Q15 + 4.5, l, W / 2, 440 + i * 110, 84, { align: 'center' })); }
+    if (t >= Q15 && t < Q15 + 4.5) { shade(t, Q15, Q15 + 4.5, 'l', .78); pull(t, Q15 + .25, Q15 + 4.5, [{ at: Q15 + .25, parts: [['Sign who we needed to sign', 0]] }, { at: Q15 + 1.15, parts: [['and give me ', 0], ['whatever', 1]] }, { at: Q15 + 2.05, parts: [['is left over.”', 1]] }], { x: 170, y: 560, size: 70, align: 'l', who: 'James Harden', whoAt: Q15 + 2.6 }); }
     serif(t, F(547.91), F(549.22), 'never proven.', 1780, 1000, 70, { align: 'right' });
     // ---- Charge 4
     // Stephen A. (CLIP 19) and Nightcap (CLIP 22): offsets are seconds into each clip, read off the clip's own audio
     testimony(t, INS(646.12), INS(646.12) + 10.4, [[1.14, '“so awful,”', 560, 230, 62], [2.64, '“so bad,”', 1360, 230, 62, { align: 'right' }], [5.02, '“shave his beard”', W / 2, 400, 128, { align: 'center' }], [6.66, '“…hide his identity.”', W / 2, 480, 52, { align: 'center', a: .9 }]], 't');
     testimony(t, INS(874.39), INS(874.39) + 10.8, [[0.68, '“six turnovers”', 300, 800, 62], [5.96, '“five.”', 1620, 800, 62, { align: 'right' }], [8.82, '“more turnovers than buckets.”', W / 2, 920, 96, { align: 'center' }]], 'b');
+    // the fourth-quarter board (sb note 42: show his numbers): three zeros land on "5, 6 and 7", then the minutes and the points
+    if (t >= F(604.17) && t < F(612.62)) { shade(t, F(604.17), F(612.62), 'l', .76);
+      serif(t, F(604.50), F(612.62), 'FOURTH QUARTERS · BOSTON 2023', 130, 300, 30, { align: 'left', it: false, w: 600, ls: 5 });
+      [[606.32, 'GAME 5', 230], [607.06, 'GAME 6', 470], [607.62, 'GAME 7', 700]].forEach(([v, s, x]) => { serif(t, F(v) - .1, F(612.62), s, x, 380, 28, { align: 'center', it: false, w: 600, ls: 4 }); land(t, F(v), F(612.62), '0', x, 610, 230, { align: 'center' }); });
+      { const p = eo(cl((t - F(608.18)) / .3)); if (p > 0) { g.fillStyle = ROCK; g.fillRect(130, 668, 680 * p, 4); } }
+      land(t, F(608.34), F(612.62), '32 MIN', 130, 820, 120, {});
+      land(t, F(611.46), F(612.62), '0 PTS', 810, 820, 120, { align: 'right', col: ROCK }); }
     if (t >= F(602.72) && t < F(604.17)) { shade(t, F(602.72), F(604.17), 'c', .55); hollow(t, F(602.72), F(604.17), '0', W / 2, 700, 560); serif(t, F(602.92), F(604.17), 'fourth-quarter points', W / 2, 800, 52, { align: 'center' }); }
     if (t >= F(628.92) && t < F(632.02)) { shade(t, F(628.92), F(632.02), 'r', .55); dots(t, F(628.92), F(632.02), 11, 3, 1790, 560); serif(t, F(629.90), F(632.02), '3 of 11 in Game 7', 1790, 660, 54, { align: 'right' }); }
     serif(t, F(637.62), F(638.62), 'Sustained.', W / 2, 560, 130, { align: 'center' });
     shade(t, F(655.94), F(658.93), 'l', .55); land(t, F(655.94), F(658.93), '13', 120, 640, 400, { col: RED }); serif(t, F(656.62), F(658.93), 'turnovers, a playoff record', 140, 740, 50);
     if (t >= F(673.01) && t < INS(676.81)) { shade(t, F(673.01), INS(676.81), 'b', .6); tally(t, F(673.01), F(675.21), INS(676.81), 27, 10, 120, 930); serif(t, F(673.81), INS(676.81), '27 threes missed in a row', 124, 1040, 46); serif(t, F(675.61), INS(676.81), 'ten of them his', 760, 1040, 46, { col: '#FF6B6B' }); }
     statCard(t);
+    // "Do the math!" (sb, 15:50: "confused the shit out of me"): the sum is worked out on screen as it's said, like a receipt
+    if (t >= F(740.18) && t < F(752.98)) { const a = F(740.18), b = F(752.98), X = 1200, L = 1080; shade(t, a, b, 'c', .66);
+      land(t, a, b, '.433', X, 290, 104, { align: 'right' }); serif(t, a + .1, b, 'shot fouls a game, other playoff games', X + 30, 270, 34, {});
+      land(t, a + .25, b, '−.29', X, 400, 104, { align: 'right' }); serif(t, a + .35, b, 'in Game 7s', X + 30, 380, 30, {});
+      { const p = eo(cl((t - F(741.30)) / .25)); if (p > 0) { g.fillStyle = BONE; g.fillRect(X - 300 * p, 430, 300 * p, 4); } }
+      land(t, F(741.50), b, '.14', X, 540, 104, { align: 'right' }); serif(t, F(742.36), b, 'fewer trips to the line a game', X + 30, 520, 34, {});
+      land(t, F(745.52), b, '× 3', X, 650, 104, { align: 'right' }); serif(t, F(745.86), b, 'free throws, all made', X + 30, 630, 34, {});
+      { const p = eo(cl((t - F(747.38)) / .25)); if (p > 0) { g.fillStyle = ROCK; g.fillRect(X - 300 * p, 680, 300 * p, 4); } }
+      const sh = 1 - .55 * K.eio(cl((t - F(751.52)) / .45));   // "explains nothing": the answer shrinks
+      land(t, F(748.20), b, '0.42', X, 800, 130 * sh, { align: 'right', col: ROCK }); serif(t, F(748.68), b, 'points a game', X + 30, 780, 40 * sh, {}); }
     // .433 then .29: a chart that builds as it's said (sb's list #9). The second bar starts at the first one's height and drops; the lost part burns off red.
     if (t >= F(731.51) && t < F(739.21)) { const a = F(731.51), b = F(739.21), d = F(735.71), e = F(737.11); shade(t, a, b, 'c', .62);
       const base = 860, k = 1200, h1 = .433 * k, h2 = .29 * k, x1 = 720, x2 = 1200, bw = 210;
@@ -170,8 +186,9 @@
       serif(t, a + .9, b, 'shooting fouls a game, other playoff games', x1, base + 62, 32, { align: 'center' });
       serif(t, d + .2, b, 'in Game 7s', x2, base + 62, 32, { align: 'center' });
       land(t, e, b, '−32%', x2 + 330, base - h1 + 120, 130, { align: 'center', col: RED }); }
-    if (t >= F(747.71) && t < F(752.99)) { shade(t, F(747.71), F(752.99), 'c', .6); land(t, F(747.71), F(752.99), '< ½ point', W / 2, 600, 200, { align: 'center' }); serif(t, F(748.91), F(752.99), 'over seven games', W / 2, 700, 54, { align: 'center' }); }
-    serif(t, F(770.70), F(773.97), 'no whistle.', 1780, 980, 90, { align: 'right' });   // over the live play, which keeps running
+    // (the old "< ½ point / over seven games" card is gone: the worked sum above says it, and "over seven games" was what confused sb)
+    // sb notes 43-44: the old small italic line was lost on the floor. Now it lands big in the dark top corner on "whistle", over the live play
+    if (t >= F(772.30) && t < F(773.96)) { shade(t, F(772.30), F(773.96), 't', .62); land(t, F(772.36), F(773.96), 'NO WHISTLE.', 1790, 250, 150, { align: 'right' }); serif(t, F(772.50), F(773.96), 'Kirkland keeps it in his mouth', 1786, 320, 40, { align: 'right' }); }
     if (t >= F(785.83) && t < F(790.51)) { shade(t, F(785.83), F(790.51), 'b', .6); land(t, F(785.83), F(790.51), '−5', 140, 960, 220); land(t, F(788.41), F(790.51), '−7', 520, 960, 220, { col: RED }); serif(t, F(786.02), F(790.51), 'Clippers 43, Denver 48... then 50', 150, 1030, 40); }
     if (t >= F(807.56) && t < F(815.16) && !(t >= INS(815.19) && t < INS(815.19) + 1.2)) {   // stands down for the page beat, back over his clip
  shade(t, F(807.56), F(815.16), 'b', .65); land(t, F(807.56), F(815.16), '55', 140, 900, 280); serif(t, F(808.06), F(815.16), 'playoff games, five makes or fewer', 150, 980, 40);
@@ -267,7 +284,7 @@
   function caseCard(t) {
     for (const [va, vb, n, title, col, tilt, cxr, vd, vat, vnote, vnat] of CARDS) {
       const a = F(va), b = F(vb); if (t < a || t >= b) continue;
-      const u = K.eio(cl((t - a) / .5)), sc = lerp(1, .5, u), rot = tilt * Math.PI / 180 * u, cx = lerp(W / 2, W * cxr, u), cy = lerp(H / 2, H * .40, u);
+      const u = K.eio(cl((t - a) / .5)), sc = lerp(1, .6, u), rot = tilt * .6 * Math.PI / 180 * u, cx = lerp(W / 2, W * cxr, u), cy = lerp(H / 2, H * .40, u);
       sg.setTransform(1, 0, 0, 1, 0, 0); sg.drawImage(g.canvas, 0, 0);                       // this frame of the footage becomes the print
       const bg = g.createRadialGradient(W / 2, H * .45, 200, W / 2, H / 2, 1250); bg.addColorStop(0, col); bg.addColorStop(1, '#050506');
       g.save(); g.globalAlpha = u; g.fillStyle = bg; g.fillRect(0, 0, W, H); g.fillStyle = g.createPattern(GRAIN, 'repeat'); g.fillRect(0, 0, W, H); g.restore();
@@ -284,14 +301,14 @@
         g.fillStyle = pg; g.beginPath(); g.arc(px, py, r, 0, 7); g.fill(); g.restore(); }
       // the torn label, laid across the bottom edge at its own angle
       const lp = K.eo(cl((t - a - .52) / .18)); if (lp > 0) {
-        g.save(); g.font = `112px ${K.ANTON}`; const tw = g.measureText(title).width, lw = Math.max(tw + 110, 470), lh = 196;
+        g.save(); g.font = `150px ${K.ANTON}`; const tw = g.measureText(title).width, lw = Math.max(tw + 140, 600), lh = 250;
         const off = ph / 2 + bd + lh / 2 - 36, lx = cx - Math.sin(rot) * off, ly = cy + Math.cos(rot) * off;
         g.translate(lx, ly + (1 - lp) * 30); g.rotate(-tilt * .6 * Math.PI / 180); g.globalAlpha = lp;
         g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 24; g.shadowOffsetY = 10; g.fillStyle = '#ECE4D2'; torn(-lw / 2, -lh / 2, lw / 2, lh / 2, n * 17); g.fill(); g.shadowColor = 'transparent';
         g.fillStyle = 'rgba(120,90,40,.10)'; g.fillRect(-lw / 2, lh / 2 - 26, lw, 18);                                          // a faint crease
         g.textBaseline = 'alphabetic'; g.textAlign = 'center';
-        g.fillStyle = ROCK; g.font = `42px ${K.ANTON}`; if ('letterSpacing' in g) g.letterSpacing = '14px'; g.fillText('CHARGE ' + n, 7, -lh / 2 + 62);
-        if ('letterSpacing' in g) g.letterSpacing = '2px'; g.fillStyle = '#17130E'; g.font = `112px ${K.ANTON}`; g.fillText(title, 0, lh / 2 - 28);
+        g.fillStyle = ROCK; g.font = `52px ${K.ANTON}`; if ('letterSpacing' in g) g.letterSpacing = '16px'; g.fillText('CHARGE ' + n, 8, -lh / 2 + 76);
+        if ('letterSpacing' in g) g.letterSpacing = '2px'; g.fillStyle = '#17130E'; g.font = `150px ${K.ANTON}`; g.fillText(title, 0, lh / 2 - 34);
         g.restore(); }
       if (vd && t >= F(vat)) { const q = K.eo(cl((t - F(vat)) / .16)), y0 = cy + 150;   // the verdict lands like a pen hitting paper: fast, a little overshoot
         g.save(); g.translate(cx + W * .5 * .5 - 150, y0); g.rotate((-8 + tilt) * Math.PI / 180); g.scale(lerp(1.25, 1, q), lerp(1.25, 1, q)); g.globalAlpha = q;
