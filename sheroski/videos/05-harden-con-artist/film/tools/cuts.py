@@ -6,8 +6,8 @@ from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from plan import R,S,INS,film,ins_start,DUR,VO_END
 S=dict(S,cur='C:/Users/owner/Downloads/The Man on Trial for Making Basketball Unfair ( Steph Curry ).mp4')
 SH=[ # ---------------- cold open
- (0.0,'co1',0.5,{}),                                   # James Harden might be the greatest con artist in NBA history
- (2.3,'co1',33.0,{'z':1.1,'y':.3}),
+ (0.00,'co1',0.5,{}),                                   # James Harden might be the greatest con artist in NBA history
+ (2.30,'co1',33.0,{'z':1.1,'y':.3}),
  (4.40,'cur',9.0,{'flash':1}),                         # In Curry's trial (the Curry episode's ON TRIAL)
  (5.75,'cur',1211.1,{'z':1.18,'x':1,'y':1}),           # the defense called his name: the 2009 draft photo from that episode, tag cropped off
  (7.30,'r01',126.0,{'z':1.15,'x':.5,'y':.2}),          # Today, he's the defendant
@@ -41,194 +41,195 @@ SH=[ # ---------------- cold open
  (89.20,'r01',190.0,{'r':.45}),                        # None of that was an accident
  (91.30,'black',0,{'img':'r5'}),                       # Bickerstaff, assistant in Houston
  (96.20,'h13',19.0,{}),                                # May 2026, his Pistons trying to survive Harden
- (100.0,'h13',72.0,{}),
- (102.0,'c2',6.0,{}),                                  # he told reporters
+ (100.00,'h13',72.0,{}),
+ (102.00,'c2',6.0,{}),                                  # he told reporters
  (104.20,'r06',134.0,{}),                              # The league had noticed long before that
- (106.70,'black',0,{'img':'r6w'}),                     # a flopping warning (SI, Nov 7, 2013)
- (109.60,'r07',10.5,{}),                               # a week later: the flop on Griffin
- (111.20,'black',0,{'img':'r8'}),                      # fined $5,000 (SI, Nov 11, 2013)
- (113.60,'r07',12.1,{}),                               # the first player fined for flopping that season
- (115.80,'r07',16.4,{}),                               # He said he'd appeal
- (116.75,'r09',80.0,{'z':1.2,'y':0}),                 # The fans noticed too
- (118.90,'r09',300.0,{'z':1.2,'y':0}),                # a guy sitting courtside
- (122.00,'c3',4.0,{'z':1.2,'y':0}),
- (125.40,'c3',25.5,{'z':1.2,'y':0}),                  # Harden walked over and argued his case
- (126.85,'c3',26.95,{'z':1.2,'y':0,'freeze':1,'snap':1}), # SNAP: Harden standing over the fan, arm out, the fan yelling up at him
- (128.30,'r09',320.4,{'z':1.2,'y':0}),                # then went back out and scored 42
- (130.30,'c4',628.0,{}),                               # Gilbert Arenas tried to give Harden a compliment
- (137.55,'black',0,{'img':'r10'}),                     # August 2021 (to be swapped for the CBS Harden Rule capture)
- (143.50,'c7',18.9,{}),                                # the leans and hooks and flails (Nets at Bulls, Nov 2021: the cut-through the call let go)
- (148.30,'co1',90.0,{}),                               # Reporters nicknamed it the Harden Rule (the moves it was named for)
- (155.25,'c6o',10.0,{'frame':1,'cut':(.085,.06)}),       # the Zoom bar (Recording / Remove Pin) and the 'Nets PR' tag trimmed off. Then reporters put the question to Harden himself
- (157.95,'f06',492.0,{}),                              # The free throws dried up: Harden alone at the line, close up
- (160.65,'c7',0.0,{'r':.32}),                          # when a ref finally gave him one (runs straight into CLIP 7)
- (164.15,'c7',12.6,{'freeze':1}),                      # Objection.
- (165.30,'black',0,{'img':'r10'}),                     # The rulebook never changed
- (167.00,'r15b',97.8,{'z':1.1,'y':.2}),                # changes to interpretations: Harden and the refs (ends before TNT's Western Finals wipe at 102.9)
- (171.90,'r15b',33.0,{}),
- (173.50,'co1',63.0,{}),                               # For years Harden did something legal
- (175.90,'co1',81.0,{}),
- (178.60,'r15',5.0,{}),                                # Then the case flips
- (180.60,'r15b',55.0,{'z':1.1,'y':.3}),                # his own front office
- (185.30,'black',0,{'img':'morey'}),                   # Daryl Morey
- (190.00,'r15',249.5,{}),                               # Game 7 of the 2018 West Finals
- (192.90,'black',0,{'img':'r13'}),                     # the Rockets built a report (ESPN headline and date)
- (194.40,'r15b',143.0,{}),                             # 81 potential missed calls: Harden hit and on the floor, no whistle
- (198.80,'black',0,{'img':'r13'}),                     # 18.6 points by their math
- (201.60,'black',0,{'img':'r13'}),                     # Referees likely changed the NBA champion
- (204.40,'r15',258.0,{}),                              # the champion: the Warriors celebrate Game 7
- (206.10,'black',0,{'img':'r13'}),                     # never formally sent
- (208.60,'r15b',216.0,{}),                             # argued in meetings instead
- (211.80,'r15b',58.0,{}),                              # We do not agree with their methodology
+ (106.81,'black',0,{'img':'r6w'}),                     # a flopping warning (SI, Nov 7, 2013)
+ (109.57,'r07',10.5,{}),                               # a week later: the flop on Griffin
+ (111.34,'black',0,{'img':'r8'}),                      # fined $5,000 (SI, Nov 11, 2013)
+ (113.69,'r07',12.1,{}),                               # the first player fined for flopping that season
+ (115.79,'r07',16.4,{}),                               # He said he'd appeal
+ (116.69,'r09',80.0,{'z':1.2,'y':0}),                 # The fans noticed too
+ (118.83,'r09',300.0,{'z':1.2,'y':0}),                # a guy sitting courtside
+ (121.93,'c3',4.0,{'z':1.2,'y':0}),
+ (125.33,'c3',25.5,{'z':1.2,'y':0}),                  # Harden walked over and argued his case
+ (126.78,'c3',26.95,{'z':1.2,'y':0,'freeze':1,'snap':1}), # SNAP: Harden standing over the fan, arm out, the fan yelling up at him
+ (128.23,'r09',320.4,{'z':1.2,'y':0}),                # then went back out and scored 42
+ (130.23,'c4',628.0,{}),                               # Gilbert Arenas tried to give Harden a compliment
+ (137.48,'black',0,{'img':'r10'}),                     # August 2021 (to be swapped for the CBS Harden Rule capture)
+ (143.38,'c7',18.9,{}),                                # the leans and hooks and flails (Nets at Bulls, Nov 2021: the cut-through the call let go)
+ (148.03,'co1',90.0,{}),                               # Reporters nicknamed it the Harden Rule (the moves it was named for)
+ (152.24,'c6o',10.0,{'frame':1,'cut':(.085,.06)}),       # the Zoom bar (Recording / Remove Pin) and the 'Nets PR' tag trimmed off. Then reporters put the question to Harden himself
+ (154.45,'f06',492.0,{}),                              # The free throws dried up: Harden alone at the line, close up
+ (157.15,'c7',0.0,{'r':.32}),                          # when a ref finally gave him one (runs straight into CLIP 7)
+ (160.65,'c7',12.6,{'freeze':1}),                      # Objection.
+ (161.80,'black',0,{'img':'r10'}),                     # The rulebook never changed
+ (163.50,'r15b',97.8,{'z':1.1,'y':.2}),                # changes to interpretations: Harden and the refs (ends before TNT's Western Finals wipe at 102.9)
+ (168.40,'r15b',33.0,{}),
+ (170.00,'co1',63.0,{}),                               # For years Harden did something legal
+ (172.40,'co1',81.0,{}),
+ (175.10,'r15',5.0,{}),                                # Then the case flips
+ (177.10,'r15b',55.0,{'z':1.1,'y':.3}),                # his own front office
+ (181.80,'black',0,{'img':'morey'}),                   # Daryl Morey
+ (186.50,'r15',249.5,{}),                               # Game 7 of the 2018 West Finals
+ (189.40,'black',0,{'img':'r13'}),                     # the Rockets built a report (ESPN headline and date)
+ (190.90,'r15b',143.0,{}),                             # 81 potential missed calls: Harden hit and on the floor, no whistle
+ (195.30,'black',0,{'img':'r13'}),                     # 18.6 points by their math
+ (198.10,'black',0,{'img':'r13'}),                     # Referees likely changed the NBA champion
+ (200.90,'r15',258.0,{}),                              # the champion: the Warriors celebrate Game 7
+ (202.60,'black',0,{'img':'r13'}),                     # never formally sent
+ (205.10,'r15b',216.0,{}),                             # argued in meetings instead
+ (208.30,'r15b',58.0,{}),                              # We do not agree with their methodology
  # ---------------- Charge 2 · the defenders
- (217.00,'d1',46.0,{}),                               # The whistle was one trick
- (219.60,'d1',50.0,{}),                               # defenders guarding him from places nobody had ever stood
- (223.80,'d1',62.0,{}),                               # Exhibit 2 is the step-back
- (227.70,'d1',90.0,{}),                               # the rule (referee leadership, All-Star Weekend 2019)
- (232.40,'d1',102.0,{}),                              # the gather, two steps, stepping backwards counts
- (239.80,'d1',55.86,{'hold':1}),                     # Here's a normal one (Bulls, starts after the Houston play that leaked in at 54-55.3)
- (242.49,'d1',58.55,{'freeze':1,'hold':1}),          # the gather, held on its word
- (243.90,'d1',58.55,{'r':.22,'hold':1}),             # one (58.7) on 244.6, two (58.9) on 245.4, shot (59.1) on 246.2
- (246.60,'d1',59.14,{'hold':1}),                     # Legal: the ball flies
- (248.40,'d03',4.6,{}),                               # December 2018, Utah in Houston, final minute. Watch his feet.
- (255.30,'d03',11.0,{'freeze':1}),                    # Is this legal? (+2 s hold)
- (255.72,'d03',14.53,{'r':.254,'hold':1}),            # Run it back: gather (15.0) on 257.6, one (15.2), two (15.45), three (15.65) on 260.1
- (261.20,'d03',15.92,{'r':.5,'hold':1}),              # The officials didn't call a travel (stops before the camera whip at 16.8 and the channel card at 17.6)
- (262.86,'d03',9.7,{'r':.3}),                          # a foul on Rubio: the live angle, the release and the contact, slowed
- (268.30,'black',0,{'img':'d5'}),                     # Iguodala tweeted at the referees' account
- (272.80,'black',0,{'img':'d6'}),                     # the refs answered him in public: "We missed this one"
- (277.70,'d1',130.0,{}),                               # the cleanest exhibit in the trial
- (282.10,'d07',24.0,{}),                              # A few weeks later, a surprise witness
- (287.30,'cur',9.0,{'flash':1}),                      # Steph Curry, our last defendant (his trial, back with a new meaning)
- (288.85,'d07',32.0,{}),                              # whistled for traveling on his own step-back against Sacramento
- (292.90,'d07',44.0,{}),                              # after the game
- (293.90,'d07',26.0,{}),                              # he had a theory about why
- (296.00,'d8b',19.0,{'z': 1.15, 'x': 1, 'y': 0}),                            # Defenders got desperate. March 2019, Milwaukee
- (299.50,'d8b',36.0,{'z':1.15,'x':1,'y':0,'r':.8}),                   # Bledsoe on Harden's left hip: the whole possession runs
- (304.95,'d8b',36.78,{'z':1.15,'x':1,'y':0,'freeze':1}),              # then back on the replay, frozen: practically standing behind him
- (307.00,'d8b',28.0,{'z': 1.15, 'x': 1, 'y': 0}),                            # a man waiting in line at the grocery store
- (310.70,'d8b',120.0,{'z': 1.15, 'x': 1, 'y': 0}),                           # It also sort of worked: 22 for 56
- (317.30,'d8b',196.0,{'z': 1.15, 'x': 1, 'y': 0}),                           # OBJECTION. 32 and a half points
- (322.50,'d09',24.0,{}),                              # Some defenders tried to beat him at his own game (Smart, Defensive Player of the Year)
- (325.40,'d09',130.8,{}),                             # opening night 2022, Philly in Boston
- (328.70,'d09b',5.8,{}),                              # Harden drives
- (330.00,'d09b',7.1,{'r':.37,'z':1.4,'x':.3,'y':.55}),                        # Smart slides back hunting a charge, Harden stops, Smart crashes and keeps sliding
- (338.80,'d09b',9.6,{'freeze':1,'z':1.4,'x':.3,'y':.55}),                     # Two of the league's best actors won possession (Smart on the floor, Harden holding the ball)
- (342.50,'d09b',10.3,{'r':.8}),                        # nobody won the scene: the airball and the Celtics rebound (same possession; the line says "later that half")
- (348.10,'c9',20.0,{}),                               # October 2019, the crackdown; D'Antoni asked about the step-back
- (357.96,'c10',120.0,{}),                             # The next day, Harden gave his own review
- (360.70,'d10b',30.5,{}),                             # The defense's tape from the season before was absurd
- (364.10,'d10b',51.5,{}),                             # 36.1 a game
- (367.10,'d10b',54.0,{}),                             # the most since Michael Jordan
- (370.10,'d1',178.0,{}),                              # 37 in 1986-87
- (372.40,'d10b',93.0,{}),                             # 30 or more in 32 straight games
- (376.00,'d10b',108.0,{}),                            # a run only Wilt Chamberlain ever topped
- (378.70,'d1',186.0,{}),                              # his step-back threes: 1.20 a shot
- (382.50,'d1',222.0,{}),                              # better than the Warriors' league-leading 1.15
- (385.80,'c11',28.0,{}),                              # That November, Westbrook was asked what he thought
- (390.40,'d10b',96.0,{}),                             # the player four franchises believed they were getting
- (392.90,'d10b',117.5,{}),
+ (213.50,'d1',46.0,{}),                               # The whistle was one trick
+ (216.10,'d1',50.0,{}),                               # defenders guarding him from places nobody had ever stood
+ (220.30,'d1',62.0,{}),                               # Exhibit 2 is the step-back
+ (224.20,'d1',90.0,{}),                               # the rule (referee leadership, All-Star Weekend 2019)
+ (228.90,'d1',102.0,{}),                              # the gather, two steps, stepping backwards counts
+ (236.30,'d1',55.86,{'hold':1}),                     # Here's a normal one (Bulls, starts after the Houston play that leaked in at 54-55.3)
+ (238.99,'d1',58.55,{'freeze':1,'hold':1}),          # the gather, held on its word
+ (240.40,'d1',58.55,{'r':.22,'hold':1}),             # one (58.7) on 244.6, two (58.9) on 245.4, shot (59.1) on 246.2
+ (243.10,'d1',59.14,{'hold':1}),                     # Legal: the ball flies
+ (244.90,'d03',4.6,{}),                               # December 2018, Utah in Houston, final minute. Watch his feet.
+ (251.80,'d03',11.0,{'freeze':1}),                    # Is this legal? (+2 s hold)
+ (252.22,'d03',14.53,{'r':.254,'hold':1}),            # Run it back: gather (15.0) on 257.6, one (15.2), two (15.45), three (15.65) on 260.1
+ (257.70,'d03',15.92,{'r':.5,'hold':1}),              # The officials didn't call a travel (stops before the camera whip at 16.8 and the channel card at 17.6)
+ (259.36,'d03',9.7,{'r':.3}),                          # a foul on Rubio: the live angle, the release and the contact, slowed
+ (264.80,'black',0,{'img':'d5'}),                     # Iguodala tweeted at the referees' account
+ (269.30,'black',0,{'img':'d6'}),                     # the refs answered him in public: "We missed this one"
+ (274.20,'d1',130.0,{}),                               # the cleanest exhibit in the trial
+ (278.60,'d07',24.0,{}),                              # A few weeks later, a surprise witness
+ (283.80,'cur',9.0,{'flash':1}),                      # Steph Curry, our last defendant (his trial, back with a new meaning)
+ (285.35,'d07',32.0,{}),                              # whistled for traveling on his own step-back against Sacramento
+ (289.40,'d07',44.0,{}),                              # after the game
+ (290.40,'d07',26.0,{}),                              # he had a theory about why
+ (292.50,'d8b',19.0,{'z': 1.15, 'x': 1, 'y': 0}),                            # Defenders got desperate. March 2019, Milwaukee
+ (296.00,'d8b',36.0,{'z':1.15,'x':1,'y':0,'r':.8}),                   # Bledsoe on Harden's left hip: the whole possession runs
+ (301.45,'d8b',36.78,{'z':1.15,'x':1,'y':0,'freeze':1}),              # then back on the replay, frozen: practically standing behind him
+ (303.50,'d8b',28.0,{'z': 1.15, 'x': 1, 'y': 0}),                            # a man waiting in line at the grocery store
+ (307.20,'d8b',120.0,{'z': 1.15, 'x': 1, 'y': 0}),                           # It also sort of worked: 22 for 56
+ (313.80,'d8b',196.0,{'z': 1.15, 'x': 1, 'y': 0}),                           # OBJECTION. 32 and a half points
+ (319.00,'d09',24.0,{}),                              # Some defenders tried to beat him at his own game (Smart, Defensive Player of the Year)
+ (322.08,'d09',130.8,{}),                             # opening night 2022, Philly in Boston
+ (325.12,'d09b',5.8,{}),                              # Harden drives
+ (326.49,'d09b',7.1,{'r':.37,'z':1.4,'x':.3,'y':.55}),                        # Smart slides back hunting a charge, Harden stops, Smart crashes and keeps sliding
+ (335.18,'d09b',9.6,{'freeze':1,'z':1.4,'x':.3,'y':.55}),                     # Two of the league's best actors won possession (Smart on the floor, Harden holding the ball)
+ (338.53,'d09b',10.3,{'r':.8}),                        # nobody won the scene: the airball and the Celtics rebound (same possession; the line says "later that half")
+ (342.58,'c9',20.0,{}),                               # October 2019, the crackdown; D'Antoni asked about the step-back
+ (352.44,'c10',120.0,{}),                             # The next day, Harden gave his own review
+ (355.18,'d10b',30.5,{}),                             # The defense's tape from the season before was absurd
+ (358.58,'d10b',51.5,{}),                             # 36.1 a game
+ (361.58,'d10b',54.0,{}),                             # the most since Michael Jordan
+ (364.58,'d1',178.0,{}),                              # 37 in 1986-87
+ (367.25,'d10b',93.0,{}),                             # 30 or more in 32 straight games
+ (370.48,'d10b',108.0,{}),                            # a run only Wilt Chamberlain ever topped
+ (373.18,'d1',186.0,{}),                              # his step-back threes: 1.20 a shot
+ (376.98,'d1',222.0,{}),                              # better than the Warriors' league-leading 1.15
+ (380.28,'c11',28.0,{}),                              # That November, Westbrook was asked what he thought
+ (384.88,'d10b',96.0,{}),                             # the player four franchises believed they were getting
+ (387.38,'d10b',117.5,{}),
+ (389.38,'d10b',120.4,{'freeze':1}),                       # If you're still on this jury, SUBSCRIBE: his grin, frozen
  # ---------------- Charge 3 · the franchises
- (395.40,'p12a',30.0,{'flash':1}),                       # Four different franchises traded for James Harden: Brooklyn
- (396.80,'p12b',126.0,{'flash':1}),                      # Philadelphia
- (398.10,'r03',200.0,{'flash':1}),                       # the Clippers
- (399.30,'h12',50.0,{'flash':1}),                        # Cleveland; none of them read the scouting report
- (401.80,'f02',420.0,{}),                                 # trying to leave Houston: December 2020, late to camp
- (407.45,'c12w',3.3,{'frame':1}),                        # what is on tape is January 12, 2021
- (412.60,'black',0,{'img':'f3w'}),                       # two days later he was traded
- (414.80,'black',0,{'img':'f3c'}),                       # Brooklyn wanted a superteam: Harden, Durant, Irving
- (418.20,'p12a',200.0,{}),                               # a mountain of picks
- (421.80,'f05',6.0,{}),                                # 2021 playoffs, first minute of the second round (NBA's own upload, no watermark)
- (425.00,'f05',25.4,{'r':.6}),                         # the hamstring: he walks down the tunnel
- (427.70,'f06',300.0,{}),                                # Game 5: 5 points on 1 for 10
- (432.30,'f07',185.0,{}),                                # Game 7 in Brooklyn, 53 minutes
- (435.20,'f07',310.0,{}),                               # 22, 9, 9, an overtime loss
- (439.85,'f05',27.0,{'r':.5}),                         # only after the series: a grade two strain (the tunnel, alone)
- (445.00,'p12b',162.0,{}),                               # a year later, traded again
- (447.50,'black',0,{'img':'morey'}),                     # OBJECTION. one of the men who bought him was Daryl Morey
- (453.75,'black',0,{'img':'f8hm'}),                      # Morey traded for Harden in 2012
- (456.00,'black',0,{'img':'f9t','flash':1}),             # months after Sixth Man of the Year
- (457.90,'black',0,{'img':'f9l','flash':1}),             # and Olympic gold
- (459.60,'co1',110.0,{}),                                # eight years building a team around his step-backs
- (462.50,'d1',200.0,{}),                                 # and free throws
- (465.45,'black',0,{'img':'f8p'}),                       # if anybody knew what he was capable of, it was him
- (470.75,'black',0,{'img':'f10j'}),                      # February 2022, running the Sixers, he bought him again
- (474.80,'p12b',15.0,{}),                                # at first it looked like genius
- (477.90,'p12b',84.0,{}),                                # after their first game together
- (481.45,'f11',300.0,{}),                                # three months later, Miami knocked Philly out
- (484.20,'f11',400.0,{}),                                # Harden scored 11 in the closeout game
- (486.20,'c14',4.6,{'z':1.0}),                                # the same center got asked about him again
- (488.80,'h01a',100.0,{}),                               # turned down a $47 million option
- (493.10,'d09',186.0,{}),                                # so Philly could sign P.J. Tucker and Danuel House (runs through the quote)
- (498.30,'d09',404.0,{}),                                # the next season he led the league in assists
- (510.05,'black',0,{'img':'f10p'}),                      # the man who built his career became the villain
- (514.55,'h01c',100.0,{}),                               # summer 2023: opted in, about $35.6 million, asked to be traded
- (519.00,'h01c',300.0,{}),                               # Philly kept him
- (523.40,'c16e',20.0,{}),                                # days later, an Adidas event in China
- (529.85,'black',0,{'img':'f14c'}),                      # fined $100,000; the players union challenged it (clean CBS capture)
- (537.90,'h01a',300.0,{}),                               # his side, as Shams Charania reported it
- (541.50,'black',0,{'img':'f14c'}),                      # Morey told him he'd trade him quickly; never proven
- (548.90,'c16e',2.0,{}),                                 # the man on trial for conning everybody said he got conned
- (553.80,'r03',260.0,{}),                                # ten weeks later he was a Clipper
- (556.00,'black',0,{'img':'f18'}),                       # then came Cleveland, this February, for Darius Garland
- (576.60,'d1',98.0,{}),                                  # the prosecution: paid for the Houston Harden
- (582.10,'h12',800.0,{}),                                # the defense: a playmaker who'd take less money
- (589.25,'d1',260.0,{}),                                 # and they paid for the highlight tape anyway
- (591.55,'h07',100.0,{}),                                # the tape gets tested in May
+ (394.26,'p12a',30.0,{'flash':1}),                       # Four different franchises traded for James Harden: Brooklyn
+ (396.00,'p12b',126.0,{'flash':1}),                      # Philadelphia
+ (397.79,'r03',200.0,{'flash':1}),                       # the Clippers
+ (398.99,'h12',50.0,{'flash':1}),                        # Cleveland; none of them read the scouting report
+ (401.32,'f02',420.0,{}),                                 # trying to leave Houston: December 2020, late to camp
+ (407.46,'c12w',3.3,{'frame':1}),                        # what is on tape is January 12, 2021
+ (412.92,'black',0,{'img':'f3w'}),                       # two days later he was traded
+ (415.12,'black',0,{'img':'f3c'}),                       # Brooklyn wanted a superteam: Harden, Durant, Irving
+ (418.52,'p12a',200.0,{}),                               # a mountain of picks
+ (422.12,'f05',6.0,{}),                                # 2021 playoffs, first minute of the second round (NBA's own upload, no watermark)
+ (425.32,'f05',25.4,{'r':.6}),                         # the hamstring: he walks down the tunnel
+ (428.02,'f06',300.0,{}),                                # Game 5: 5 points on 1 for 10
+ (432.62,'f07',185.0,{}),                                # Game 7 in Brooklyn, 53 minutes
+ (435.52,'f07',310.0,{}),                               # 22, 9, 9, an overtime loss
+ (440.17,'f05',27.0,{'r':.5}),                         # only after the series: a grade two strain (the tunnel, alone)
+ (445.32,'p12b',162.0,{}),                               # a year later, traded again
+ (447.82,'black',0,{'img':'morey'}),                     # OBJECTION. one of the men who bought him was Daryl Morey
+ (454.07,'black',0,{'img':'f8hm'}),                      # Morey traded for Harden in 2012
+ (456.32,'black',0,{'img':'f9t','flash':1}),             # months after Sixth Man of the Year
+ (458.22,'black',0,{'img':'f9l','flash':1}),             # and Olympic gold
+ (459.92,'co1',110.0,{}),                                # eight years building a team around his step-backs
+ (462.82,'d1',200.0,{}),                                 # and free throws
+ (465.77,'black',0,{'img':'f8p'}),                       # if anybody knew what he was capable of, it was him
+ (471.07,'black',0,{'img':'f10j'}),                      # February 2022, running the Sixers, he bought him again
+ (475.12,'p12b',15.0,{}),                                # at first it looked like genius
+ (478.22,'p12b',84.0,{}),                                # after their first game together
+ (481.77,'f11',300.0,{}),                                # three months later, Miami knocked Philly out
+ (484.52,'f11',400.0,{}),                                # Harden scored 11 in the closeout game
+ (486.52,'c14',4.6,{'z':1.0}),                                # the same center got asked about him again
+ (489.12,'h01a',100.0,{}),                               # turned down a $47 million option
+ (493.42,'d09',186.0,{}),                                # so Philly could sign P.J. Tucker and Danuel House (runs through the quote)
+ (498.62,'d09',404.0,{}),                                # the next season he led the league in assists
+ (510.37,'black',0,{'img':'f10p'}),                      # the man who built his career became the villain
+ (514.87,'h01c',100.0,{}),                               # summer 2023: opted in, about $35.6 million, asked to be traded
+ (519.32,'h01c',300.0,{}),                               # Philly kept him
+ (523.72,'c16e',20.0,{}),                                # days later, an Adidas event in China
+ (530.17,'black',0,{'img':'f14c'}),                      # fined $100,000; the players union challenged it (clean CBS capture)
+ (538.22,'h01a',300.0,{}),                               # his side, as Shams Charania reported it
+ (541.82,'black',0,{'img':'f14c'}),                      # Morey told him he'd trade him quickly; never proven
+ (549.22,'c16e',2.0,{}),                                 # the man on trial for conning everybody said he got conned
+ (554.12,'r03',260.0,{}),                                # ten weeks later he was a Clipper
+ (556.32,'black',0,{'img':'f18'}),                       # then came Cleveland, this February, for Darius Garland
+ (576.92,'d1',98.0,{}),                                  # the prosecution: paid for the Houston Harden
+ (582.42,'h12',800.0,{}),                                # the defense: a playmaker who'd take less money
+ (589.57,'d1',260.0,{}),                                 # and they paid for the highlight tape anyway
+ (591.87,'h07',100.0,{}),                                # the tape gets tested in May
  # ---------------- Charge 4 · himself
- (594.70,'h13',104.0,{}),                                # the victim might be Harden himself
- (599.85,'h01a',300.0,{}),                               # three games, three fourth quarters, zero points
- (603.85,'h01b',300.0,{}),                               # Boston 2023, games 5, 6 and 7
- (607.85,'h01c',536.0,{}),                               # 32 minutes of fourth quarter without a point (Harden on the bench, hand over his face)
- (612.25,'c17',400.0,{}),                                # OBJECTION. Game 1, Embiid out, Harden dropped 45 in Boston
- (620.05,'c18',0.0,{}),                                  # Game 4, back in Philly
- (624.20,'h01c',300.0,{}),                               # Game 7: 9 on 3 of 11
- (628.40,'h01c',420.0,{}),                               # a 24-point loss
- (631.70,'h01a',551.8,{}),                               # OBJECTION. Game 5, Philly won by 12 in Boston. Sustained.
- (638.30,'h01b',400.0,{}),                               # up three games to two, and they never won again
- (642.60,'c19',180.0,{}),                                # by Sunday night, Stephen A. had a suggestion
- (646.30,'h03',60.0,{}),                                 # the 2015 West Finals: 45 to keep Houston alive
- (650.90,'h03',118.0,{}),
- (654.60,'h04',36.0,{}),                                 # 13 turnovers, a playoff record
- (658.80,'h04',80.0,{}),                                 # afterwards called it unacceptable
- (661.20,'black',0,{'img':'h5b'}),                       # Lil B: the turnovers were his curse
- (666.70,'black',0,{'img':'h5c'}),                       # he offered to lift it
- (669.10,'h06',12.0,{}),                                 # 2018, Game 7 against Golden State
- (672.50,'h06',40.0,{}),                                 # 27 threes in a row
- (677.50,'h06',34.0,{}),                                 # OBJECTION. 32 that night, Chris Paul out hurt
- (682.00,'h07',100.0,{}),                                # 2025: 7 points in a Game 7 in Denver
- (686.20,'h07',300.0,{}),
- (689.20,'black',0,{'img':'t1'}),                        # the first player to lose a Game 7 with four teams (StatMuse)
- (694.20,'black',0,{'img':'h8'}),                        # the defense calls a reporter: Haberstroh
- (700.20,'h07',150.0,{}),                                # every player since 1983-84 with five Game 7s
- (708.00,'h07',400.0,{}),                                # 1st in steals, 4th in assists, Duncan in blocks
- (716.60,'h07',500.0,{}),                                # scoring down about 8 percent
- (724.30,'r01',177.134,{'freeze':1,'snap':1,'z':1.45,'x':0,'y':1}), # back to charge one: the Hezonja contact, frozen again
- (729.80,'h07',600.0,{}),                                # .433 a game, .29 in Game 7s
- (739.70,'h07',620.0,{}),                                # OBJECTION. Do the math
- (753.50,'h10',2170.0,{}),                               # stop counting whistles and watch one possession
- (757.10,'h10',2176.0,{'r':.68}),                        # Denver, Game 7, 2025: the whole possession runs, matched to the words (Westbrook on the hip, the shot, no whistle, the run-out)
- (782.60,'h10',2186.0,{'freeze':1}),                     # Harden never got back to box him out
- (787.10,'h10',2245.0,{}),                               # a one-possession game turned into a bigger one
- (796.45,'c21',0.0,{}),                                  # a defense nobody expected: Arenas
- (807.70,'c21',20.0,{}),                                 # 55 games, against 9, 8 and 4
- (816.70,'c25',3050.0,{}),                               # Harden has testified on this himself
- (828.50,'co1',30.0,{}),                                 # hunting the call that worked in January
- (833.40,'h07',604.0,{}),                                # and trusting it to show up in May
- (836.60,'h12',133.0,{}),                                # 2026 punched a hole in the theory
- (840.00,'h12',49.75,{}),                               # Game 7 against Toronto (was Jaylon Tyson's interview)
- (843.40,'h12',53.35,{'r':.45}),                       # Harden went 11 for 13: Harden close up beside Scottie Barnes, same game
- (846.00,'h12',944.0,{}),                                # Cleveland won (the broadcast's own final, both logos)
- (848.40,'h12',304.0,{}),
- (854.20,'h13',20.0,{}),                                 # 30 in an overtime Game 5 against the Pistons
- (857.00,'h13',102.0,{}),                                # (his real stat line on the broadcast)
- (859.40,'h14',816.0,{}),                                # Game 7 in Detroit by 31
- (862.90,'h14',895.0,{}),                                # two Game 7 wins in two weeks (the broadcast's own graphic)
- (865.50,'h15',331.0,{}),                                # then the Knicks swept them
- (868.00,'h15',66.0,{}),                                 # 17.9 percent from three, 17 turnovers
- (872.70,'c22',300.0,{}),                                # Nightcap had already seen enough
- (876.00,'c23',190.0,{}),                                # after Game 4, Harden graded himself
- (878.70,'c24e',10.0,{}),                                # his co-star took his side
+ (595.02,'h13',104.0,{}),                                # the victim might be Harden himself
+ (600.17,'h01a',300.0,{}),                               # three games, three fourth quarters, zero points
+ (604.17,'h01b',300.0,{}),                               # Boston 2023, games 5, 6 and 7
+ (608.17,'h01c',536.0,{}),                               # 32 minutes of fourth quarter without a point (Harden on the bench, hand over his face)
+ (612.57,'c17',400.0,{}),                                # OBJECTION. Game 1, Embiid out, Harden dropped 45 in Boston
+ (620.37,'c18',0.0,{}),                                  # Game 4, back in Philly
+ (624.85,'h01c',300.0,{}),                               # Game 7: 9 on 3 of 11
+ (628.72,'h01c',420.0,{}),                               # a 24-point loss
+ (632.02,'h01a',551.8,{}),                               # OBJECTION. Game 5, Philly won by 12 in Boston. Sustained.
+ (638.62,'h01b',400.0,{}),                               # up three games to two, and they never won again
+ (642.92,'c19',180.0,{}),                                # by Sunday night, Stephen A. had a suggestion
+ (646.62,'h03',60.0,{}),                                 # the 2015 West Finals: 45 to keep Houston alive
+ (651.25,'h03',118.0,{}),
+ (654.82,'h04',36.0,{}),                                 # 13 turnovers, a playoff record
+ (658.93,'h04',80.0,{}),                                 # afterwards called it unacceptable
+ (661.07,'black',0,{'img':'h5b'}),                       # Lil B: the turnovers were his curse
+ (666.30,'black',0,{'img':'h5c'}),                       # he offered to lift it
+ (668.61,'h06',12.0,{}),                                 # 2018, Game 7 against Golden State
+ (672.01,'h06',40.0,{}),                                 # 27 threes in a row
+ (677.01,'h06',34.0,{}),                                 # OBJECTION. 32 that night, Chris Paul out hurt
+ (681.51,'h07',100.0,{}),                                # 2025: 7 points in a Game 7 in Denver
+ (685.71,'h07',300.0,{}),
+ (688.71,'black',0,{'img':'t1'}),                        # the first player to lose a Game 7 with four teams (StatMuse)
+ (693.71,'black',0,{'img':'h8'}),                        # the defense calls a reporter: Haberstroh
+ (699.71,'h07',150.0,{}),                                # every player since 1983-84 with five Game 7s
+ (707.51,'h07',400.0,{}),                                # 1st in steals, 4th in assists, Duncan in blocks
+ (716.11,'h07',500.0,{}),                                # scoring down about 8 percent
+ (723.81,'r01',177.134,{'freeze':1,'snap':1,'z':1.45,'x':0,'y':1}), # back to charge one: the Hezonja contact, frozen again
+ (729.31,'h07',600.0,{}),                                # .433 a game, .29 in Game 7s
+ (739.21,'h07',620.0,{}),                                # OBJECTION. Do the math
+ (752.99,'h10',2170.0,{}),                               # stop counting whistles and watch one possession
+ (756.35,'h10',2176.0,{'r':.68}),                        # Denver, Game 7, 2025: the whole possession runs, matched to the words (Westbrook on the hip, the shot, no whistle, the run-out)
+ (780.77,'h10',2186.0,{'freeze':1}),                     # Harden never got back to box him out
+ (785.83,'h10',2245.0,{}),                               # a one-possession game turned into a bigger one
+ (794.95,'c21',0.0,{}),                                  # a defense nobody expected: Arenas
+ (806.46,'c21',20.0,{}),                                 # 55 games, against 9, 8 and 4
+ (815.46,'c25',3050.0,{}),                               # Harden has testified on this himself
+ (827.26,'co1',30.0,{}),                                 # hunting the call that worked in January
+ (832.16,'h07',604.0,{}),                                # and trusting it to show up in May
+ (835.36,'h12',133.0,{}),                                # 2026 punched a hole in the theory
+ (838.76,'h12',49.75,{}),                               # Game 7 against Toronto (was Jaylon Tyson's interview)
+ (842.16,'h12',53.35,{'r':.45}),                       # Harden went 11 for 13: Harden close up beside Scottie Barnes, same game
+ (844.76,'h12',944.0,{}),                                # Cleveland won (the broadcast's own final, both logos)
+ (847.16,'h12',304.0,{}),
+ (852.96,'h13',20.0,{}),                                 # 30 in an overtime Game 5 against the Pistons
+ (855.76,'h13',102.0,{}),                                # (his real stat line on the broadcast)
+ (858.16,'h14',816.0,{}),                                # Game 7 in Detroit by 31
+ (861.66,'h14',895.0,{}),                                # two Game 7 wins in two weeks (the broadcast's own graphic)
+ (864.26,'h15',331.0,{}),                                # then the Knicks swept them
+ (866.76,'h15',66.0,{}),                                 # 17.9 percent from three, 17 turnovers
+ (871.46,'c22',300.0,{}),                                # Nightcap had already seen enough
+ (874.76,'c23',190.0,{}),                                # after Game 4, Harden graded himself
+ (877.46,'c24e',10.0,{}),                                # his co-star took his side
  (VO_END,'black',0,{'end':1})]
 assert all(a[0]<=b[0] for a,b in zip(SH,SH[1:]))
 SEG=R+'/render/segs'; fr=lambda t:round(t*30)
