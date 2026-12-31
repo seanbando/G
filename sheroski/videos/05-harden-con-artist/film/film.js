@@ -36,9 +36,6 @@
     { img: 'h5c', vo: 666.30, keys: [[0, [0, 0, 1656, 825]]] },                                                                         // "lift the curse... world record for turnovers"
     { img: 't1', vo: 688.71, keys: [[0, [0, 0, 744, 746]]] },                                                                           // StatMuse, May 3, 2025
     { img: 'h8', vo: 693.71, keys: [[0, [500, 100, 1700, 1360]]] },                                                                     // Haberstroh: "The mystery of James Harden's Game 7s"
-    { img: 'yt4', vo: 137.47, ins: 1, keys: [[0, [0, 0, 1376, 862]]] },                                                               // Gil's Arena page, before CLIP 4
-    { img: 'yt21', vo: 815.19, ins: 1, keys: [[0, [0, 0, 1376, 862]]] },                                                              // Gil's Arena page, before CLIP 21
-    { img: 'ytnc', vo: 874.38, ins: 1, keys: [[0, [0, 0, 1376, 862]]] },                                                              // Nightcap page, before CLIP 22
   ];
   const pageFor = s => PAGES.find(p => p.img === s.o.img && Math.abs((p.ins ? INS(p.vo) : F(p.vo)) - s.t0) < .05);
   const WD = (s, t0) => s.split(' ').map((w, i, a) => [w, t0[i]]);
@@ -116,11 +113,11 @@
     if (t >= F(161.07) && t < F(161.80)) { const j = (1 - cl((t - F(161.07)) / .25)) * 14; g.save(); g.translate(K.hash(Math.floor(t * 30)) * j - j / 2, K.hash(Math.floor(t * 30) + 7) * j - j / 2); shade(t, F(161.07), F(161.80), 'c', .55); land(t, F(161.07), F(161.80), 'OBJECTION.', W / 2, 640, 290, { align: 'center', from: 1.7, col: BONE }); g.restore(); }
     // the league's own words
     if (t >= F(166.31) - .1 && t < F(170.00)) { shade(t, F(166.31), F(170.00), 'l', .7);
-      words(t, WD('“changes to interpretations, not to the rules themselves.”', [166.32, 166.58, 166.90, 168.06, 168.34, 168.56, 168.66, 168.86]), F(170.00), 110, 700, 68, 1650); }
+      words(t, WD('“changes to interpretations, not to the rules themselves.”', [166.32, 166.32, 166.32, 168.06, 168.06, 168.06, 168.06, 168.06]), F(170.00), 110, 700, 68, 1650); }
     // the case flips: the word turns over
-    if (t >= F(176.00) && t < F(177.10)) { const p = eo((t - F(176.00)) / .35); shade(t, F(176.00), F(177.10), 'c', .5); serif(t, F(175.56), F(177.10), 'then the case', W / 2, 400, 58, { align: 'center' }); land(t, F(176.00), F(177.10), 'FLIPS', W / 2, 660, 300, { align: 'center', from: 1, sy: lerp(-1, 1, p) }); }
+    if (t >= F(176.00) && t < F(177.10)) { const p = eo((t - F(176.00)) / .35); shade(t, F(176.00), F(177.10), 'c', .5); serif(t, F(175.56), F(177.10), 'then the case', W / 2, 400, 58, { align: 'center' }); { const q = eo(cl((t - F(176.00)) / .55)); land(t, F(176.00), F(177.10), 'FLIPS', W / 2, 660, 300, { align: 'center', from: 1, sy: Math.cos(Math.PI * 2 * (1 - q)) * (q < 1 ? 1 : 1), col: q < .5 ? ROCK : BONE }); } }
     if (t >= F(210.88) - .1 && t < F(213.50)) { shade(t, F(210.88), F(213.50), 'l', .7);
-      words(t, WD('“We do not agree with their methodology.”', [210.84, 210.98, 211.12, 211.42, 211.78, 212.00, 212.16]), F(213.50), 110, 720, 76, 1700); }
+      words(t, WD('“We do not agree with their methodology.”', [210.84, 210.84, 210.84, 210.84, 210.84, 210.84, 210.84]), F(213.50), 110, 720, 76, 1700); }
     // ---- Charge 2
     // a legal one: the count lands beside him, left to right
     if (t >= F(239.00) && t < F(244.90)) { shade(t, F(239.00), F(244.90), 'r', .45);
@@ -324,6 +321,6 @@
   window.VH_SCENES = [['Cold open', 0], ['Logo and title', TITLE], ['Charge 1: Exhibit 1, the 60-point night', F(35.30)], ['The freeze: your call', F(55.15)], ['Free throws and fouled threes', F(74.80)],
     ['Bickerstaff', F(91.30)], ['Flopping warning and fine', F(104.20)], ['Drew League and Arenas', F(116.69)], ['The Harden Rule', F(137.48)], ['The bonus question and the whistle', F(152.24)],
     ['Objection', F(160.65)], ['The case flips: Morey and the memo', F(175.10)], ['Charge 2: the defenders', F(213.50)], ['Exhibit 2: the step-back rule', F(224.20)], ['Utah: is this legal?', F(244.90)], ['Iguodala and the refs', F(264.80)], ['Curry takes the stand', F(278.60)], ['Bledsoe', F(292.50)], ['Smart', F(319.00)], ['The crackdown: D\'Antoni and Harden', F(342.58)], ['2018-19 and Westbrook', F(355.18)], ['Charge 3: the franchises', F(394.26)], ['Houston: can\'t be fixed', F(401.32)], ['Brooklyn', F(412.92)], ['Morey, twice', F(447.82)], ['Philadelphia: Embiid', F(471.07)], ['The pay cut and Arenas', F(489.12)], ['Liar: Morey and Kyrie', F(510.37)], ['Clippers and Cleveland', F(554.12)], ['Charge 4: himself', F(595.02)], ['Boston 2023', F(600.17)], ['2015 and Lil B', F(646.62)], ['2018: 27 straight', F(668.61)], ['Denver 2025 and StatMuse', F(681.51)], ['Haberstroh\'s study', F(693.71)], ['Film room: Denver', F(752.99)], ['Arenas and his own words', F(795.21)], ['2026', F(835.36)], ['Knicks sweep and the co-star', F(864.26)], ['End of this pass', END]].map(([name, t0], i, a) => ({ name, t0, t1: a[i + 1] ? a[i + 1][1] : DUR }));
-  (async () => { await Promise.all([K.fonts, K.img('banner', 'banner.png'), ...['r13', 'morey', 'r5', 'r6w', 'r8', 'r10', 'd5', 'd6', 'f14c', 't7', 't1', 't8', 'h5b', 'h5c', 'h8', 'yt4', 'yt21', 'ytnc'].map(n => K.img(n, 'img/' + n + (n === 'morey' || n === 'r5' ? '.jpg' : '.png'))), ...['f3w', 'f3c', 'f8hm', 'f8p', 'f9t', 'f9l', 'f10j', 'f10p', 'f18'].map(n => K.img(n, 'img/' + n + '.jpg')), K.loadPic(0)]);
+  (async () => { await Promise.all([K.fonts, K.img('banner', 'banner.png'), ...['r13', 'morey', 'r5', 'r6w', 'r8', 'r10', 'd5', 'd6', 'f14c', 't7', 't1', 't8', 'h5b', 'h5c', 'h8'].map(n => K.img(n, 'img/' + n + (n === 'morey' || n === 'r5' ? '.jpg' : '.png'))), ...['f3w', 'f3c', 'f8hm', 'f8p', 'f9t', 'f9l', 'f10j', 'f10p', 'f18'].map(n => K.img(n, 'img/' + n + '.jpg')), K.loadPic(0)]);
     window.READY = true; for (let i = 1; i < K.PIC.length; i++) await K.loadPic(i); })();
 })();

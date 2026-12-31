@@ -38,10 +38,9 @@ INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are y
  (0.006,'HOOK c19','c19',197.58,1.90,{'z':1.0,'flash':1},{}),         # Stephen A.: "he should actually shave his beard"
  (0.007,'HOOK c16','c16',0.00,1.80,{'z':1.0,'flash':1},{}),           # Harden: "Daryl Morey is a liar"
  (35.37,'TITLE','co1',42.0, 3.60,{'z':1.0},{'crowd':1}),              # gavel, logo, title (sound: the building)
- (60.47,'HOLD', None, 0,    3.00,{},{'mute':1}),                      # 3 s of silence after "Make your call" (the freeze shot runs through it)
+ (60.47,'HOLD', None, 0,    1.60,{},{'mute':1}),                      # 3 s of silence after "Make your call" (the freeze shot runs through it)
  (104.20,'CLIP 2','c2',13.40,12.15,{'z':1.0},{}),                     # Bickerstaff: "he would foul bait me ... even just playing one on one versus me"
  (125.33,'CLIP 3','c3',11.90, 9.10,{'z':1.2,'y':0},{}),              # the Drew League fan
- (137.47,'YT4','black',0, 1.20,{'img':'yt4'},{'quiet':1}),                 # the episode's YouTube page for a beat: where the clip comes from (sb's list #10)
  (137.48,'CLIP 4','c4',642.40,7.50,{'z':1.0},{}),                     # Arenas: "he's a master baiter, dammit" + the room
  (154.57,'CLIP 6','c6', 0.00,15.55,{'frame':1},{}),                   # the poster-boy question, "Yeah, for sure ... just call the foul"
  (160.65,'CLIP 7','c7', 1.10, 9.05,{'z':1.0},{}),                     # the call, the celebration, "thank you Lord, I have a whistle" (trimmed, sb)
@@ -62,10 +61,8 @@ INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are y
  (620.26,'CLIP 17','c17',535.50,10.20,{'z':1.0},{}),                 # Game 1 2023: "Harden's got forty-five! Time out, Boston!"
  (624.80,'CLIP 18','c18',230.80,11.20,{'z':1.0},{}),                 # Game 4 2023 overtime: out to Harden for the three
  (646.12,'CLIP 19','c19',193.40,10.40,{'z':1.0},{}),                 # Stephen A.: "so awful, so bad, he should actually shave his beard so he could hide his identity"
-  (815.19,'YT21','black',0, 1.20,{'img':'yt21'},{'quiet':1}),
  (815.20,'CLIP 21','c21', 7.10,11.70,{'z':1.0},{}),                  # Arenas: "you know what you're looking for to paint the picture you want to paint"
  (826.96,'CLIP 25','c25',3078.10,15.20,{'z':1.0},{}),                # Harden: "long story short, it's for nothing. I lost a lot of money and I lost a lot of swagger"
- (874.38,'YTNC','black',0, 1.20,{'img':'ytnc'},{'quiet':1}),
  (874.39,'CLIP 22','c22',327.70,10.80,{'z':1.0},{}),                 # Nightcap: six turnovers, five buckets, "the sixth game in which he's had more turnovers than buckets"
  (877.11,'CLIP 23','c23',200.30, 6.20,{'z':1.0},{}),                 # Harden: "I think I did pretty good... I don't grade myself off shot making"
  (879.91,'CLIP 24','c24e',29.20,19.80,{'z':1.0},{}),                 # Mitchell: "I think we ignore leadership by him... the human... the empowerment"
@@ -75,6 +72,10 @@ INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are y
  (676.81,'AIR 5','h06',155.00,7.10,{'z':1.0},{}),                   # 2018 Game 7 call during the 27 misses: "Cannot find the range. Is there a point... where you stop shooting?"
  (693.25,'AIR 3','h07',646.40,9.20,{'z':1.0},{}),                    # 2025 Game 7 call: "Christie got it. Denver dominates Game 7, on to the second round"
  (781.05,'AIR 4','h10',2184.30,9.40,{'z':1.0},{}),                   # the film-room play at full speed with the real call: "step-back... off... Westbrook... to the line"
+ (322.40,'BREATH 1',None,0,0.30,{},{'quiet':1}),          # sb note 29: a beat after 'Opening night,' so the line doesn't rush
+ (323.30,'BREATH 2',None,0,0.20,{},{'quiet':1}),          # and after '2022,'
+ (389.34,'BREATH 3',None,0,0.60,{},{'quiet':1}),          # sb: the CTA came in rushed: a beat before 'If you're still on this jury'
+ (393.70,'BREATH 4',None,0,0.50,{},{'quiet':1}),          # and SUBSCRIBE holds a little longer before Charge 3
  (VO_END,'END',None,0,2.5,{},{'mute':1})]
 INS.sort(key=lambda i:i[0])   # the mix walks the inserts in VO order
 SKIP=[(502.12,510.37),(559.56,576.92),(587.20,589.51),(790.51,794.95)]   # + Arenas's $150M setup (CLIP 26 cut), the ballroom story and its callback (no real footage of it)   # also: "Harden's old teammate Patrick Beverley said it on his podcast" (CLIP 20 has no video)  # VO left out: "A few games into that season, his own coach stepped up to a microphone." (CLIP 5 missing; CLIP 6's question covers it)
