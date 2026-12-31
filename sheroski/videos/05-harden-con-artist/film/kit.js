@@ -45,7 +45,7 @@ window.KIT = (function () {
     g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
     const s = shot(t);
     if (v && v.readyState >= 2) {
-      const o = s.o || {}, still = o.frame || o.img || o.ph || s.k === 'black' || s.d < .8, u = eio(cl((t - s.t0) / s.d)), z = still ? 1 : o.freeze ? lerp(1, 1.08, u) : lerp(1, 1.05, u);
+      const o = s.o || {}, still = o.frame || o.img || o.ph || o.hold || s.k === 'black' || s.d < .8, u = eio(cl((t - s.t0) / s.d)), z = still ? 1 : o.freeze ? lerp(1, 1.08, u) : lerp(1, 1.05, u);
       const w = W * z, h = H * z; if (o.snap) g.filter = 'grayscale(1) contrast(1.12)'; g.drawImage(v, (W - w) / 2, (H - h) / 2, w, h); g.filter = 'none';   // a snap: the frame turns into a black-and-white photo
     } else if (!v) { g.fillStyle = '#777'; g.font = `32px ${SERIF}`; g.textAlign = 'center'; g.fillText('Loading this part of the film…', W / 2, H / 2); g.textAlign = 'left'; }
     return s;

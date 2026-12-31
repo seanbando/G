@@ -59,7 +59,7 @@ SH=[ # ---------------- cold open
  (137.55,'black',0,{'img':'r10'}),                     # August 2021 (to be swapped for the CBS Harden Rule capture)
  (143.50,'c7',18.9,{}),                                # the leans and hooks and flails (Nets at Bulls, Nov 2021: the cut-through the call let go)
  (148.30,'co1',90.0,{}),                               # Reporters nicknamed it the Harden Rule (the moves it was named for)
- (155.25,'c6o',10.0,{'frame':1}),                      # Then reporters put the question to Harden himself
+ (155.25,'c6o',10.0,{'frame':1,'cut':(.085,.06)}),       # the Zoom bar (Recording / Remove Pin) and the 'Nets PR' tag trimmed off. Then reporters put the question to Harden himself
  (157.95,'f06',492.0,{}),                              # The free throws dried up: Harden alone at the line, close up
  (160.65,'c7',0.0,{'r':.32}),                          # when a ref finally gave him one (runs straight into CLIP 7)
  (164.15,'c7',12.6,{'freeze':1}),                      # Objection.
@@ -86,11 +86,15 @@ SH=[ # ---------------- cold open
  (223.80,'d1',62.0,{}),                               # Exhibit 2 is the step-back
  (227.70,'d1',90.0,{}),                               # the rule (referee leadership, All-Star Weekend 2019)
  (232.40,'d1',102.0,{}),                              # the gather, two steps, stepping backwards counts
- (239.80,'d1',54.0,{'r':.6}),                         # Here's a normal one: gather, one, two, shot. Legal.
+ (239.80,'d1',55.86,{'hold':1}),                     # Here's a normal one (Bulls, starts after the Houston play that leaked in at 54-55.3)
+ (242.49,'d1',58.55,{'freeze':1,'hold':1}),          # the gather, held on its word
+ (243.90,'d1',58.55,{'r':.22,'hold':1}),             # one (58.7) on 244.6, two (58.9) on 245.4, shot (59.1) on 246.2
+ (246.60,'d1',59.14,{'hold':1}),                     # Legal: the ball flies
  (248.40,'d03',4.6,{}),                               # December 2018, Utah in Houston, final minute. Watch his feet.
  (255.30,'d03',11.0,{'freeze':1}),                    # Is this legal? (+2 s hold)
- (255.72,'d03',12.0,{'r':.65}),                       # Run it back: the gather, one, two, three
- (261.20,'d03',15.6,{'r':.3}),                              # The officials didn't call a travel
+ (255.72,'d03',14.53,{'r':.254,'hold':1}),            # Run it back: gather (15.0) on 257.6, one (15.2), two (15.45), three (15.65) on 260.1
+ (261.20,'d03',15.92,{'r':.5,'hold':1}),              # The officials didn't call a travel (stops before the camera whip at 16.8 and the channel card at 17.6)
+ (262.86,'d03',9.7,{'r':.3}),                          # a foul on Rubio: the live angle, the release and the contact, slowed
  (268.30,'black',0,{'img':'d5'}),                     # Iguodala tweeted at the referees' account
  (272.80,'black',0,{'img':'d6'}),                     # the refs answered him in public: "We missed this one"
  (277.70,'d1',130.0,{}),                               # the cleanest exhibit in the trial
@@ -212,7 +216,8 @@ SH=[ # ---------------- cold open
  (828.50,'co1',30.0,{}),                                 # hunting the call that worked in January
  (833.40,'h07',700.0,{}),                                # and trusting it to show up in May
  (836.60,'h12',133.0,{}),                                # 2026 punched a hole in the theory
- (840.00,'h12',400.0,{}),                                # Game 7 against Toronto: 11 for 13 at the line
+ (840.00,'h12',49.75,{}),                               # Game 7 against Toronto (was Jaylon Tyson's interview)
+ (843.40,'h12',53.35,{'r':.45}),                       # Harden went 11 for 13: Harden close up beside Scottie Barnes, same game
  (846.00,'h12',944.0,{}),                                # Cleveland won (the broadcast's own final, both logos)
  (848.40,'h12',300.0,{}),
  (854.20,'h13',20.0,{}),                                 # 30 in an overtime Game 5 against the Pistons
@@ -245,7 +250,7 @@ def seg(r):
         i=['-ss',f'{ss:.3f}','-i',S[k]]; w,h=round(1920/z/2)*2,round(1080/z/2)*2
         cov="scale=1920:1080:force_original_aspect_ratio=increase:in_range=auto:out_range=tv,crop=1920:1080"
         if op.get('frame'): # square or narrow interview: whole picture at its own shape on a dark, softly lit room
-            vf=f"setpts=(PTS-STARTPTS)/{rr},fps=30,split[a][b];[a]{cov},boxblur=40:3,eq=brightness=-0.32:saturation=.6[bg];[b]scale=-2:960:in_range=auto:out_range=tv[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1"
+            vf=f"setpts=(PTS-STARTPTS)/{rr},fps=30,split[a][b];[a]{cov},boxblur=40:3,eq=brightness=-0.32:saturation=.6[bg];[b]crop=iw:ih*{1-op.get('cut',(0,0))[0]-op.get('cut',(0,0))[1]:.4f}:0:ih*{op.get('cut',(0,0))[0]:.4f},scale=-2:960:in_range=auto:out_range=tv[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1"
         else:
             vf=f"setpts=(PTS-STARTPTS)/{rr},fps=30,{cov},crop={w}:{h}:(iw-{w})*{op.get('x',.5)}:(ih-{h})*{op.get('y',.42)},scale=1920:1080:flags=lanczos,setsar=1"
         if op.get('freeze'): vf=vf.replace('fps=30,','fps=30,trim=end_frame=1,loop=loop=-1:size=1:start=0,setpts=N/30/TB,',1)

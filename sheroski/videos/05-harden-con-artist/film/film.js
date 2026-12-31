@@ -14,11 +14,11 @@
     { img: 'r10', vo: 165.3, crop: [0, 900, 2175, 1000], keys: [[0, [140, 905, 880, 975]]] },
     { img: 'morey', vo: 185.3, keys: [[0, [0, 0, 2400, 1597]]] },
     { img: 'r13', vo: 192.9, keys: [[0, [820, 240, 1800, 500]]] },                                                                 // ESPN headline, byline and date
-    { img: 'r13', vo: 198.8, keys: [[0, [820, 1170, 1800, 1290]]], marks: [[198.96, 1262, 1372, 1264]] },                          // 18.6 points
+    { img: 'r13', vo: 198.8, keys: [[0, [820, 1170, 1800, 1290]]], marks: [[198.96, 1246, 1340, 1266, 31]] },                          // 18.6 points
     { img: 'r13', vo: 201.6, keys: [[0, [820, 780, 1800, 880]]], marks: [[203.48, 836, 1366, 827]] },                              // "Referees likely changed the eventual NBA champion"
     { img: 'r13', vo: 206.1, keys: [[0, [820, 890, 1800, 1020]]], marks: [[207.28, 972, 1238, 935]] },                             // never actually sent the memo
     { img: 'd5', vo: 268.3, keys: [[0, [0, 0, 1656, 560]], [270.4, [0, 1960, 1656, 2330]]], marks: [[271.3, 50, 530, 2226, 58]] },          // Iguodala tags @OfficialNBARefs (Dec 18, 2018)
-    { img: 'd6', vo: 272.8, keys: [[0, [0, 0, 1656, 600]]], marks: [[273.4, 902, 1582, 488, 56], [274.0, 50, 538, 556, 56]] },             // "We missed this one - it is a traveling violation."
+    { img: 'd6', vo: 272.8, keys: [[0, [0, 0, 1656, 600]]], marks: [[273.4, 822, 1582, 488, 56], [274.0, 50, 538, 556, 56]] },             // "We missed this one - it is a traveling violation."
     { img: 'f3w', vo: 412.6, keys: [[0, [0, 0, 2400, 1600]]] },
     { img: 'f3c', vo: 414.8, keys: [[0, [0, 0, 1568, 1003]]] },
     { img: 'morey', vo: 447.5, keys: [[0, [0, 0, 2400, 1597]]] },
@@ -35,7 +35,7 @@
     { img: 'h5b', vo: 661.2, keys: [[0, [0, 0, 1656, 753]]] },                                                                         // Lil B, May 28, 2015
     { img: 'h5c', vo: 666.7, keys: [[0, [0, 0, 1656, 825]]] },                                                                         // "lift the curse... world record for turnovers"
     { img: 't1', vo: 689.2, keys: [[0, [0, 0, 744, 746]]] },                                                                           // StatMuse, May 3, 2025
-    { img: 't8', vo: 692.95, ins: 1, keys: [[0, [0, 0, 744, 1046]]] },                                                                 // Shea Serrano, same night
+    { img: 't8', vo: 693.75, ins: 1, keys: [[0, [0, 0, 744, 1046]]] },                                                                 // Shea Serrano, same night
     { img: 'h8', vo: 694.2, keys: [[0, [500, 100, 1700, 1360]]] },                                                                     // Haberstroh: "The mystery of James Harden's Game 7s"
   ];
   const pageFor = s => PAGES.find(p => p.img === s.o.img && Math.abs((p.ins ? INS(p.vo) : F(p.vo)) - s.t0) < .05);
@@ -97,7 +97,7 @@
       serif(t, F(246.25), F(248.4), 'legal.', 1230, 760, 90); }
     // the replay: the count piles up down the side, the third step in red
     if (t >= F(257.58) && t < F(261.2)) { shade(t, F(257.58), F(261.2), 'l', .55);
-      land(t, F(257.58), F(261.2), 'GATHER', 110, 250, 80, { ls: 10 }); land(t, F(257.88), F(261.2), '1', 110, 520, 230); land(t, F(258.78), F(261.2), '2', 330, 520, 230); land(t, F(259.62), F(261.2), '3', 560, 560, 330, { col: RED, from: 1.8 }); }
+      land(t, F(257.58), F(261.2), 'GATHER', 110, 250, 80, { ls: 10 }); land(t, F(258.62), F(261.2), '1', 110, 520, 230); land(t, F(259.22), F(261.2), '2', 330, 520, 230); land(t, F(260.14), F(261.2), '3', 560, 560, 330, { col: RED, from: 1.8 }); }
     // 22 for 56, then the objection in the quote voice and the real average
     shade(t, F(313.09), F(317.3), 'l', .5); land(t, F(313.09), F(317.3), '22', 120, 640, 380); serif(t, F(313.75), F(317.3), 'for 56', 140, 760, 80);
     if (t >= F(317.37) && t < F(322.5)) { shade(t, F(317.37), F(322.5), 'c', .5); serif(t, F(317.37), F(322.5), 'Objection.', W / 2, 420, 150, { align: 'center' });
@@ -128,7 +128,7 @@
     shade(t, F(655.8), F(658.8), 'l', .55); land(t, F(655.8), F(658.8), '13', 120, 640, 400, { col: RED }); serif(t, F(656.5), F(658.8), 'turnovers, a playoff record', 140, 740, 50);
     if (t >= F(673.5) && t < F(677.5)) { shade(t, F(673.5), F(677.5), 'b', .6); land(t, F(673.5), F(677.5), '27', 110, 960, 300); serif(t, F(674.3), F(677.5), 'threes missed in a row', 120, 1030, 44); land(t, F(675.7), F(677.5), '10', 760, 960, 160, { col: RED }); serif(t, F(676.1), F(677.5), 'of them his', 770, 1030, 40); }
     serif(t, F(677.5), F(678.5), 'objection.', 1800, 980, 80, { align: 'right' });
-    if (t >= F(709.6) && t < F(716.6)) { shade(t, F(709.6), F(716.6), 'r', .6); [[709.6, '1ST', 'in steals'], [711.1, '4TH', 'in assists'], [714.5, '=', 'Tim Duncan in blocks']].forEach(([v, n, l], i) => { land(t, F(v), F(716.6), n, 1240, 380 + i * 200, 150); serif(t, F(v) + .1, F(716.6), l, 1500, 380 + i * 200, 48); }); }
+    statCard(t);
     shade(t, F(717.7), F(724.3), 'l', .55); land(t, F(717.7), F(724.3), '−8%', 120, 640, 300); serif(t, F(718.4), F(724.3), 'scoring, from his normal playoff level', 140, 740, 46);
     if (t >= F(732.0) && t < F(739.7)) { shade(t, F(732.0), F(739.7), 'c', .55); land(t, F(732.0), F(739.7), '.433', 640, 600, 220, { align: 'center' }); serif(t, F(732.9), F(739.7), 'shooting fouls a game, other playoff games', 640, 690, 36, { align: 'center' });
       land(t, F(736.2), F(739.7), '.29', 1300, 600, 220, { align: 'center' }); serif(t, F(736.4), F(739.7), 'in Game 7s', 1300, 690, 36, { align: 'center' }); land(t, F(737.6), F(739.7), '−32%', W / 2, 880, 140, { align: 'center', col: RED }); }
@@ -141,6 +141,20 @@
     shade(t, F(843.9), F(846.0), 'r', .55); land(t, F(843.9), F(846.0), '11-13', 1800, 620, 220, { align: 'right' }); serif(t, F(844.6), F(846.0), 'at the line, Game 7', 1790, 710, 48, { align: 'right' });
     shade(t, F(868.3), F(872.7), 'l', .55); land(t, F(868.3), F(872.7), '17.9%', 120, 600, 220); serif(t, F(869.5), F(872.7), 'from three', 130, 690, 46); land(t, F(870.7), F(872.7), '17', 120, 880, 180, { col: RED }); serif(t, F(871.0), F(872.7), 'turnovers, four games', 130, 950, 44);
     if (t >= END) serif(t, END + .2, DUR + 1, 'The verdict comes next.', W / 2, H / 2 + 20, 44, { align: 'center', a: .6 });
+  }
+
+  // Haberstroh's Game 7 ranks, set like a broadcast stat card (sb: "show it like actual stat card")
+  function statCard(t) {
+    const a = F(707.6), b = F(716.6); if (t < a || t >= b) return; const p = eo((t - a) / .3), x = 1060, y = 230, w = 780, rh = 150;
+    shade(t, a, b, 'r', .55); g.save(); g.globalAlpha = p; g.translate((1 - p) * 40, 0);
+    g.fillStyle = 'rgba(10,10,14,.82)'; g.fillRect(x, y, w, 150 + rh * 3); g.fillStyle = ROCK; g.fillRect(x, y, 8, 150 + rh * 3);
+    g.font = `34px ${K.ANTON}`; g.letterSpacing = '6px'; g.fillStyle = BONE; g.textAlign = 'left'; g.fillText('JAMES HARDEN · GAME 7s', x + 48, y + 64);
+    g.letterSpacing = '0px'; g.font = `italic 500 28px ${K.SERIF}`; g.fillStyle = 'rgba(241,237,227,.7)'; g.fillText('rank among 95 players with 5+ Game 7s since 1983-84', x + 48, y + 108); g.restore();
+    const R = [[709.62, '1ST', 'STEALS', ''], [711.10, '4TH', 'ASSISTS', 'ahead of Jokic, Bird and LeBron'], [714.46, 'T-', 'BLOCKS', 'tied with Tim Duncan']];
+    R.forEach(([v, n, l, note], i) => { const ry = y + 150 + i * rh; if (t < F(v)) return;
+      g.save(); g.globalAlpha = p * .25; g.fillStyle = BONE; g.fillRect(x + 40, ry, w - 80, 1.5); g.restore();
+      land(t, F(v), b, n, x + 48, ry + 112, 96, { from: 1.25 }); land(t, F(v) + .05, b, l, x + 270, ry + 72, 44, { ls: 6, from: 1 });
+      if (note) serif(t, F(v) + (i === 1 ? .66 : .3), b, note, x + 272, ry + 118, 30); });
   }
 
   // ---- the Houston Harden scale: 36.1, the player every team traded for, then what each franchise got.
@@ -170,7 +184,7 @@
 
   // ---- evidence markers: numbered yellow tents standing on the real floor, only on the frozen frames. [VO second of the freeze, number, floor point x, y, size]
   // The count runs through the whole trial; the Hezonja freeze comes back in Charge 4 with its 1 still standing.
-  const MARKS = [[55.15, 1, 980, 1015, 130], [255.30, 2, 652, 905, 100], [304.95, 3, 610, 1010, 120], [724.30, 1, 980, 1015, 130], [782.60, 4, 1045, 972, 82]];
+  const MARKS = [[55.15, 1, 980, 1015, 130], [304.95, 2, 610, 1010, 120], [724.30, 1, 980, 1015, 130], [782.60, 3, 1045, 972, 82]];   // Utah's marker removed (sb: wrong spot)
   function tent(t, s, n, x, y, S) {
     const a = s.t0 + .35, p = eo((t - a) / .18); if (p <= 0) return;
     const z = lerp(1, 1.08, K.eio(cl((t - s.t0) / s.d)));   // follow the freeze's slow push, which scales about the centre

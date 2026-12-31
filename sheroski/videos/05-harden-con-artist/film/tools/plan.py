@@ -51,7 +51,7 @@ INS=[(0.0,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are yo
  (619.90,'CLIP 17','c17',535.50,10.20,{'z':1.0},{}),                 # Game 1 2023: "Harden's got forty-five! Time out, Boston!"
  (624.15,'CLIP 18','c18',230.80,11.20,{'z':1.0},{}),                 # Game 4 2023 overtime: out to Harden for the three
  (645.80,'CLIP 19','c19',193.40,10.40,{'z':1.0},{}),                 # Stephen A.: "so awful, so bad, he should actually shave his beard so he could hide his identity"
- (692.95,'T8','black',0, 4.00,{'img':'t8'},{'quiet':1}),             # Shea Serrano's real tweet, read in silence after StatMuse's
+ (693.75,'T8','black',0, 3.00,{'img':'t8'},{'quiet':1}),             # Shea Serrano's real tweet, read in silence after StatMuse's
  (816.40,'CLIP 21','c21', 7.10,11.70,{'z':1.0},{}),                  # Arenas: "you know what you're looking for to paint the picture you want to paint"
  (828.20,'CLIP 25','c25',3078.10,15.20,{'z':1.0},{}),                # Harden: "long story short, it's for nothing. I lost a lot of money and I lost a lot of swagger"
  (875.60,'CLIP 22','c22',327.70,10.80,{'z':1.0},{}),                 # Nightcap: six turnovers, five buckets, "the sixth game in which he's had more turnovers than buckets"
