@@ -111,6 +111,7 @@
     shade(t, F(149.28), F(150.27), 'c', .45); serif(t, F(148.52), F(150.27), 'reporters called it', W / 2, 400, 52, { align: 'center' }); land(t, F(149.28), F(150.27), 'THE HARDEN RULE', W / 2, 640, 230, { align: 'center', ls: 4 });
     // OBJECTION on his celebration
     if (t >= F(161.07) && t < F(161.80)) { const j = (1 - cl((t - F(161.07)) / .25)) * 14; g.save(); g.translate(K.hash(Math.floor(t * 30)) * j - j / 2, K.hash(Math.floor(t * 30) + 7) * j - j / 2); shade(t, F(161.07), F(161.80), 'c', .55); land(t, F(161.07), F(161.80), 'OBJECTION.', W / 2, 640, 290, { align: 'center', from: 1.7, col: BONE }); g.restore(); }
+    land(t, F(129.02), F(130.50), '42', 1760, 560, 300, { align: 'right' }); serif(t, F(129.20), F(130.50), 'points, that night', 1752, 640, 46, { align: 'right' });   // creative: the 42 drops in on the swish
     // the league's own words
     if (t >= F(166.31) - .1 && t < F(170.00)) { shade(t, F(166.31), F(170.00), 'l', .7);
       pull(t, F(166.32), F(170.00), [{ at: F(166.32), parts: [['changes to ', 0], ['interpretations,', 1]] }, { at: F(168.06), parts: [['not to the rules themselves.”', 0]] }], { x: 190, y: 600, size: 74, align: 'l', who: 'NBA head of referee development', whoAt: F(168.70) }); }
@@ -317,6 +318,13 @@
         if (vnote) serif(t, F(vnat), F(vb), vnote, cx, H - 40, 40, { align: 'center' }); }
     }
   }
+  const FX = [
+    ['shake', F(62.62), F(62.62) + .35, 26],                // "Foul." the whistle lands like a hit
+    ['punch', F(159.30), F(160.65), 1.2, .86, .52],          // "like he'd hit a game winner": in on the celebration
+    ['punch', F(304.36), F(306.90), 1.25, .82, .32],          // "waiting in line behind Harden at the grocery store": in on the two of them
+    ['punch', F(552.44), F(553.90), 1.3, .62, .5],          // "...was the one who got conned": in on his face
+    ['shake', F(785.16), F(785.16) + .3, 18],                // "never got back to box him out."
+  ];
   window.renderOut = function (t) {
     t = cl(+t || 0, 0, DUR - .001); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none';
     const s = K.picture(t), o = s.o || {};
@@ -330,6 +338,11 @@
     if (o.snap) flash(t, s.t0, .1);   // the camera flash on the frame the shutter clicks
     // the cold open stays in colour (sb, 2026-12-31: the rapid-fire open replaced it); black and white only for the closing walk-up and the shutter freezes
     { const a = F(880.30), b = F(884.30); if (t >= a && t < b) { sg.setTransform(1, 0, 0, 1, 0, 0); sg.drawImage(g.canvas, 0, 0); g.save(); g.filter = 'grayscale(1) contrast(1.14) brightness(.9)'; g.drawImage(SNAP, 0, 0); g.restore(); } }
+    // creative pass (sb, 2026-12-31: "edit like a creative editor"): punch-ins on reactions, a jolt on the hard hits. [kind, film start, film end, zoom/amp, cx, cy]
+    for (const [kind, a, b, z, cx, cy] of FX) { if (t < a || t >= b) continue; sg.setTransform(1, 0, 0, 1, 0, 0); sg.drawImage(g.canvas, 0, 0); g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
+      if (kind === 'punch') { const p = eo(cl((t - a) / .14)), s = 1 + (z - 1) * p, X = cx * W, Y = cy * H; g.translate(X, Y); g.scale(s, s); g.translate(-X, -Y); if (p < 1) g.filter = `blur(${((1 - p) * 4).toFixed(1)}px)`; }
+      else { const f = Math.floor(t * 30), d = (1 - (t - a) / (b - a)) * z; g.translate(W / 2 + (K.hash(f) - .5) * d, H / 2 + (K.hash(f + 9) - .5) * d); g.scale(1.04, 1.04); g.translate(-W / 2, -H / 2); }
+      g.drawImage(SNAP, 0, 0); g.restore(); }
     caseCard(t);
     type(t);
     for (const [a, b, n, at, unit] of STEPS) scaleRow(t, a, b, n, at, unit);

@@ -92,7 +92,8 @@ SH=[ # ---------------- cold open
  (243.10,'r01',191.22,{'hold':1}),              # legal: the ball goes in                     # Legal: the ball flies
  (244.90,'d03',4.6,{}),                               # December 2018, Utah in Houston, final minute. Watch his feet.
  (251.80,'d03',15.30,{'freeze':1}),       # Is this legal? frozen on the third step (replay angle, feet checked frame by frame)                    # Is this legal? (+2 s hold)
- (252.47,'d03',14.564,{'r':.135,'hold':1}),   # Run it back: gather (14.78) lands on 'gather' 254.08
+ (252.47,'d03',15.30,{'rev':1,'r':2.6,'z':1.06}),      # creative: on "Run it back" the tape rewinds from the third step to the catch
+ (252.75,'d03',14.564,{'r':.135,'hold':1}),   # Run it back: gather (14.78) lands on 'gather' 254.08
  (255.12,'d03',14.92,{'r':.25,'hold':1}),    # step 1 (14.92) on 'one', step 2 (15.10) on 'two', step 3 (15.30) on 'three'            # Run it back: gather (15.0) on 257.6, one (15.2), two (15.45), three (15.65) on 260.1
  (257.70,'d03',15.57,{'r':.5,'hold':1}),              # The officials didn't call a travel (stops before the camera whip at 16.8 and the channel card at 17.6)
  (259.36,'d03',9.7,{'r':.3}),                          # a foul on Rubio: the live angle, the release and the contact, slowed
@@ -297,12 +298,14 @@ def seg(r):
     if k=='black': i=['-f','lavfi','-i','color=black:s=1920x1080:r=30']; vf='null'
     else:
         i=['-ss',f'{ss:.3f}','-i',S[k]]; w,h=round(1920/z/2)*2,round(1080/z/2)*2
+        if op.get('rev'): span=n/30*rr; i=['-ss',f'{max(0,ss-span):.3f}','-t',f'{span+.05:.3f}','-i',S[k]]   # creative pass: "Run it back" really runs it back
         cov="scale=1920:1080:force_original_aspect_ratio=increase:in_range=auto:out_range=tv,crop=1920:1080"
         if op.get('frame'): # square or narrow interview: whole picture at its own shape on a dark, softly lit room
             vf=f"setpts=(PTS-STARTPTS)/{rr},fps=30,split[a][b];[a]{cov},boxblur=40:3,eq=brightness=-0.32:saturation=.6[bg];[b]crop=iw:ih*{1-op.get('cut',(0,0))[0]-op.get('cut',(0,0))[1]:.4f}:0:ih*{op.get('cut',(0,0))[0]:.4f},scale=-2:960:in_range=auto:out_range=tv[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1"
         else:
             vf=f"setpts=(PTS-STARTPTS)/{rr},fps=30,{cov},crop={w}:{h}:(iw-{w})*{op.get('x',.5)}:(ih-{h})*{op.get('y',.42)},scale=1920:1080:flags=lanczos,setsar=1"
         if op.get('freeze'): vf=vf.replace('fps=30,','fps=30,trim=end_frame=1,loop=loop=-1:size=1:start=0,setpts=N/30/TB,',1)
+        if op.get('rev'): vf='reverse,'+vf
         if op.get('blur'): vf+=',boxblur=22:2,eq=brightness=-0.12'
     vf+=',format=yuv420p'
     if op.get('pop'): i=['-loop','1','-i',popframe(k,ss,vf.replace('trim=end_frame=1,loop=loop=-1:size=1:start=0,setpts=N/30/TB,',''),op['pop'])]; vf='format=yuv420p'

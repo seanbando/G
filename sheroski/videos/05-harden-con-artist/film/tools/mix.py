@@ -42,6 +42,9 @@ for k,(name,v) in enumerate(CUE):
     if k+1<len(CUE): seg[-f:]*=np.linspace(1,0,f,dtype=np.float32)[:,None]
     i0=int(a*SR); bed[i0:i0+len(seg)]+=seg[:len(bed)-i0]
 e=int(plan.ins_start(plan.VO_END)*SR); env[e:]=np.linspace(1,2.5,len(env)-e); bed[:int(.05*SR)]*=0
+# creative pass: the music cuts out dead for punchlines and reveals, then comes back
+for v0,v1 in [(62.40,63.10),(90.34,91.30),(339.90,342.60),(400.30,401.50),(481.60,482.70),(549.00,549.60),(772.30,773.96),(794.60,795.60)]:
+    hush(plan.film(v0),plan.film(v1)-plan.film(v0),.08)
 out+=bed*env[:,None]
 # effects (real recordings already in the kit): logo hit, the camera shutter on the exact frame of each snap (sb's keeper), hit on OBJECTION
 P=X+'px/'
@@ -59,8 +62,16 @@ for f,at,v,d in [(X+'hit',plan.ins_start(35.37),-9,0),(X+'shutter',plan.film(55.
                  (X+'stamp',plan.film(915.9),-13,.6),
                  (X+'stamp',plan.film(920.5),-13,.6),
                  (X+'stamp',plan.film(928.1),-13,.6),
-                 (X+'stamp',plan.film(933.4),-13,.6)]:   # charge cards and verdict strips (sb, 2026-12-31)        # the Hezonja snap, back again
-    x=rd(f+'.mp3')*10**(v/20)
+                 (X+'stamp',plan.film(933.4),-13,.6),
+                 (X+'hit',plan.film(62.62),-12,0),            # creative: "Foul." in the silence
+                 (X+'swish',plan.film(129.02),-15,0),         # the 42 drops through the net
+                 (X+'buzzer',plan.film(160.04),-15,1.2),      # "like he'd hit a game winner": the game-winner horn, on a free throw
+                 (X+'whoosh',plan.film(176.00),-18,0),        # the case flips
+                 (X+'REVSWISH',plan.film(252.47),-14,0),      # Run it back: the tape rewinds
+                 (X+'hit',plan.film(553.22),-14,0),           # "...who got conned."
+                 (X+'whoosh',plan.film(554.10),-20,0),        # Ten weeks later, a Clipper
+                 (X+'hit',plan.film(797.54),-14,0)]:          # "a defense nobody expected"    # charge cards and verdict strips (sb, 2026-12-31)        # the Hezonja snap, back again
+    x=(rd(X+'whoosh.mp3')[::-1].copy() if f.endswith('REVSWISH') else rd(f+'.mp3'))*10**(v/20)
     if d: x=fade(x[:int(d*SR)].copy(),.02,.3)
     put(x,at)
 out=out[:int(plan.DUR*SR)]
