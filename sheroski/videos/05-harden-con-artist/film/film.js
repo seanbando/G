@@ -16,9 +16,9 @@
     { img: 'r13', vo: 189.40, keys: [[0, [820, 240, 1800, 500]]] },                                                                 // ESPN headline, byline and date
     { img: 'r13', vo: 195.30, keys: [[0, [820, 1170, 1800, 1290]]], marks: [[195.46, 1246, 1340, 1266, 31]] },                          // 18.6 points
     { img: 'r13', vo: 198.10, keys: [[0, [820, 780, 1800, 880]]], marks: [[199.98, 836, 1366, 827]] },                              // "Referees likely changed the eventual NBA champion"
-    { img: 'r13', vo: 202.60, keys: [[0, [820, 890, 1800, 1020]]], marks: [[203.78, 972, 1238, 935]], circles: [[204.00, 962, 908, 1246, 950]] },                             // never actually sent the memo
+    { img: 'r13', vo: 202.60, keys: [[0, [820, 890, 1800, 1020]]], marks: [[203.78, 972, 1238, 935]] },                             // never actually sent the memo
     { img: 'd5', vo: 264.80, keys: [[0, [0, 0, 1656, 560]], [266.90, [0, 1960, 1656, 2330]]], marks: [[267.80, 50, 530, 2226, 58]] },          // Iguodala tags @OfficialNBARefs (Dec 18, 2018)
-    { img: 'd6', vo: 269.30, keys: [[0, [0, 0, 1656, 600]]], marks: [[269.90, 822, 1582, 488, 56], [270.50, 50, 538, 556, 56]], circles: [[271.10, 44, 506, 548, 566]] },             // "We missed this one - it is a traveling violation."
+    { img: 'd6', vo: 269.30, keys: [[0, [0, 0, 1656, 600]]], marks: [[269.90, 822, 1582, 488, 56], [270.50, 50, 538, 556, 56]] },             // "We missed this one - it is a traveling violation."
     { img: 'f3w', vo: 412.92, keys: [[0, [0, 0, 2400, 1600]]] },
     { img: 'f3c', vo: 415.12, keys: [[0, [0, 0, 1568, 1003]]] },
     { img: 'morey', vo: 447.82, keys: [[0, [0, 0, 2400, 1597]]] },
