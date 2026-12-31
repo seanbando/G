@@ -144,7 +144,7 @@
     if (t >= F(628.02) && t < F(632.02)) { shade(t, F(628.02), F(632.02), 'r', .55); land(t, F(628.02), F(632.02), '9', 1800, 520, 300, { align: 'right' }); land(t, F(628.92), F(632.02), '3-11', 1800, 680, 120, { align: 'right' }); land(t, F(630.12), F(632.02), '−24', 1800, 820, 120, { align: 'right', col: RED }); }
     serif(t, F(637.62), F(638.62), 'Sustained.', W / 2, 560, 130, { align: 'center' });
     shade(t, F(655.94), F(658.93), 'l', .55); land(t, F(655.94), F(658.93), '13', 120, 640, 400, { col: RED }); serif(t, F(656.62), F(658.93), 'turnovers, a playoff record', 140, 740, 50);
-    if (t >= F(673.01) && t < F(677.01)) { shade(t, F(673.01), F(677.01), 'b', .6); land(t, F(673.01), F(677.01), '27', 110, 960, 300); serif(t, F(673.81), F(677.01), 'threes missed in a row', 120, 1030, 44); land(t, F(675.21), F(677.01), '10', 760, 960, 160, { col: RED }); serif(t, F(675.61), F(677.01), 'of them his', 770, 1030, 40); }
+    if (t >= F(673.01) && t < INS(676.85)) { shade(t, F(673.01), INS(676.85), 'b', .6); land(t, F(673.01), INS(676.85), '27', 110, 960, 300); serif(t, F(673.81), INS(676.85), 'threes missed in a row', 120, 1030, 44); land(t, F(675.21), INS(676.85), '10', 760, 960, 160, { col: RED }); serif(t, F(675.61), INS(676.85), 'of them his', 770, 1030, 40); }
     serif(t, F(677.01), F(678.01), 'objection.', 1800, 980, 80, { align: 'right' });
     statCard(t);
     shade(t, F(717.21), F(723.81), 'l', .55); land(t, F(717.21), F(723.81), '−8%', 120, 640, 300); serif(t, F(717.91), F(723.81), 'scoring, from his normal playoff level', 140, 740, 46);

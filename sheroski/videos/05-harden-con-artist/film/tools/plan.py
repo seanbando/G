@@ -64,6 +64,7 @@ INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are y
  # breathers (sb, 2026-12-31: "let certain moments breathe to land harder"): the narrator stops, the real broadcast plays with its own sound
  (202.95,'AIR 1','r15',251.50,6.70,{'z':1.0},{}),                    # 2018 Game 7 call: "This crowd has stunned... the 65-win Rockets..."
  (612.60,'AIR 2','h01c',527.60,10.40,{'z':1.0},{}),                  # 2023 Game 7 call: "...the MVP... They've fallen short, not closed out"
+ (676.85,'AIR 5','h06',155.00,7.10,{'z':1.0},{}),                   # 2018 Game 7 call during the 27 misses: "Cannot find the range. Is there a point... where you stop shooting?"
  (693.25,'AIR 3','h07',646.40,9.20,{'z':1.0},{}),                    # 2025 Game 7 call: "Christie got it. Denver dominates Game 7, on to the second round"
  (781.05,'AIR 4','h10',2184.30,9.40,{'z':1.0},{}),                   # the film-room play at full speed with the real call: "step-back... off... Westbrook... to the line"
  (VO_END,'END',None,0,2.5,{},{'mute':1})]
