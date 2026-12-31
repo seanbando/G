@@ -41,6 +41,11 @@
   const pageFor = s => PAGES.find(p => p.img === s.o.img && Math.abs((p.ins ? INS(p.vo) : F(p.vo)) - s.t0) < .05);
   const WD = (s, t0) => s.split(' ').map((w, i, a) => [w, t0[i]]);
 
+  // the witnesses' own words float up as they say them (sb's list #2): quote face, curly quotes, a slow rise; only the key phrase is big
+  function testimony(t, t0, end, Q, side) {
+    if (t < t0 || t >= end) return; shade(t, t0 + Q[0][0], end, side, .5);
+    for (const [at, s, x, y, size, o] of Q) { const a = t0 + at; if (t < a) continue; serif(t, a, end, s, x, y - 16 * cl((t - a) / 4), size, o || {}); }
+  }
   function type(t) {
     // ---- cold open
     shade(t, F(1.88), F(4.40), 'l', .5);
@@ -119,6 +124,9 @@
     shade(t, F(501.15), F(502.32), 'l', .55); land(t, F(501.15), F(502.32), '10.7', 120, 620, 300); serif(t, F(501.22), F(502.32), 'assists a game, most in the league', 140, 710, 46);
     serif(t, F(547.91), F(549.22), 'never proven.', 1780, 1000, 70, { align: 'right' });
     // ---- Charge 4
+    // Stephen A. (CLIP 19) and Nightcap (CLIP 22): offsets are seconds into each clip, read off the clip's own audio
+    testimony(t, INS(646.12), INS(646.12) + 10.4, [[1.14, '“so awful,”', 560, 230, 62], [2.64, '“so bad,”', 1360, 230, 62, { align: 'right' }], [5.02, '“shave his beard”', W / 2, 400, 128, { align: 'center' }], [6.66, '“…hide his identity.”', W / 2, 480, 52, { align: 'center', a: .9 }]], 't');
+    testimony(t, INS(874.36), INS(874.36) + 10.8, [[0.68, '“six turnovers”', 300, 800, 62], [5.96, '“five.”', 1620, 800, 62, { align: 'right' }], [8.82, '“more turnovers than buckets.”', W / 2, 920, 96, { align: 'center' }]], 'b');
     if (t >= F(602.72) && t < F(604.17)) { shade(t, F(602.72), F(604.17), 'c', .55); land(t, F(602.72), F(604.17), '0', W / 2, 700, 560, { align: 'center' }); serif(t, F(602.92), F(604.17), 'fourth-quarter points', W / 2, 800, 52, { align: 'center' }); }
     serif(t, F(612.62), F(613.52), 'objection.', 110, 980, 80);
     if (t >= F(628.02) && t < F(632.02)) { shade(t, F(628.02), F(632.02), 'r', .55); land(t, F(628.02), F(632.02), '9', 1800, 520, 300, { align: 'right' }); land(t, F(628.92), F(632.02), '3-11', 1800, 680, 120, { align: 'right' }); land(t, F(630.12), F(632.02), '−24', 1800, 820, 120, { align: 'right', col: RED }); }
@@ -128,8 +136,22 @@
     serif(t, F(677.01), F(678.01), 'objection.', 1800, 980, 80, { align: 'right' });
     statCard(t);
     shade(t, F(717.21), F(723.81), 'l', .55); land(t, F(717.21), F(723.81), '−8%', 120, 640, 300); serif(t, F(717.91), F(723.81), 'scoring, from his normal playoff level', 140, 740, 46);
-    if (t >= F(731.51) && t < F(739.21)) { shade(t, F(731.51), F(739.21), 'c', .55); land(t, F(731.51), F(739.21), '.433', 640, 600, 220, { align: 'center' }); serif(t, F(732.41), F(739.21), 'shooting fouls a game, other playoff games', 640, 690, 36, { align: 'center' });
-      land(t, F(735.71), F(739.21), '.29', 1300, 600, 220, { align: 'center' }); serif(t, F(735.91), F(739.21), 'in Game 7s', 1300, 690, 36, { align: 'center' }); land(t, F(737.11), F(739.21), '−32%', W / 2, 880, 140, { align: 'center', col: RED }); }
+    // .433 then .29: a chart that builds as it's said (sb's list #9). The second bar starts at the first one's height and drops; the lost part burns off red.
+    if (t >= F(731.51) && t < F(739.21)) { const a = F(731.51), b = F(739.21), d = F(735.71), e = F(737.11); shade(t, a, b, 'c', .62);
+      const base = 860, k = 1200, h1 = .433 * k, h2 = .29 * k, x1 = 720, x2 = 1200, bw = 210;
+      const push = K.eio(cl((t - d) / .6)) * (1 - K.eio(cl((t - e - .2) / .7))), z = 1 + .07 * push;   // lean in on the drop, ease back out for the verdict
+      g.save(); g.translate(x2, base - h2); g.scale(z, z); g.translate(-x2, -(base - h2));
+      g.globalAlpha = eo(cl((t - a) / .25)); g.fillStyle = 'rgba(241,238,230,.35)'; g.fillRect(560, base, 860, 3);                       // the floor line
+      const g1 = K.eio(cl((t - a) / .55)); g.fillStyle = BONE; g.globalAlpha = .94; g.fillRect(x1 - bw / 2, base - h1 * g1, bw, h1 * g1);
+      if (t >= a + .3) { const q = eo(cl((t - a - .9) / .6)); g.globalAlpha = 1; land(t, a + .3, b, '.433', x1, base - h1 - 30, 120, { align: 'center' }); }
+      if (t >= d - .15) { const u = K.eio(cl((t - d) / .5)), hh = lerp(h1, h2, u), burn = cl((t - d - .5) / .6);
+        g.globalAlpha = .94; g.fillStyle = BONE; g.fillRect(x2 - bw / 2, base - hh, bw, hh);
+        if (u > 0) { g.globalAlpha = .9 * (1 - burn); g.strokeStyle = RED; g.lineWidth = 4; g.setLineDash([14, 10]); g.strokeRect(x2 - bw / 2, base - h1, bw, h1 - h2); g.setLineDash([]); g.fillStyle = RED; g.globalAlpha = .28 * (1 - burn); g.fillRect(x2 - bw / 2, base - h1, bw, (h1 - h2) * u); }
+        g.globalAlpha = 1; land(t, d + .5, b, '.29', x2, base - h2 - 30, 120, { align: 'center' }); }
+      g.restore();
+      serif(t, a + .9, b, 'shooting fouls a game, other playoff games', x1, base + 62, 32, { align: 'center' });
+      serif(t, d + .2, b, 'in Game 7s', x2, base + 62, 32, { align: 'center' });
+      land(t, e, b, '−32%', x2 + 330, base - h1 + 120, 130, { align: 'center', col: RED }); }
     serif(t, F(739.21), F(740.31), 'objection.', 110, 980, 80);
     if (t >= F(741.31) && t < F(752.99)) { shade(t, F(741.31), F(752.99), 'c', .6); land(t, F(741.31), F(752.99), '.14 × 3', W / 2, 520, 200, { align: 'center' }); land(t, F(747.71), F(752.99), '< ½ point', W / 2, 760, 170, { align: 'center' }); serif(t, F(748.91), F(752.99), 'over seven games', W / 2, 850, 50, { align: 'center' }); }
     serif(t, F(770.70), F(773.97), 'no whistle.', 1780, 980, 90, { align: 'right' });   // over the live play, which keeps running
@@ -262,6 +284,9 @@
     if (o.flash) flash(t, s.t0, .12);
     if (o.freeze) for (const [vo, n, x, y, S] of MARKS) if (Math.abs(F(vo) - s.t0) < .05) tent(t, s, n, x, y, S);
     if (o.snap) flash(t, s.t0, .1);   // the camera flash on the frame the shutter clicks
+    // the cold open plays in black and white after his "flopper?" line; colour snaps back on "court's in session" (sb's list #7)
+    { const a = INS(0) + 2.55, b = F(34.60); if (t >= a && t < b) { sg.setTransform(1, 0, 0, 1, 0, 0); sg.drawImage(g.canvas, 0, 0); g.save(); g.filter = 'grayscale(1) contrast(1.14) brightness(.94)'; g.drawImage(SNAP, 0, 0); g.restore(); }
+      if (t >= b && t < b + .1) flash(t, b, .1); }
     caseCard(t);
     type(t);
     for (const [a, b, n, at, unit] of STEPS) scaleRow(t, a, b, n, at, unit);

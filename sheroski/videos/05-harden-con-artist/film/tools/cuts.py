@@ -26,7 +26,7 @@ SH=[ # ---------------- cold open
  (45.00,'r01',170.9,{}),                               # sitting on 56
  (47.45,'r01',173.0,{}),                               # Hezonja closes out on him behind the arc
  (50.70,'r01',188.686,{'r':.52}),                        # rocks him, steps back, rises, Hezonja comes flying in
- (55.15,'r01',177.134,{'freeze':1,'snap':1,'z':1.45,'x':0,'y':1}), # SNAP on the contact: live angle, punched in (Hezonja's body into Harden). Make your call (+3 s hold)
+ (55.15,'r01',177.134,{'freeze':1,'snap':1,'z':1.45,'x':0,'y':1,'pop':[(560,60,1240,1080)]}), # SNAP on the contact: live angle, punched in (Hezonja's body into Harden). Make your call (+3 s hold)
  (60.90,'r01',176.9,{}),                               # The referee made his. Foul.
  (63.60,'r01',191.0,{'r':1.3}),                              # Harden drains the three (baseline replay, ball through the net)
  (64.75,'r01b',2926.0,{}),                              # hits the free throw
@@ -105,7 +105,7 @@ SH=[ # ---------------- cold open
  (290.40,'d07',26.0,{}),                              # he had a theory about why
  (292.50,'d8b',19.0,{'z': 1.15, 'x': 1, 'y': 0}),                            # Defenders got desperate. March 2019, Milwaukee
  (296.00,'d8b',36.0,{'z':1.15,'x':1,'y':0,'r':.8}),                   # Bledsoe on Harden's left hip: the whole possession runs
- (301.45,'d8b',36.78,{'z':1.15,'x':1,'y':0,'freeze':1}),              # then back on the replay, frozen: practically standing behind him
+ (301.45,'d8b',36.78,{'z':1.15,'x':1,'y':0,'freeze':1,'pop':[(440,240,1380,1080)]}),              # then back on the replay, frozen: practically standing behind him
  (303.50,'d8b',28.0,{'z': 1.15, 'x': 1, 'y': 0}),                            # a man waiting in line at the grocery store
  (307.20,'d8b',120.0,{'z': 1.15, 'x': 1, 'y': 0}),                           # It also sort of worked: 22 for 56
  (313.80,'d8b',196.0,{'z': 1.15, 'x': 1, 'y': 0}),                           # OBJECTION. 32 and a half points
@@ -121,7 +121,12 @@ SH=[ # ---------------- cold open
  (358.58,'d10b',51.5,{}),                             # 36.1 a game
  (361.58,'d10b',54.0,{}),                             # the most since Michael Jordan
  (364.58,'d1',178.0,{}),                              # 37 in 1986-87
- (367.25,'d10b',93.0,{}),                             # 30 or more in 32 straight games
+ (367.25,'d10b',32.5,{'flash':1}),                        # fast burst only here (sb's list #11): five streak games, 0.3 s each, flash on every cut
+ (367.55,'d10b',52.5,{'flash':1}),
+ (367.85,'d10b',57.5,{'flash':1}),
+ (368.15,'d10b',62.6,{'flash':1}),
+ (368.45,'d10b',110.5,{'flash':1}),
+ (368.78,'d10b',93.0,{}),                             # 30 or more in 32 straight games
  (370.48,'d10b',108.0,{}),                            # a run only Wilt Chamberlain ever topped
  (373.18,'d1',186.0,{}),                              # his step-back threes: 1.20 a shot
  (376.98,'d1',222.0,{}),                              # better than the Warriors' league-leading 1.15
@@ -204,7 +209,7 @@ SH=[ # ---------------- cold open
  (699.71,'h07',150.0,{}),                                # every player since 1983-84 with five Game 7s
  (707.51,'h07',400.0,{}),                                # 1st in steals, 4th in assists, Duncan in blocks
  (716.11,'h07',500.0,{}),                                # scoring down about 8 percent
- (723.81,'r01',177.134,{'freeze':1,'snap':1,'z':1.45,'x':0,'y':1}), # back to charge one: the Hezonja contact, frozen again
+ (723.81,'r01',177.134,{'freeze':1,'snap':1,'z':1.45,'x':0,'y':1,'pop':[(560,60,1240,1080)]}), # back to charge one: the Hezonja contact, frozen again
  (729.31,'h07',600.0,{}),                                # .433 a game, .29 in Game 7s
  (739.21,'h07',620.0,{}),                                # OBJECTION. Do the math
  (752.99,'h10',2170.0,{}),                               # stop counting whistles and watch one possession
@@ -243,6 +248,22 @@ def rows():
     o.sort(key=lambda r:(r[0],r[4]=='n')); out=[]
     for j,r in enumerate(o): out.append(r+[(o[j+1][0] if j+1<len(o) else DUR)-r[0]])
     return out
+def popframe(k,ss,vf,boxes): # sb's list #3: the freeze in black and white, only Harden and his defender keep their colour, with a soft glow
+    import numpy as np,cv2,onnxruntime as ort
+    out=f"{SEG}/pop_{hashlib.md5(json.dumps([k,ss,vf,boxes]).encode()).hexdigest()[:14]}.png"
+    if os.path.exists(out): return out
+    raw=subprocess.run(['ffmpeg','-v','error','-ss',f'{ss:.3f}','-i',S[k],'-vf',vf.replace(',format=yuv420p',''),'-frames:v','1','-f','rawvideo','-pix_fmt','bgr24','-'],capture_output=True,check=True).stdout
+    f=np.frombuffer(raw,np.uint8).reshape(1080,1920,3).astype(np.float32)/255
+    N=ort.InferenceSession(os.path.expanduser('~/.rembg/models/isnet-general-use/isnet-general-use.onnx'),providers=['CPUExecutionProvider']); i0=N.get_inputs()[0].name
+    x=cv2.resize(f,(1024,1024),interpolation=cv2.INTER_AREA)[...,::-1]; x=x/max(x.max(),1e-6)-.5; y=N.run(None,{i0:x.transpose(2,0,1)[None].astype(np.float32)})[0][0,0]; y=(y-y.min())/max(y.max()-y.min(),1e-6)
+    m=cv2.resize(y,(1920,1080),interpolation=cv2.INTER_CUBIC); m=np.clip((m-.35)/.4,0,1)
+    b=np.zeros((1080,1920),np.float32)
+    for x0,y0,x1,y1 in boxes: b[y0:y1,x0:x1]=1
+    b=cv2.GaussianBlur(b,(0,0),18); m=cv2.GaussianBlur(m*b,(0,0),1.2)
+    gray=cv2.cvtColor(f,cv2.COLOR_BGR2GRAY)[...,None].repeat(3,2); gray=np.clip((gray-.5)*1.12+.5,0,1)*.78
+    glow=np.clip(cv2.GaussianBlur(m,(0,0),26)-m,0,1)[...,None]*np.array([.75,.85,1.0],np.float32)*.26
+    o=gray*(1-m[...,None])+f*m[...,None]+glow
+    cv2.imwrite(out,(np.clip(o,0,1)*255).astype(np.uint8)); return out
 ENC=['-c:v','libx264','-preset','veryfast','-crf','17','-g','15','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-video_track_timescale','30000','-an']
 def seg(r):
     t0,k,ss,op,kind,d=r; n=fr(t0+d)-fr(t0); z=op.get('z',1); rr=op.get('r',1)
@@ -257,6 +278,7 @@ def seg(r):
         if op.get('freeze'): vf=vf.replace('fps=30,','fps=30,trim=end_frame=1,loop=loop=-1:size=1:start=0,setpts=N/30/TB,',1)
         if op.get('blur'): vf+=',boxblur=22:2,eq=brightness=-0.12'
     vf+=',format=yuv420p'
+    if op.get('pop'): i=['-loop','1','-i',popframe(k,ss,vf.replace('trim=end_frame=1,loop=loop=-1:size=1:start=0,setpts=N/30/TB,',''),op['pop'])]; vf='format=yuv420p'
     p=f"{SEG}/{hashlib.md5(json.dumps([k,ss,vf,n]).encode()).hexdigest()[:14]}.mp4"
     if not os.path.exists(p):
         a=['ffmpeg','-v','error','-y',*i,'-filter_complex' if 'split' in vf else '-vf',vf,'-frames:v',str(n),'-r','30',*ENC,p]
