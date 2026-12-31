@@ -86,10 +86,10 @@ SH=[ # ---------------- cold open
  (220.30,'d1',62.0,{}),                               # Exhibit 2 is the step-back
  (224.20,'d1',90.0,{}),                               # the rule (referee leadership, All-Star Weekend 2019)
  (228.90,'d1',102.0,{}),                              # the gather, two steps, stepping backwards counts
- (236.30,'d1',55.86,{'hold':1}),                     # Here's a normal one (Bulls, starts after the Houston play that leaked in at 54-55.3)
- (238.99,'d1',58.55,{'freeze':1,'hold':1}),          # the gather, held on its word
- (240.40,'d1',58.55,{'r':.22,'hold':1}),             # one (58.7) on 244.6, two (58.9) on 245.4, shot (59.1) on 246.2
- (243.10,'d1',59.14,{'hold':1}),                     # Legal: the ball flies
+ (236.30,'r01',188.9,{'r':.48,'hold':1}),   # Here's a normal one: the Orlando step-back replay, clean side angle (sb note 27: the Bulls one didn't read)                     # Here's a normal one (Bulls, starts after the Houston play that leaked in at 54-55.3)
+ (239.00,'r01',190.2,{'freeze':1,'hold':1}),  # the gather (190.2) held on its word          # the gather, held on its word
+ (241.08,'r01',190.35,{'r':.43,'hold':1}),     # step one (190.35) on 'one', step two (190.58) on 'two', release (190.9) on 'shot'             # one (58.7) on 244.6, two (58.9) on 245.4, shot (59.1) on 246.2
+ (243.10,'r01',191.22,{'hold':1}),              # legal: the ball goes in                     # Legal: the ball flies
  (244.90,'d03',4.6,{}),                               # December 2018, Utah in Houston, final minute. Watch his feet.
  (251.80,'d03',15.30,{'freeze':1}),       # Is this legal? frozen on the third step (replay angle, feet checked frame by frame)                    # Is this legal? (+2 s hold)
  (252.22,'d03',14.53,{'r':.135,'hold':1}),   # Run it back: gather (14.78) lands on 'gather' 254.08

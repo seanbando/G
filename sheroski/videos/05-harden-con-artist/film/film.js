@@ -74,7 +74,6 @@
     shade(t, F(887.20), F(888.35), 'r', .5); land(t, F(887.20), F(888.35), 'MVP', 1800, 640, 300, { align: 'right' });
     shade(t, F(888.50), F(889.55), 'l', .5); land(t, F(888.50), F(889.55), '3', 120, 640, 300); serif(t, F(888.70), F(889.55), 'scoring titles', 300, 600, 64);
     shade(t, F(889.70), F(891.15), 'r', .5); land(t, F(889.70), F(891.15), '2', 1800, 640, 300, { align: 'right' }); serif(t, F(890.00), F(891.15), 'assists titles', 1620, 600, 64, { align: 'right' });
-    shade(t, F(892.40), F(894.30), 't', .5); land(t, F(892.40), F(894.30), '75', W / 2, 330, 240, { align: 'center' }); serif(t, F(892.70), F(894.30), 'th anniversary team', W / 2, 410, 56, { align: 'center' });
     shade(t, F(908.20), F(913.00), 't', .55); land(t, F(908.20), F(913.00), 'TOP 10', W / 2, 300, 200, { align: 'center', ls: 8 }); serif(t, F(909.20), F(913.00), 'in points and in assists', W / 2, 380, 52, { align: 'center' });
     land(t, F(911.70), F(913.00), 'LEBRON · HARDEN', W / 2, 520, 110, { align: 'center', ls: 6 });
     if (t >= F(976.70)) { shade(t, F(976.70), F(978.55), 'c', .6); land(t, F(976.70), F(978.55), 'YOUR VERDICT', W / 2, 600, 210, { align: 'center', ls: 6 }); serif(t, F(977.70), F(978.55), 'in the comments.', W / 2, 690, 60, { align: 'center' }); }
@@ -123,9 +122,9 @@
       words(t, WD('“We do not agree with their methodology.”', [214.38, 214.48, 214.60, 214.92, 215.28, 215.50, 215.66]), F(213.50), 110, 930, 76, 1700); }
     // ---- Charge 2
     // a legal one: the count lands beside him, left to right
-    if (t >= F(238.99) && t < F(244.90)) { shade(t, F(238.99), F(244.90), 'r', .45);
-      land(t, F(238.99), F(244.90), 'GATHER', 1180, 380, 90, { ls: 10 }); land(t, F(241.07), F(244.90), '1', 1220, 640, 260); land(t, F(241.85), F(244.90), '2', 1460, 640, 260);
-      serif(t, F(242.75), F(244.90), 'legal.', 1230, 760, 90); }
+    if (t >= F(239.00) && t < F(244.90)) { shade(t, F(239.00), F(244.90), 'r', .45);
+      land(t, F(239.00), F(244.90), 'GATHER', 1440, 380, 90, { ls: 10 }); land(t, F(241.08), F(244.90), '1', 1480, 640, 260); land(t, F(241.62), F(244.90), '2', 1700, 640, 260);
+      serif(t, F(242.75), F(244.90), 'legal.', 1490, 760, 90); }
     // the replay: the count piles up down the side, the third step in red
     if (t >= F(254.08) && t < F(257.70)) { shade(t, F(254.08), F(257.70), 'l', .55);
       land(t, F(254.08), F(257.70), 'GATHER', 110, 250, 80, { ls: 10 }); land(t, F(255.12), F(257.70), '1', 110, 520, 230); land(t, F(255.72), F(257.70), '2', 330, 520, 230); land(t, F(256.64), F(257.70), '3', 560, 560, 330, { col: RED, from: 1.8 }); }
