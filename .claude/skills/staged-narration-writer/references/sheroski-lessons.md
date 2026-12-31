@@ -31,6 +31,16 @@ Add to this after every video: what the creator flagged, what fixed it, and the 
 - A paragraph-by-paragraph visual plan.
 - Closing on a big witness (Kobe).
 
+**Reach (from YouTube Studio):**
+- 246.0K impressions at 5.1% CTR, so about 12.5K clicks.
+- About 97% of traffic was algorithmic: home feed 59.3%, suggested 37.6%.
+- Retention was good (about 45% average view) because the people who clicked were already sold. **The ceiling was packaging, not the script.**
+- vidIQ's notes on packaging:
+  - The title never named Curry.
+  - The "GUILTY?" thumbnail had one face, no named charge and no opponent.
+  - It recommended a split screen showing both sides of the conflict.
+  - A comparison video in the same niche ("Kobe vs Boston | Full Documentary") got about 397K views with a versus title.
+
 **What to do better:**
 - Put the main player and the promise first.
 - Let the defense argue inside every chapter, not in one late block (P19, around minute 14).
@@ -79,6 +89,12 @@ Add to this after every video: what the creator flagged, what fixed it, and the 
 - The Lil B curse (a ridiculous gag).
 - The three-shot-foul callback (full circle).
 - "Objection. Do the math."
+
+### Packaging decisions for Harden
+- **Title A/B test:** "The Greatest Con Artist in NBA History?" (no name, so the thumbnail reveals Harden) against "James Harden vs The NBA: Con Artist or Genius?" ("vs The Refs" was rejected because the video covers far more than referees).
+- **Thumbnail:** a split screen with Harden on one side and a referee mid-whistle on the other, plus "FRAUD?". The title and thumbnail do different jobs: the title asks, the thumbnail answers.
+- Say "James Harden" in the first line of the description and the first sentence of the video either way.
+- **Success test after upload:** CTR above 5.1%, retention at 0:30 above Curry's 83%, and less than a 14-point drop between 0:30 and 1:00.
 
 ### Still open for future episodes
 - Find a real broadcaster clip that says the title's idea in the first seconds (Curry's opening had "That's unfair."). For Harden none was verified, so the cold open used Harden's own "Are you calling me a flopper?"

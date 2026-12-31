@@ -65,7 +65,7 @@ Every asset the Harden episode needs, in script order. Tick the box when you hav
 | ☐ | D-7 | GAME | Curry called for traveling on his own step-back | Warriors at Kings (Sacramento), Jan. 5, 2019 — 127-123 win, Curry 42 | Before CLIP 8 |
 | ☐ | CLIP 8 | CLIP | Curry: he'd have gotten away with it "if I was somebody different" ⚠️ | Warriors postgame in Sacramento, Jan. 5, 2019 | 5 s · 🎨 "FORMER DEFENDANT" tag |
 | ☐ | D-8 | GAME | Eric Bledsoe guarding Harden from his left hip | Rockets at Bucks, Mar. 26, 2019, plus the other Bucks game that season | ⏸️ freeze and slow zoom · 🎨 "22-56", then "OBJECTION · 32.5 PPG" |
-| ☐ | D-9 | GAME | Smart slides for a charge, Harden stops, Smart crashes; then Harden's shimmy and brick | 76ers at Celtics, opening night, Oct. 18, 2022 | 🎨 "FLOP OFF" split screen, then "NOBODY WINS" |
+| ☐ | D-9 | GAME | Smart flops trying to sell a charge, Harden pulls back, Smart crashes; same possession Harden shimmies and airballs a wide-open three (late 2nd quarter) | 76ers at Celtics, opening night, Oct. 18, 2022. Not in the NBA highlights; fan uploads like "James Harden makes Marcus Smart Fall, Then Airballs" show it | 🎨 "FLOP OFF" split screen, then the airball with game sound, then "NOBODY WINS" |
 | ☐ | CLIP 9 | CLIP | Mike D'Antoni: "[The NBA] made a point to tell every head coach that it is not traveling… defined in the rulebook." ⚠️ | Rockets first day of camp, about Oct. 1, 2019 | 5 s |
 | ☐ | CLIP 10 | CLIP | Harden: "I'm tired of hearing that's a travel, from coaches, from other players, from haters, fans…" ⚠️ | Rockets camp, the next day | 4 s |
 | ☐ | D-10 | GAME | 2018-19 montage: 30-point streak, step-back threes | Rockets 2018-19 | 🎨 "36.1" · "32 STRAIGHT" · "1.20 vs 1.15" |

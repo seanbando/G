@@ -194,6 +194,7 @@ The Harden episode (Dec 2026) set the channel's working method: every narrator l
 - `references/sheroski-playbook.md`: the full workflow (research → title check → angle → Fact Bank + Clip Bank → structure → clip-slot script → balance pass → fact and logic audit → risk audit → save and push), and the core rules ("say it, then the clip proves it", the narrator never says a clip's words, one moment per paragraph, both sides in every chapter).
 - `references/sheroski-trial-format.md`: the courtroom series (Curry was episode 1, Harden episode 2): cold open, charges, "you make the call" exhibits, objections in one narrator's voice, witnesses, callbacks, verdict. Also how to reuse the same toolkit when a video is **not** a trial.
 - `references/sheroski-script-format.md`: the deliverable layout: narration paragraphs with inline 🎬 clip slots that quote exactly what each clip says, 🎨 visuals, ⏸️ freeze-frames, check-by-ear tags, clip table, graphics rules, description disclaimer and source log.
+- `references/sheroski-edit-style.md`: how the edit should look. The three signature moves: text behind the cut-out player, charge cards as pinned evidence photos, and screenshots highlighted as they're read. Plus pacing and what not to copy. Paste it into the edit chat.
 - `references/sheroski-lessons.md`: retention data and every round of creator feedback from the Curry and Harden episodes, so the next video starts from where these ended.
 - `examples/sheroski-harden-con-artist.md`: the finished Harden script in that format.
 

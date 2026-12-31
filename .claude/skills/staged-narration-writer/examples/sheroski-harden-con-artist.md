@@ -112,9 +112,9 @@ Objection. In those same two games, he averaged thirty-two and a half points.
 
 🎨 "OBJECTION · 32.5 PPG"
 
-Some defenders tried to beat him at his own game. Opening night, 2022, Philly in Boston. Harden drives, Marcus Smart slides backwards hunting a charge, and Harden simply stops. Smart crashes to the floor and keeps sliding toward the paint while Harden stands there holding the ball. Two of the league's best actors, one possession. Later that half, Harden shimmied at an open three and bricked it, so nobody won the scene.
+Some defenders tried to beat him at his own game. Opening night, 2022, Philly in Boston. Harden drives, Marcus Smart slides backwards hunting a charge, and Harden simply stops. Smart crashes to the floor and keeps sliding toward the paint while Harden stands there holding the ball. Two of the league's best actors, one possession.
 
-🎨 Split-screen slow motion · "FLOP OFF" title card · shimmy + brick → "NOBODY WINS"
+🎨 Split-screen slow motion · "FLOP OFF" title card · then the same possession plays out with game sound: Harden shimmies over Smart and airballs the open three → "NOBODY WINS"
 
 Back in October 2019, the league told teams it would crack down on traveling. On the first day of training camp, Harden's coach was asked whether that meant the step-back.
 

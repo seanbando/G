@@ -74,7 +74,10 @@ This is the method from the Harden episode ("The Greatest Con Artist in NBA Hist
 - Keep a source log for every claim that could hurt someone.
 - Separate practical risk: copyright claims on clips. Keep clips short with commentary around them.
 
-### 10. Deliver and log
+### 10. Edit
+- Give the edit chat the script, the shot list, the voiceover cue sheet and `sheroski-edit-style.md`.
+
+### 11. Deliver and log
 - Save the script to `scripts/<slug>.md` in this repo, commit and push.
 - Send the file to the creator.
 - After the creator's feedback and after the video's retention data comes in, add what was learned to `sheroski-lessons.md`.
