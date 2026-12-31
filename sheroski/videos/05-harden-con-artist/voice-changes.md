@@ -12,6 +12,10 @@ Price: about 0.442 credits per character (the original take: 7,242 credits for 1
 | 4 | new paragraph after P25 (end of Charge 2, about 40% in) | sb's subscribe spot: one clean shot, SUBSCRIBE lands on the word | If you're still on this jury, subscribe. There are two charges left. | 68 |
 | 5 | P26, Charge 3 opener, whole paragraph | five teams traded for him counting Houston; "that" makes it the Houston version (the four after Houston). Also reads the old NBA.com line out cleanly instead of the cut we made | Four different franchises traded for that James Harden, and apparently none of them read the scouting report. It starts with Harden trying to leave Houston. In December twenty twenty, he reported late to training camp. What is on tape is January twelfth, twenty twenty-one, after a loss to the Lakers. | 301 |
 
-Total so far: 1,271 characters, about 562 credits.
+| 6 | Charge 4, Lil B paragraph | his "lift the curse" post came hours after the curse post (both May 28, 2015), not days | ...Then, a rapper named Lil B went online and announced the turnovers were his Based God curse. Hours later, he offered to lift it. (read with the whole 2015 paragraph) | ~420 |
+| 7 | Charge 4, Denver film-room paragraph | the score bug: Clippers down 5 with 3:18 left in the second (not "down 6, midway"); Westbrook's free throws made it a 7-point game (not 8) | Denver. Game seven, twenty twenty-five, late in the second quarter with the Clippers down five. ... A play that could have made it a one-possession game turned into a seven-point game. (whole paragraph) | ~900 |
+
+Total so far: about 2,590 characters, about 1,150 credits.
+Free cuts already made in the picture (no recording): the Nash and Beverley setup lines (no video exists), Arenas's "$150 million" line with CLIP 26, the hotel-ballroom story and its callback (no real footage).
 Charge 4 gets the same check against its clips and on-screen dates; any line it needs joins this batch before anything is recorded.
 After recording: every new paragraph is checked word by word (hear_vo.py), cleaned (clean_par.py) and levelled like the rest, then every clip and hold joint is checked so no word gets clipped.

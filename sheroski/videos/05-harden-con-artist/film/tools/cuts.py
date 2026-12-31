@@ -100,8 +100,8 @@ SH=[ # ---------------- cold open
  (292.90,'d07',44.0,{}),                              # after the game
  (293.90,'d07',26.0,{}),                              # he had a theory about why
  (296.00,'d8b',19.0,{'z': 1.15, 'x': 1, 'y': 0}),                            # Defenders got desperate. March 2019, Milwaukee
- (299.50,'d8b',36.0,{'z':1.15,'x':1,'y':0,'r':.5}),                   # Bledsoe on Harden's left hip
- (302.60,'d8b',36.78,{'z':1.15,'x':1,'y':0,'freeze':1}),              # so close he was practically standing behind him
+ (299.50,'d8b',36.0,{'z':1.15,'x':1,'y':0,'r':.8}),                   # Bledsoe on Harden's left hip: the whole possession runs
+ (304.95,'d8b',36.78,{'z':1.15,'x':1,'y':0,'freeze':1}),              # then back on the replay, frozen: practically standing behind him
  (307.00,'d8b',28.0,{'z': 1.15, 'x': 1, 'y': 0}),                            # a man waiting in line at the grocery store
  (310.70,'d8b',120.0,{'z': 1.15, 'x': 1, 'y': 0}),                           # It also sort of worked: 22 for 56
  (317.30,'d8b',196.0,{'z': 1.15, 'x': 1, 'y': 0}),                           # OBJECTION. 32 and a half points
@@ -157,7 +157,6 @@ SH=[ # ---------------- cold open
  (488.80,'h01a',100.0,{}),                               # turned down a $47 million option
  (493.10,'d09',186.0,{}),                                # so Philly could sign P.J. Tucker and Danuel House (runs through the quote)
  (498.30,'d09',404.0,{}),                                # the next season he led the league in assists
- (502.00,'c26',1.0,{'frame':1}),                         # Gilbert Arenas did the math on his podcast
  (510.05,'black',0,{'img':'f10p'}),                      # the man who built his career became the villain
  (514.55,'h01c',100.0,{}),                               # summer 2023: opted in, about $35.6 million, asked to be traded
  (519.00,'h01c',300.0,{}),                               # Philly kept him
@@ -168,10 +167,6 @@ SH=[ # ---------------- cold open
  (548.90,'c16e',2.0,{}),                                 # the man on trial for conning everybody said he got conned
  (553.80,'r03',260.0,{}),                                # ten weeks later he was a Clipper
  (556.00,'black',0,{'img':'f18'}),                       # then came Cleveland, this February, for Darius Garland
- (558.90,'h12',100.0,{}),                                # one of his first requests puzzled his new coach
- (563.00,'h12',300.0,{}),                                # walkthroughs in hotel ballrooms
- (566.90,'h12',500.0,{}),                                # a court taped on the carpet, players in slides
- (571.10,'h12',700.0,{}),                                # Kenny Atkinson was skeptical, then said it helped
  (576.60,'d1',98.0,{}),                                  # the prosecution: paid for the Houston Harden
  (582.10,'h12',800.0,{}),                                # the defense: a playmaker who'd take less money
  (589.25,'d1',260.0,{}),                                 # and they paid for the highlight tape anyway
@@ -208,12 +203,7 @@ SH=[ # ---------------- cold open
  (729.80,'h07',600.0,{}),                                # .433 a game, .29 in Game 7s
  (739.70,'h07',650.0,{}),                                # OBJECTION. Do the math
  (753.50,'h10',2170.0,{}),                               # stop counting whistles and watch one possession
- (757.10,'h10',2176.0,{'r':.77}),                        # Denver, Game 7, 2025: Westbrook parked on Harden's left hip
- (766.70,'d8b',36.78,{'z':1.15,'x':1,'y':0,'freeze':1,'flash':1}), # the Bledsoe spot (Bledsoe flashes back in)
- (767.50,'h10',2183.0,{'r':.5}),                         # Harden creates the space and goes up for the three-shot foul
- (770.90,'h10',2184.6,{'freeze':1}),                     # the referee keeps his whistle in his mouth
- (775.00,'h10',2185.0,{}),                               # Harden hits the floor, Gordon, Westbrook runs out
- (782.00,'h10',2192.0,{}),                               # gets fouled and goes to the line
+ (757.10,'h10',2176.0,{'r':.68}),                        # Denver, Game 7, 2025: the whole possession runs, matched to the words (Westbrook on the hip, the shot, no whistle, the run-out)
  (782.60,'h10',2186.0,{'freeze':1}),                     # Harden never got back to box him out
  (787.10,'h10',2245.0,{}),                               # a one-possession game turned into a bigger one
  (796.45,'c21',0.0,{}),                                  # a defense nobody expected: Arenas

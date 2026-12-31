@@ -134,7 +134,7 @@
       land(t, F(736.2), F(739.7), '.29', 1300, 600, 220, { align: 'center' }); serif(t, F(736.4), F(739.7), 'in Game 7s', 1300, 690, 36, { align: 'center' }); land(t, F(737.6), F(739.7), '−32%', W / 2, 880, 140, { align: 'center', col: RED }); }
     serif(t, F(739.7), F(740.8), 'objection.', 110, 980, 80);
     if (t >= F(741.8) && t < F(753.5)) { shade(t, F(741.8), F(753.5), 'c', .6); land(t, F(741.8), F(753.5), '.14 × 3', W / 2, 520, 200, { align: 'center' }); land(t, F(748.2), F(753.5), '< ½ point', W / 2, 760, 170, { align: 'center' }); serif(t, F(749.4), F(753.5), 'over seven games', W / 2, 850, 50, { align: 'center' }); }
-    serif(t, F(771.9), F(775.0), 'no whistle.', 1780, 980, 90, { align: 'right' });
+    serif(t, F(771.9), F(775.0), 'no whistle.', 1780, 980, 90, { align: 'right' });   // over the live play, which keeps running
     if (t >= F(787.1) && t < F(791.75)) { shade(t, F(787.1), F(791.75), 'b', .6); land(t, F(787.1), F(791.75), '−5', 140, 960, 220); land(t, F(789.6), F(791.75), '−7', 520, 960, 220, { col: RED }); serif(t, F(787.3), F(791.75), 'Clippers 43, Denver 48... then 50', 150, 1030, 40); }
     if (t >= F(808.8) && t < F(816.4)) { shade(t, F(808.8), F(816.4), 'b', .65); land(t, F(808.8), F(816.4), '55', 140, 900, 280); serif(t, F(809.3), F(816.4), 'playoff games, five makes or fewer', 150, 980, 40);
       [[813.0, '9', 'LeBron'], [814.2, '8', 'Curry'], [815.3, '4', 'Durant']].forEach(([v, n, l], i) => { land(t, F(v), F(816.4), n, 900 + i * 300, 900, 160); serif(t, F(v) + .1, F(816.4), l, 905 + i * 300, 980, 40); }); }
