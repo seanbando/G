@@ -35,7 +35,7 @@ for a,i,k,ss,d,o,s in plan.INS+[(plan.VO_END,'_',None,0,0,{},{})]:
 CUE=[('M1',0.0),('M2',35.30),('M3',104.20),('M4',175.10),('M5',213.50),('M6',291.90),('M7a',389.38),('M7b',447.50),('M8',595.0),('M9',693.25),('M10',815.15),('M11',880.30),('M12',913.0),('M13',938.65)]
 bed=np.zeros_like(out); XF=1.2
 for k,(name,v) in enumerate(CUE):
-    a=2.55 if v==0 else plan.ins_start(v); b=(plan.ins_start(CUE[k+1][1]) if k+1<len(CUE) else plan.DUR)+XF
+    a=plan.film(0.01) if v==0 else plan.ins_start(v); b=(plan.ins_start(CUE[k+1][1]) if k+1<len(CUE) else plan.DUR)+XF
     m=rd(R+f'/media/music/{name}.mp3'); m*=10**((ref-19-lufs(m))/20); n=int((b-a)*SR)
     while len(m)<n: m=np.concatenate([m,m])   # a cue shorter than its section repeats
     seg=m[:n].copy(); f=int(XF*SR); seg[:f]*=np.linspace(0,1,f,dtype=np.float32)[:,None]

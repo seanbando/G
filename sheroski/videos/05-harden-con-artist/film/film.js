@@ -314,9 +314,7 @@
     if (o.flash) flash(t, s.t0, .12);
     if (o.freeze) for (const [vo, n, x, y, S] of MARKS) if (Math.abs(F(vo) - s.t0) < .05) tent(t, s, n, x, y, S);
     if (o.snap) flash(t, s.t0, .1);   // the camera flash on the frame the shutter clicks
-    // the cold open plays in black and white after his "flopper?" line; colour snaps back on "court's in session" (sb's list #7)
-    { const a = INS(0) + 2.55, b = F(34.60); if (t >= a && t < b) { sg.setTransform(1, 0, 0, 1, 0, 0); sg.drawImage(g.canvas, 0, 0); g.save(); g.filter = 'grayscale(1) contrast(1.14) brightness(.94)'; g.drawImage(SNAP, 0, 0); g.restore(); }
-      if (t >= b && t < b + .1) flash(t, b, .1); }
+    // the cold open stays in colour (sb, 2026-12-31: the rapid-fire open replaced it); black and white only for the closing walk-up and the shutter freezes
     { const a = F(880.30), b = F(884.30); if (t >= a && t < b) { sg.setTransform(1, 0, 0, 1, 0, 0); sg.drawImage(g.canvas, 0, 0); g.save(); g.filter = 'grayscale(1) contrast(1.14) brightness(.9)'; g.drawImage(SNAP, 0, 0); g.restore(); } }
     caseCard(t);
     type(t);
