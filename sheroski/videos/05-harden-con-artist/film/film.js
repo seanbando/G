@@ -45,11 +45,29 @@
   const WD = (s, t0) => s.split(' ').map((w, i, a) => [w, t0[i]]);
 
   // the witnesses' own words float up as they say them (sb's list #2): quote face, curly quotes, a slow rise; only the key phrase is big
+  function strike(t, a, x0, x1, y) { const p = K.eio(cl((t - a) / .22)); if (p <= 0) return; g.save(); g.strokeStyle = RED; g.lineWidth = 14; g.lineCap = 'round'; g.shadowColor = 'rgba(0,0,0,.4)'; g.shadowBlur = 6;
+    g.beginPath(); g.moveTo(x0 - 10, y + 18); g.lineTo(lerp(x0 - 10, x1 + 10, p), y + 18 - 36 * p); g.stroke(); g.restore(); }
+  function hollow(t, a, b, s, x, y, size) { if (t < a || t >= b) return; const p = cl((t - a) / .2), z = lerp(1.4, 1, eo(p)); g.save(); g.translate(x, y); g.scale(z, z); g.globalAlpha = cl(p * 3);
+    g.font = `${size}px ${K.ANTON}`; g.textAlign = 'center'; g.lineWidth = 10; g.strokeStyle = BONE; g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 24; g.strokeText(s, 0, 0); g.restore(); }   // an empty zero
+  function dots(t, a, b, n, made, xr, y) { if (t < a || t >= b) return; const r = 30, gap = 86; for (let i = 0; i < n; i++) { const at = a + i * .07, q = eo(cl((t - at) / .18)); if (q <= 0) continue;
+      const x = xr - (n - 1 - i) * gap; g.save(); g.globalAlpha = q; g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 14; g.beginPath(); g.arc(x, y, r * lerp(.4, 1, q), 0, 7);
+      if (i < made) { g.fillStyle = BONE; g.fill(); } else { g.lineWidth = 6; g.strokeStyle = 'rgba(241,238,230,.7)'; g.stroke(); } g.restore(); } }   // one circle per shot, the makes filled in
+  function tally(t, a, a2, b, n, red, x0, y) { if (t < a || t >= b) return; const dur = 1.6;
+    for (let i = 0; i < n; i++) { const grp = Math.floor(i / 5), k = i % 5, at = a + i * dur / n, q = K.eio(cl((t - at) / .08)); if (q <= 0) continue;
+      const gx = x0 + grp * 150; g.save(); g.lineCap = 'round'; g.lineWidth = 9; g.strokeStyle = (t >= a2 && (i * 7) % n < red) ? '#FF4B4B' : BONE; g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 8; g.beginPath();
+      if (k < 4) { const x = gx + k * 28 + (K.hash(i) - .5) * 4; g.moveTo(x, y - 90); g.lineTo(x + (K.hash(i + 9) - .5) * 6, y - 90 + 90 * q); } else { g.moveTo(gx - 14, y - 70); g.lineTo(gx - 14 + 126 * q, y - 70 + 50 * q); }
+      g.stroke(); g.restore(); } }   // 27 strokes, five to a gate; ten turn red on "ten of them"
+  function typed(t, a, b, s, x, y, size) { if (t < a || t >= b) return; const n = Math.min(s.length, Math.floor((t - a) / .045) + 1); g.save(); g.font = `500 ${size}px ${K.SERIF}`; g.textAlign = 'center'; g.fillStyle = BONE; g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 18; g.fillText(s.slice(0, n), x, y); g.restore(); }
   function testimony(t, t0, end, Q, side) {
     if (t < t0 || t >= end) return; shade(t, t0 + Q[0][0], end, side, .5);
     for (const [at, s, x, y, size, o] of Q) { const a = t0 + at; if (t < a) continue; serif(t, a, end, s, x, y - 16 * cl((t - a) / 4), size, o || {}); }
   }
   function type(t) {
+    // the four objections (sb: "keep the objections since viewers dont know when they're coming"): never the same look twice
+    typed(t, F(447.85), F(449.20), 'Objection.', W / 2, 980, 72);                                        // typed out like a court stenographer
+    if (t >= F(612.62) && t < F(613.80)) { const k = cl((t - F(612.62)) / .12); g.save(); g.translate((1 - k) * 14 * Math.sin(t * 90), 0); shade(t, F(612.62), F(613.80), 'c', .45); land(t, F(612.62), F(613.80), 'OBJECTION!', W / 2, 620, 250, { align: 'center', from: 2 }); g.restore(); }   // slammed in with the gavel, one shake
+    if (t >= F(677.01) && t < F(678.30)) { shade(t, F(677.01), F(678.30), 'r', .5); land(t, F(677.01), F(678.30), 'OBJECTION', 1700, 110, 150, { rot: Math.PI / 2, ls: 14 }); }   // down the right edge
+    serif(t, F(739.21), F(740.60), '…objection.', 1840, 1040, 38, { align: 'right', a: .85 });           // a tired whisper in the corner, the fourth time
     // ---- closing: the resume lands one line per cut (sb's list #8/#11), then TOP 10, then YOUR VERDICT
     shade(t, F(885.30), F(887.05), 'l', .5); land(t, F(885.30), F(887.05), '11×', 120, 640, 300); serif(t, F(886.10), F(887.05), 'All-Star', 132, 740, 64);
     shade(t, F(887.20), F(888.35), 'r', .5); land(t, F(887.20), F(888.35), 'MVP', 1800, 640, 300, { align: 'right' });
@@ -121,10 +139,10 @@
     shade(t, F(368.78), F(373.18), 'r', .55); land(t, F(368.78), F(373.18), '32', 1800, 640, 420, { align: 'right' }); serif(t, F(369.46), F(373.18), 'straight games of 30+', 1790, 740, 50, { align: 'right' });
     // ---- Charge 3
     shade(t, F(430.92), F(432.62), 'l', .55); land(t, F(430.92), F(432.62), '1-10', 120, 640, 330); serif(t, F(431.22), F(432.62), 'from the field, Game 5', 140, 740, 50);
-    if (t >= F(434.44) && t < F(440.17)) { shade(t, F(434.44), F(440.17), 'b', .65); const B = [[434.44, '53', 'MIN'], [435.96, '22', 'PTS'], [437.20, '9', 'REB'], [438.18, '9', 'AST']];
-      B.forEach(([v, n, l], i) => { land(t, F(v), F(440.17), n, 160 + i * 420, 960, 170); land(t, F(v) + .05, F(440.17), l, 170 + i * 420, 1020, 40, { ls: 10, from: 1, a: .8 }); });
+    if (t >= F(434.44) && t < F(440.17)) { shade(t, F(434.44), F(440.17), 't', .65); const B = [[434.44, '53', 'MIN'], [435.96, '22', 'PTS'], [437.20, '9', 'REB'], [438.18, '9', 'AST']];
+      B.forEach(([v, n, l], i) => { land(t, F(v), F(440.17), n, 160 + i * 360, 260, 170); land(t, F(v) + .05, F(440.17), l, 170 + i * 360, 320, 40, { ls: 10, from: 1, a: .8 }); });
     }
-    if (t >= F(491.29) && t < F(498.02)) { shade(t, F(491.29), Q15, 'r', .55); land(t, F(491.29), Q15, '$47M', 1800, 560, 260, { align: 'right' }); land(t, F(493.83), Q15, '−$15M', 1800, 760, 150, { align: 'right', col: RED }); serif(t, F(494.32), Q15, 'so Philly could sign two more', 1790, 840, 44, { align: 'right' }); }
+    if (t >= F(491.29) && t < F(498.02)) { shade(t, F(491.29), Q15, 'r', .55); land(t, F(491.29), Q15, '$47M', 1800, 560, 260, { align: 'right' }); strike(t, F(493.60), 1800 - 560, 1800, 470); land(t, F(493.83), Q15, '−$15M', 1800, 760, 150, { align: 'right', col: RED }); serif(t, F(494.32), Q15, 'so Philly could sign two more', 1790, 840, 44, { align: 'right' }); }
     if (t >= Q15 && t < Q15 + 4.5) { shade(t, Q15, Q15 + 4.5, 'c', .62); const L = ['“Sign who we needed to sign', 'and give me whatever', 'is left over.”'];
       L.forEach((l, i) => serif(t, Q15 + .25 + i * .9, Q15 + 4.5, l, W / 2, 440 + i * 110, 84, { align: 'center' })); }
     serif(t, F(547.91), F(549.22), 'never proven.', 1780, 1000, 70, { align: 'right' });
@@ -132,11 +150,11 @@
     // Stephen A. (CLIP 19) and Nightcap (CLIP 22): offsets are seconds into each clip, read off the clip's own audio
     testimony(t, INS(646.12), INS(646.12) + 10.4, [[1.14, '“so awful,”', 560, 230, 62], [2.64, '“so bad,”', 1360, 230, 62, { align: 'right' }], [5.02, '“shave his beard”', W / 2, 400, 128, { align: 'center' }], [6.66, '“…hide his identity.”', W / 2, 480, 52, { align: 'center', a: .9 }]], 't');
     testimony(t, INS(874.36), INS(874.36) + 10.8, [[0.68, '“six turnovers”', 300, 800, 62], [5.96, '“five.”', 1620, 800, 62, { align: 'right' }], [8.82, '“more turnovers than buckets.”', W / 2, 920, 96, { align: 'center' }]], 'b');
-    if (t >= F(602.72) && t < F(604.17)) { shade(t, F(602.72), F(604.17), 'c', .55); land(t, F(602.72), F(604.17), '0', W / 2, 700, 560, { align: 'center' }); serif(t, F(602.92), F(604.17), 'fourth-quarter points', W / 2, 800, 52, { align: 'center' }); }
-    if (t >= F(628.92) && t < F(632.02)) { shade(t, F(628.92), F(632.02), 'r', .55); land(t, F(628.92), F(632.02), '3-11', 1800, 640, 260, { align: 'right' }); serif(t, F(629.40), F(632.02), 'in Game 7', 1790, 730, 50, { align: 'right' }); }
+    if (t >= F(602.72) && t < F(604.17)) { shade(t, F(602.72), F(604.17), 'c', .55); hollow(t, F(602.72), F(604.17), '0', W / 2, 700, 560); serif(t, F(602.92), F(604.17), 'fourth-quarter points', W / 2, 800, 52, { align: 'center' }); }
+    if (t >= F(628.92) && t < F(632.02)) { shade(t, F(628.92), F(632.02), 'r', .55); dots(t, F(628.92), F(632.02), 11, 3, 1790, 560); serif(t, F(629.90), F(632.02), '3 of 11 in Game 7', 1790, 660, 54, { align: 'right' }); }
     serif(t, F(637.62), F(638.62), 'Sustained.', W / 2, 560, 130, { align: 'center' });
     shade(t, F(655.94), F(658.93), 'l', .55); land(t, F(655.94), F(658.93), '13', 120, 640, 400, { col: RED }); serif(t, F(656.62), F(658.93), 'turnovers, a playoff record', 140, 740, 50);
-    if (t >= F(673.01) && t < INS(676.85)) { shade(t, F(673.01), INS(676.85), 'b', .6); land(t, F(673.01), INS(676.85), '27', 110, 960, 300); serif(t, F(673.81), INS(676.85), 'threes missed in a row', 120, 1030, 44); land(t, F(675.21), INS(676.85), '10', 760, 960, 160, { col: RED }); serif(t, F(675.61), INS(676.85), 'of them his', 770, 1030, 40); }
+    if (t >= F(673.01) && t < INS(676.85)) { shade(t, F(673.01), INS(676.85), 'b', .6); tally(t, F(673.01), F(675.21), INS(676.85), 27, 10, 120, 930); serif(t, F(673.81), INS(676.85), '27 threes missed in a row', 124, 1040, 46); serif(t, F(675.61), INS(676.85), 'ten of them his', 760, 1040, 46, { col: '#FF6B6B' }); }
     statCard(t);
     // .433 then .29: a chart that builds as it's said (sb's list #9). The second bar starts at the first one's height and drops; the lost part burns off red.
     if (t >= F(731.51) && t < F(739.21)) { const a = F(731.51), b = F(739.21), d = F(735.71), e = F(737.11); shade(t, a, b, 'c', .62);
