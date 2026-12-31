@@ -16,9 +16,9 @@
     { img: 'r13', vo: 189.40, keys: [[0, [820, 240, 1800, 500]]] },                                                                 // ESPN headline, byline and date
     { img: 'r13', vo: 195.30, keys: [[0, [820, 1170, 1800, 1290]]], marks: [[195.46, 1246, 1340, 1266, 31]] },                          // 18.6 points
     { img: 'r13', vo: 198.10, keys: [[0, [820, 780, 1800, 880]]], marks: [[199.98, 836, 1366, 827]] },                              // "Referees likely changed the eventual NBA champion"
-    { img: 'r13', vo: 202.60, keys: [[0, [820, 890, 1800, 1020]]], marks: [[203.78, 972, 1238, 935]] },                             // never actually sent the memo
+    { img: 'r13', vo: 202.60, keys: [[0, [820, 890, 1800, 1020]]], marks: [[203.78, 972, 1238, 935]], circles: [[204.00, 962, 908, 1246, 950]] },                             // never actually sent the memo
     { img: 'd5', vo: 264.80, keys: [[0, [0, 0, 1656, 560]], [266.90, [0, 1960, 1656, 2330]]], marks: [[267.80, 50, 530, 2226, 58]] },          // Iguodala tags @OfficialNBARefs (Dec 18, 2018)
-    { img: 'd6', vo: 269.30, keys: [[0, [0, 0, 1656, 600]]], marks: [[269.90, 822, 1582, 488, 56], [270.50, 50, 538, 556, 56]] },             // "We missed this one - it is a traveling violation."
+    { img: 'd6', vo: 269.30, keys: [[0, [0, 0, 1656, 600]]], marks: [[269.90, 822, 1582, 488, 56], [270.50, 50, 538, 556, 56]], circles: [[271.10, 44, 506, 548, 566]] },             // "We missed this one - it is a traveling violation."
     { img: 'f3w', vo: 412.92, keys: [[0, [0, 0, 2400, 1600]]] },
     { img: 'f3c', vo: 415.12, keys: [[0, [0, 0, 1568, 1003]]] },
     { img: 'morey', vo: 447.82, keys: [[0, [0, 0, 2400, 1597]]] },
@@ -60,7 +60,6 @@
       land(t, TITLE + .7, TITLE + 3.6, 'THE GREATEST', W / 2, 400, 96, { align: 'center', ls: 16 }); land(t, TITLE + .85, TITLE + 3.6, 'CON ARTIST', W / 2, 700, 310, { align: 'center', ls: 6 });
       serif(t, TITLE + 1.1, TITLE + 3.6, 'in NBA history?', W / 2, 820, 76, { align: 'center' }); }
     // ---- Charge 1
-    shade(t, F(35.87), F(39.80), 't', .6); land(t, F(35.87), F(39.80), 'CHARGE 1', 110, 170, 64, { ls: 18, col: ROCK }); land(t, F(36.00), F(39.80), 'THE REFEREES', 104, 380, 210, { ls: 2 });
     shade(t, F(41.14), F(45.00), 'b', .6); land(t, F(41.14), F(45.00), 'JANUARY 30, 2018', 110, 960, 120, { ls: 6 }); serif(t, F(43.30), F(45.00), 'Houston vs. Orlando', 116, 1030, 46);
     // the freeze: two readings of one frame, your call in the silence, then the whistle
     if (t >= F(57.18) && t < F(60.90)) { shade(t, F(57.18), F(60.90), 'l', .5); shade(t, F(58.66), F(60.90), 'r', .5); }
@@ -90,7 +89,6 @@
     if (t >= F(210.88) - .1 && t < F(213.50)) { shade(t, F(210.88), F(213.50), 'b', .7);
       words(t, WD('“We do not agree with their methodology.”', [214.38, 214.48, 214.60, 214.92, 215.28, 215.50, 215.66]), F(213.50), 110, 930, 76, 1700); }
     // ---- Charge 2
-    shade(t, F(213.69), F(219.10), 'r', .6); land(t, F(213.69), F(219.10), 'CHARGE 2', 1810, 820, 64, { ls: 18, col: ROCK, align: 'right' }); land(t, F(213.90), F(219.10), 'THE DEFENDERS', 1810, 1010, 190, { align: 'right', ls: 2 });
     // a legal one: the count lands beside him, left to right
     if (t >= F(238.99) && t < F(244.90)) { shade(t, F(238.99), F(244.90), 'r', .45);
       land(t, F(238.99), F(244.90), 'GATHER', 1180, 380, 90, { ls: 10 }); land(t, F(241.07), F(244.90), '1', 1220, 640, 260); land(t, F(241.85), F(244.90), '2', 1460, 640, 260);
@@ -110,7 +108,6 @@
     if (t >= F(374.54) && t < F(380.28)) { shade(t, F(374.54), F(380.28), 't', .6); land(t, F(374.54), F(380.28), '1.2', 110, 300, 230); serif(t, F(374.92), F(380.28), 'his step-back threes, per shot', 120, 380, 44);
       land(t, F(378.56), F(380.28), '1.15', 640, 300, 130, { a: .8 }); serif(t, F(378.78), F(380.28), 'the Warriors, best in the league', 646, 360, 34); }
     // ---- Charge 3
-    if (t >= F(394.68) && t < F(398.99)) { shade(t, F(394.68), F(398.99), 'c', .45); land(t, F(394.68), F(398.99), 'CHARGE 3', W / 2, 430, 64, { ls: 18, col: ROCK, align: 'center' }); land(t, F(394.80), F(398.99), 'THE FRANCHISES', W / 2, 640, 200, { align: 'center', ls: 2 }); }
     shade(t, F(430.92), F(432.62), 'l', .55); land(t, F(430.92), F(432.62), '1-10', 120, 640, 330); serif(t, F(431.22), F(432.62), 'from the field, Game 5', 140, 740, 50);
     if (t >= F(434.44) && t < F(440.17)) { shade(t, F(434.44), F(440.17), 'b', .65); const B = [[434.44, '53', 'MIN'], [435.96, '22', 'PTS'], [437.20, '9', 'REB'], [438.18, '9', 'AST']];
       B.forEach(([v, n, l], i) => { land(t, F(v), F(440.17), n, 160 + i * 420, 960, 170); land(t, F(v) + .05, F(440.17), l, 170 + i * 420, 1020, 40, { ls: 10, from: 1, a: .8 }); });
@@ -122,7 +119,6 @@
     shade(t, F(501.15), F(502.32), 'l', .55); land(t, F(501.15), F(502.32), '10.7', 120, 620, 300); serif(t, F(501.22), F(502.32), 'assists a game, most in the league', 140, 710, 46);
     serif(t, F(547.91), F(549.22), 'never proven.', 1780, 1000, 70, { align: 'right' });
     // ---- Charge 4
-    shade(t, F(595.02), F(600.17), 'l', .6); land(t, F(595.02), F(600.17), 'CHARGE 4', 110, 820, 60, { ls: 18, col: ROCK }); land(t, F(596.72), F(600.17), 'HIMSELF', 104, 1010, 210, { ls: 4 });
     if (t >= F(602.72) && t < F(604.17)) { shade(t, F(602.72), F(604.17), 'c', .55); land(t, F(602.72), F(604.17), '0', W / 2, 700, 560, { align: 'center' }); serif(t, F(602.92), F(604.17), 'fourth-quarter points', W / 2, 800, 52, { align: 'center' }); }
     serif(t, F(612.62), F(613.52), 'objection.', 110, 980, 80);
     if (t >= F(628.02) && t < F(632.02)) { shade(t, F(628.02), F(632.02), 'r', .55); land(t, F(628.02), F(632.02), '9', 1800, 520, 300, { align: 'right' }); land(t, F(628.92), F(632.02), '3-11', 1800, 680, 120, { align: 'right' }); land(t, F(630.12), F(632.02), '−24', 1800, 820, 120, { align: 'right', col: RED }); }
@@ -204,10 +200,61 @@
     g.restore();
   }
 
+
+  // ---- the charge cards (sb, 2026-12-31): the live picture shrinks into a print pinned to an evidence board in that charge's team colour,
+  // a torn paper label under it. Four boards, four colours, the photo tilts a different way each time. The footage keeps playing inside the print.
+  const CARDS = [
+    [35.87, 39.80, 1, 'THE REFEREES', '#8E1328', -4.5, .42],    // Houston red: the Orlando night
+    [213.69, 219.10, 2, 'THE DEFENDERS', '#0E2240', 3.5, .58],  // Utah navy: the defenders' side of the floor
+    [394.68, 398.99, 3, 'THE FRANCHISES', '#1E1E22', -2, .5],    // Brooklyn black: the first team that paid
+    [595.02, 600.17, 4, 'HIMSELF', '#5A1A2C', 4, .4],            // Cleveland wine: where it ends
+  ];
+  const SNAP = document.createElement('canvas'); SNAP.width = W; SNAP.height = H; const sg = SNAP.getContext('2d');
+  const GRAIN = (() => { const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d'), d = x.createImageData(256, 256);
+    for (let i = 0; i < 256 * 256; i++) { const v = 128 + (K.hash(i * 1.37) - .5) * 60; d.data[i * 4] = d.data[i * 4 + 1] = d.data[i * 4 + 2] = v; d.data[i * 4 + 3] = 22; } x.putImageData(d, 0, 0); return c; })();
+  function torn(x0, y0, x1, y1, seed) { // a paper strip with ragged short ends and slightly wavy long edges
+    g.beginPath(); g.moveTo(x0, y0);
+    for (let i = 1; i <= 24; i++) g.lineTo(x0 + (x1 - x0) * i / 24, y0 + (K.hash(seed + i) - .5) * 3);
+    for (let i = 1; i <= 10; i++) g.lineTo(x1 + (K.hash(seed + 40 + i) - .5) * 16, y0 + (y1 - y0) * i / 10);
+    for (let i = 23; i >= 0; i--) g.lineTo(x0 + (x1 - x0) * i / 24, y1 + (K.hash(seed + 80 + i) - .5) * 3);
+    for (let i = 9; i >= 1; i--) g.lineTo(x0 + (K.hash(seed + 120 + i) - .5) * 16, y0 + (y1 - y0) * i / 10);
+    g.closePath();
+  }
+  function caseCard(t) {
+    for (const [va, vb, n, title, col, tilt, cxr] of CARDS) {
+      const a = F(va), b = F(vb); if (t < a || t >= b) continue;
+      const u = K.eio(cl((t - a) / .5)), sc = lerp(1, .5, u), rot = tilt * Math.PI / 180 * u, cx = lerp(W / 2, W * cxr, u), cy = lerp(H / 2, H * .40, u);
+      sg.setTransform(1, 0, 0, 1, 0, 0); sg.drawImage(g.canvas, 0, 0);                       // this frame of the footage becomes the print
+      const bg = g.createRadialGradient(W / 2, H * .45, 200, W / 2, H / 2, 1250); bg.addColorStop(0, col); bg.addColorStop(1, '#050506');
+      g.save(); g.globalAlpha = u; g.fillStyle = bg; g.fillRect(0, 0, W, H); g.fillStyle = g.createPattern(GRAIN, 'repeat'); g.fillRect(0, 0, W, H); g.restore();
+      const pw = W * sc, ph = H * sc, bd = 26 * u;
+      g.save(); g.translate(cx, cy); g.rotate(rot);
+      g.shadowColor = `rgba(0,0,0,${.6 * u})`; g.shadowBlur = 50 * u; g.shadowOffsetY = 22 * u; g.fillStyle = '#F1EEE6'; g.fillRect(-pw / 2 - bd, -ph / 2 - bd, pw + bd * 2, ph + bd * 2 + 40 * u);   // the print, a wider bottom margin
+      g.shadowColor = 'transparent'; g.drawImage(SNAP, -pw / 2, -ph / 2, pw, ph);
+      g.restore();
+      // the pin, pressed in as the print lands
+      const pp = K.eo(cl((t - a - .42) / .14)); if (pp > 0) {
+        const px = cx + Math.sin(rot) * (ph / 2 + bd - 18), py = cy - Math.cos(rot) * (ph / 2 + bd - 18), r = 15 * (1.35 - .35 * pp);
+        g.save(); g.globalAlpha = pp; g.fillStyle = 'rgba(0,0,0,.45)'; g.beginPath(); g.ellipse(px + 7, py + 9, r * 1.05, r * .8, 0, 0, 7); g.fill();
+        const pg = g.createRadialGradient(px - r * .35, py - r * .4, 1, px, py, r); pg.addColorStop(0, '#FF8A80'); pg.addColorStop(.45, '#D91F26'); pg.addColorStop(1, '#6E0A0E');
+        g.fillStyle = pg; g.beginPath(); g.arc(px, py, r, 0, 7); g.fill(); g.restore(); }
+      // the torn label, laid across the bottom edge at its own angle
+      const lp = K.eo(cl((t - a - .52) / .18)); if (lp > 0) {
+        g.save(); g.font = `112px ${K.ANTON}`; const tw = g.measureText(title).width, lw = Math.max(tw + 110, 470), lh = 196;
+        const off = ph / 2 + bd + lh / 2 - 36, lx = cx - Math.sin(rot) * off, ly = cy + Math.cos(rot) * off;
+        g.translate(lx, ly + (1 - lp) * 30); g.rotate(-tilt * .6 * Math.PI / 180); g.globalAlpha = lp;
+        g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 24; g.shadowOffsetY = 10; g.fillStyle = '#ECE4D2'; torn(-lw / 2, -lh / 2, lw / 2, lh / 2, n * 17); g.fill(); g.shadowColor = 'transparent';
+        g.fillStyle = 'rgba(120,90,40,.10)'; g.fillRect(-lw / 2, lh / 2 - 26, lw, 18);                                          // a faint crease
+        g.textBaseline = 'alphabetic'; g.textAlign = 'center';
+        g.fillStyle = ROCK; g.font = `42px ${K.ANTON}`; if ('letterSpacing' in g) g.letterSpacing = '14px'; g.fillText('CHARGE ' + n, 7, -lh / 2 + 62);
+        if ('letterSpacing' in g) g.letterSpacing = '2px'; g.fillStyle = '#17130E'; g.font = `112px ${K.ANTON}`; g.fillText(title, 0, lh / 2 - 28);
+        g.restore(); }
+    }
+  }
   window.renderOut = function (t) {
     t = cl(+t || 0, 0, DUR - .001); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none';
     const s = K.picture(t), o = s.o || {};
-    if (o.img) { const p = pageFor(s); if (p) page(p.img, t, s.t0, s.d, p.keys, { blur: p.blur, marks: p.marks, crop: p.crop }); }
+    if (o.img) { const p = pageFor(s); if (p) page(p.img, t, s.t0, s.d, p.keys, { blur: p.blur, marks: p.marks, circles: p.circles, crop: p.crop }); }
     if (o.ph === 'R-3') missing('R-3', 'Harden fouled on threes after the 2025 All-Star break');
     if (o.ph === 'SMART') missing('SMART', 'Smart slides for the charge, Harden stops; then the shimmy and the brick (Oct 18, 2022)');
     if (o.ph === 'FT') missing('R-1 FT', 'Harden at the free-throw line, Jan. 30, 2018 vs Orlando');
@@ -215,6 +262,7 @@
     if (o.flash) flash(t, s.t0, .12);
     if (o.freeze) for (const [vo, n, x, y, S] of MARKS) if (Math.abs(F(vo) - s.t0) < .05) tent(t, s, n, x, y, S);
     if (o.snap) flash(t, s.t0, .1);   // the camera flash on the frame the shutter clicks
+    caseCard(t);
     type(t);
     for (const [a, b, n, at, unit] of STEPS) scaleRow(t, a, b, n, at, unit);
     scaleAll(t);

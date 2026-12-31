@@ -63,8 +63,18 @@ window.KIT = (function () {
     const rg = g.createRadialGradient(W / 2, H / 2, 100, W / 2, H / 2, 1100); rg.addColorStop(0, '#1b1a1d'); rg.addColorStop(1, '#060607'); g.fillStyle = rg; g.fillRect(0, 0, W, H);
     g.save(); if (o.blur) g.filter = 'blur(9px) brightness(.5)'; g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 60; g.shadowOffsetY = 18;
     const c = o.crop || [0, 0, m.naturalWidth, m.naturalHeight]; g.drawImage(m, c[0], c[1], c[2] - c[0], c[3] - c[1], ox + c[0] * s, oy + c[1] * s, (c[2] - c[0]) * s, (c[3] - c[1]) * s); g.restore();   // crop: part of the page left out (a date that contradicts the narration)
+    { const vg = g.createRadialGradient(W / 2, H / 2, H * .42, W / 2, H / 2, H * 1.02); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.62)'); g.fillStyle = vg; g.fillRect(0, 0, W, H); }   // soft vignette: the eye stays on the words
     for (const [mt, x0, x1, y, h] of o.marks || []) pen(t, F(mt), ox + x0 * s, ox + x1 * s, oy + (y - 4) * s, (h || 32) * s);
+    for (const [mt, x0, y0, x1, y1] of o.circles || []) circ(t, F(mt), ox + (x0 + x1) / 2 * s, oy + (y0 + y1) / 2 * s, (x1 - x0) / 2 * s, (y1 - y0) / 2 * s);
     return { s, ox, oy };
+  }
+  function circ(t, a, cx, cy, rx, ry) { // a red marker ring drawn by hand: one loop and a bit, slightly off-round, the pen pressing harder at the start
+    const p = eio(cl((t - a) / .42)); if (p <= 0) return; const seed = Math.round(cx * 3 + cy), turns = 1.12, N = 90, end = Math.max(2, Math.round(N * p));
+    g.save(); g.strokeStyle = '#E3262E'; g.lineCap = 'round'; g.lineJoin = 'round'; g.shadowColor = 'rgba(0,0,0,.25)'; g.shadowBlur = 2;
+    for (let i = 1; i <= end; i++) {
+      const pt = k => { const u = k / N, th = -2.2 + u * turns * 6.2832, wob = 1 + (hash(seed + Math.floor(u * 7)) - .5) * .06 + u * .05; return [cx + Math.cos(th) * (rx + 26) * wob, cy + Math.sin(th) * (ry + 15) * wob - u * 4]; };
+      const [x0, y0] = pt(i - 1), [x1, y1] = pt(i); g.lineWidth = 7.5 - 3 * (i / N); g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); }
+    g.restore();
   }
   function pen(t, a, x0, x1, y, h) { // a highlighter pass over the exact words: swept left to right, soft uneven edges, ink multiplied into the page
     const p = eo((t - a) / (.22 + (x1 - x0) / 2600)); if (p <= 0) return; const seed = Math.round(x0 + y), pad = h * .18, xa = x0 - pad, xb = xa + (x1 - x0 + pad * 2) * p, top = y - h, bot = y + h * .12, n = Math.max(8, Math.round((xb - xa) / 28));
@@ -108,5 +118,5 @@ window.KIT = (function () {
     g.fillStyle = '#0a0a0b'; g.fillRect(0, 0, W, H); g.textAlign = 'center'; g.fillStyle = '#8a857b'; g.font = `500 34px ${SERIF}`; g.letterSpacing = '6px'; g.fillText('MISSING FOOTAGE · ' + id, W / 2, H / 2 - 20);
     g.letterSpacing = '0px'; g.font = `italic 400 30px ${SERIF}`; g.fillStyle = '#5f5b54'; g.fillText(what, W / 2, H / 2 + 34); g.textAlign = 'left';
   }
-  return { W, H, DUR, g, F, INS, cl, eo, eio, lerp, hash, BONE, RED, ROCK, ANTON, SERIF, IM, img, fonts, loadPic, PIC, picture, page, pen, shade, land, serif, words, flash, missing };
+  return { W, H, DUR, g, F, INS, cl, eo, eio, lerp, hash, BONE, RED, ROCK, ANTON, SERIF, IM, img, fonts, loadPic, PIC, picture, page, pen, circ, shade, land, serif, words, flash, missing };
 })();
