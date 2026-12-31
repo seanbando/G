@@ -190,6 +190,9 @@
     // (the old "< ½ point / over seven games" card is gone: the worked sum above says it, and "over seven games" was what confused sb)
     // sb notes 43-44: the old small italic line was lost on the floor. Now it lands big in the dark top corner on "whistle", over the live play
     if (t >= F(769.47) && t < F(771.13)) { shade(t, F(769.47), F(771.13), 't', .62); land(t, F(769.53), F(771.13), 'NO WHISTLE.', 1790, 250, 150, { align: 'right' }); serif(t, F(769.67), F(771.13), 'Kirkland keeps it in his mouth', 1786, 320, 40, { align: 'right' }); }
+    // creative pass, batch 2: TRADED. slams in on the word; a year later it slams in again and AGAIN. lands under it (the repeat is the joke)
+    if (t >= F(414.14) && t < F(415.40)) { shade(t, F(414.14), F(415.40), 't', .6); land(t, F(414.14), F(415.40), 'TRADED.', 940, 250, 190, { align: 'right', from: 1.9, rot: -.03, ls: 4 }); }
+    if (t >= F(446.46) && t < F(447.80)) { shade(t, F(446.46), F(447.80), 't', .6); land(t, F(446.46), F(447.80), 'TRADED.', 940, 250, 190, { align: 'right', from: 1.9, rot: -.03, ls: 4 }); land(t, F(446.78), F(447.80), 'AGAIN.', 990, 250, 190, { align: 'left', from: 1.9, rot: .03, ls: 4, col: ROCK }); }
     if (t >= F(783.00) && t < F(787.68)) { shade(t, F(783.00), F(787.68), 'b', .6); land(t, F(783.00), F(787.68), '−5', 140, 960, 220); land(t, F(785.58), F(787.68), '−7', 520, 960, 220, { col: RED }); serif(t, F(783.19), F(787.68), 'Clippers 43, Denver 48... then 50', 150, 1030, 40); }
     if (t >= F(804.73) && t < F(812.33) && !(t >= INS(812.36) && t < INS(812.36) + 1.2)) {   // stands down for the page beat, back over his clip
  shade(t, F(804.73), F(812.33), 'b', .65); land(t, F(804.73), F(812.33), '55', 140, 900, 280); serif(t, F(805.23), F(812.33), 'playoff games, five makes or fewer', 150, 980, 40);
@@ -324,6 +327,17 @@
     ['punch', F(304.36), F(306.90), 1.25, .82, .32],          // "waiting in line behind Harden at the grocery store": in on the two of them
     ['punch', F(552.44), F(553.90), 1.3, .62, .5],          // "...was the one who got conned": in on his face
     ['shake', F(782.33), F(782.33) + .3, 18],                // "never got back to box him out."
+    // batch 2
+    ['punch', F(208.36), F(210.80), 1.18, .3, .35],          // "The league's answer fit in one sentence": in on Harden, the music cuts out
+    ['punch', F(279.76), F(283.70), 1.15, .58, .3],          // "a surprise witness took the stand": in on Curry
+    ['shake', F(357.44), F(357.44) + .35, 16],               // "was absurd."
+    ['punch', F(474.40), F(475.80), 1.2, .5, .45],           // "he bought him again": in on the jersey photo
+    ['punch', F(513.02), F(514.40), 1.25, .38, .45],         // "became the villain": in on Morey
+    ['shake', F(663.71), F(663.71) + .3, 14],                // Lil B's "based God curse."
+    ['punch', F(664.73), F(666.80), 1.1, .5, .45],          // "Hours later, he offered to lift it": in on "lift the curse"
+    ['punch', F(687.25), F(690.00), 1.25, .5, .55],          // "the first player ever to lose a Game 7 with 4 different teams": in on the four jerseys
+    ['punch', F(833.95), F(836.40), 1.25, .3, .32],          // "2026 punched a hole in the theory"
+    ['punch', F(962.97), F(965.55), 1.15, .45, .35],         // "his biggest victim might be James Harden": in on his face, music out
   ];
   window.renderOut = function (t) {
     t = cl(+t || 0, 0, DUR - .001); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none';

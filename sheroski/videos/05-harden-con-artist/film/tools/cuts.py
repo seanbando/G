@@ -259,7 +259,7 @@ SH=[ # ---------------- cold open
  (946.22,'c7',0.0,{}),                                     # the league rethinking how it calls the game
  (948.92,'r15b',58.0,{}),                                  # his own front office arguing he was the one being robbed
  (952.22,'h10',2184.3,{'r':.5}),                           # the same tricks would be there when he needed them most: no whistle in Denver
- (958.42,'h01c',535.0,{'r':.3}),                           # his biggest victim might be James Harden: the bench, Game 7 in Boston, slowed
+ (958.42,'h01c',534.55,{'r':.3}),                           # his biggest victim might be James Harden: the bench, Game 7 in Boston, slowed
  (965.57,'d1',55.86,{}),                                   # or he understood basketball better than everyone who tried to stop him
  (969.07,'r01',188.686,{'r':.6}),                          # the rest of us got conned into calling it a trick
  (972.72,'v03',11.0,{'r':.5}),                             # You're the jury. Your verdict goes in the comments.

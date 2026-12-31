@@ -43,7 +43,7 @@ for k,(name,v) in enumerate(CUE):
     i0=int(a*SR); bed[i0:i0+len(seg)]+=seg[:len(bed)-i0]
 e=int(plan.ins_start(plan.VO_END)*SR); env[e:]=np.linspace(1,2.5,len(env)-e); bed[:int(.05*SR)]*=0
 # creative pass: the music cuts out dead for punchlines and reveals, then comes back
-for v0,v1 in [(62.40,63.10),(90.34,91.30),(339.90,342.60),(400.30,401.50),(481.60,482.70),(549.00,549.60),(769.47,771.13),(791.77,792.77)]:
+for v0,v1 in [(62.40,63.10),(90.34,91.30),(339.90,342.60),(400.30,401.50),(481.60,482.70),(549.00,549.60),(769.47,771.13),(791.77,792.77),(209.04,212.95),(414.14,415.40),(446.46,447.90),(510.40,513.50),(639.19,640.90),(664.73,666.80),(812.67,814.40),(862.03,868.50),(964.49,965.60)]:
     hush(plan.film(v0),plan.film(v1)-plan.film(v0),.08)
 out+=bed*env[:,None]
 # effects (real recordings already in the kit): logo hit, the camera shutter on the exact frame of each snap (sb's keeper), hit on OBJECTION
@@ -70,7 +70,25 @@ for f,at,v,d in [(X+'hit',plan.ins_start(35.37),-9,0),(X+'shutter',plan.film(55.
                  (X+'REVSWISH',plan.film(252.47),-14,0),      # Run it back: the tape rewinds
                  (X+'hit',plan.film(553.22),-14,0),           # "...who got conned."
                  (X+'whoosh',plan.film(554.10),-20,0),        # Ten weeks later, a Clipper
-                 (X+'hit',plan.film(794.71),-14,0)]:          # "a defense nobody expected"    # charge cards and verdict strips (sb, 2026-12-31)        # the Hezonja snap, back again
+                 (X+'hit',plan.film(794.71),-14,0),          # "a defense nobody expected"
+                 # batch 2 (new real recordings: media/sfx/SOURCES.txt)
+                 (X+'ooh',plan.film(256.80),-13,0),           # "One, two, three." the crowd sees the third step
+                 (X+'riser',plan.film(279.76)-1.8,-18,0),     # "A few weeks later," -> "a surprise witness" (Curry)
+                 (X+'hit',plan.film(357.44),-15,0),           # "was absurd."
+                 (X+'riser',plan.ins_start(367.2)-1.8,-18,0), # into the Jordan clip
+                 (X+'hit',plan.film(414.14),-13,0),           # TRADED.
+                 (X+'hit',plan.film(446.46),-14,0),(X+'hit',plan.film(446.78),-12,0),   # TRADED. AGAIN.
+                 (X+'scratch',plan.film(510.40)-.05,-12,0),   # "Then the man who built his career became the villain"
+                 (X+'riser',plan.film(593.11)-1.8,-19,0),     # "the tape gets tested in May." -> Charge 4
+                 (X+'aww',plan.film(601.20),-14,0),           # "zero points."
+                 (X+'hit',plan.film(663.71),-14,0),           # "based God curse."
+                 (X+'ooh',plan.film(711.30),-14,0),           # "ahead of Jokic, Bird, and LeBron"
+                 (X+'riser',plan.film(753.55)-1.8,-19,0),     # "watch one possession." -> Denver
+                 (X+'scratch',plan.film(812.67)-.05,-12,0),   # "So the defense's own witness handed the prosecution an exhibit."
+                 (X+'hit',plan.film(833.95),-12,0),           # "2026 punched a hole in the theory"
+                 (X+'scratch',plan.film(862.03)-.05,-12,0),   # "Then the Knicks swept them."
+                 (X+'trombone',plan.film(863.40),-21,0),      #   ...and the sad trombone under the numbers
+                 (X+'hit',plan.film(908.85),-15,0)]:          # "The other one is LeBron James."    # charge cards and verdict strips (sb, 2026-12-31)        # the Hezonja snap, back again
     x=(rd(X+'whoosh.mp3')[::-1].copy() if f.endswith('REVSWISH') else rd(f+'.mp3'))*10**(v/20)
     if d: x=fade(x[:int(d*SR)].copy(),.02,.3)
     put(x,at)
