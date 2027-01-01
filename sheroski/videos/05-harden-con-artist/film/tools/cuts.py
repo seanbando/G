@@ -56,7 +56,7 @@ SH=[ # ---------------- cold open
  (126.78,'c3',26.95,{'z':1.2,'y':0,'freeze':1,'snap':1}), # SNAP: Harden standing over the fan, arm out, the fan yelling up at him
  (128.23,'r09',320.4,{'z':1.2,'y':0}),                # then went back out and scored 42
  (130.23,'c4',628.0,{}),                               # Gilbert Arenas tried to give Harden a compliment
- (137.48,'black',0,{'img':'r10'}),                     # August 2021 (to be swapped for the CBS Harden Rule capture)
+ (137.48,'c7',5.2,{'r':.55}),                          # August 2021, non-basketball moves: Harden, arms out, asking for the call that didn't come (Nets at Bulls, Nov 2021); the NBA's headline rides over it
  (143.38,'c7',18.9,{}),                                # the leans and hooks and flails (Nets at Bulls, Nov 2021: the cut-through the call let go)
  (148.03,'co1',90.0,{}),                               # Reporters nicknamed it the Harden Rule (the moves it was named for)
  (152.24,'c6o',10.0,{'frame':1,'cut':(.085,.06)}),       # the Zoom bar (Recording / Remove Pin) and the 'Nets PR' tag trimmed off. Then reporters put the question to Harden himself
@@ -84,8 +84,8 @@ SH=[ # ---------------- cold open
  (213.50,'d1',46.0,{}),                               # The whistle was one trick
  (216.10,'d1',50.0,{}),                               # defenders guarding him from places nobody had ever stood
  (220.30,'d1',62.0,{}),                               # Exhibit 2 is the step-back
- (224.20,'d1',90.0,{}),                               # the rule (referee leadership, All-Star Weekend 2019)
- (228.90,'d1',102.0,{}),                              # the gather, two steps, stepping backwards counts
+ (224.20,'d1',90.0,{'z':1.2,'x':.4,'y':.4}),                               # the rule (referee leadership, All-Star Weekend 2019)
+ (228.90,'d1',102.0,{'z':1.15,'x':.6,'y':.75}),                              # the gather, two steps, stepping backwards counts
  (236.30,'r01',188.9,{'r':.48,'hold':1}),   # Here's a normal one: the Orlando step-back replay, clean side angle (sb note 27: the Bulls one didn't read)                     # Here's a normal one (Bulls, starts after the Houston play that leaked in at 54-55.3)
  (239.00,'r01',190.2,{'freeze':1,'hold':1}),  # the gather (190.2) held on its word          # the gather, held on its word
  (241.08,'r01',190.35,{'r':.43,'hold':1}),     # step one (190.35) on 'one', step two (190.58) on 'two', release (190.9) on 'shot'             # one (58.7) on 244.6, two (58.9) on 245.4, shot (59.1) on 246.2
@@ -100,11 +100,11 @@ SH=[ # ---------------- cold open
  (264.80,'black',0,{'img':'d5'}),                     # Iguodala tweeted at the referees' account
  (269.30,'black',0,{'img':'d6'}),                     # the refs answered him in public: "We missed this one"
  (274.20,'d1',130.0,{}),                               # the cleanest exhibit in the trial
- (278.60,'d07',24.0,{}),                              # A few weeks later, a surprise witness
- (283.80,'cur',9.0,{'flash':1}),                      # Steph Curry, our last defendant (his trial, back with a new meaning)
+ (278.60,'d07',23.0,{'r':.75}),                              # A few weeks later, a surprise witness
+ (283.80,'d07',28.3,{}),                              # Steph Curry, our last defendant: he turns to the camera (the ON TRIAL card stays for the open and the close only)
  (285.35,'d07',32.0,{}),                              # whistled for traveling on his own step-back against Sacramento
  (289.40,'d07',44.0,{}),                              # after the game
- (290.40,'d07',26.0,{}),                              # he had a theory about why
+ (290.40,'d07',26.95,{'r':.7}),                              # he had a theory about why
  (292.50,'d8b',19.0,{'z': 1.15, 'x': 1, 'y': 0}),                            # Defenders got desperate. March 2019, Milwaukee
  (296.00,'d8b',36.0,{'z':1.15,'x':1,'y':0,'r':.8}),                   # Bledsoe on Harden's left hip: the whole possession runs
  (301.45,'d8b',36.78,{'z':1.15,'x':1,'y':0,'freeze':1,'pop':[(440,240,1380,1080)]}),              # then back on the replay, frozen: practically standing behind him
@@ -150,8 +150,8 @@ SH=[ # ---------------- cold open
  (425.32,'f05',25.4,{'r':.6}),                         # the hamstring: he walks down the tunnel
  (428.02,'f06',300.0,{}),                                # Game 5: 5 points on 1 for 10
  (432.62,'f07',185.0,{}),                                # Game 7 in Brooklyn, 53 minutes
- (435.52,'f07',310.0,{}),                               # 22, 9, 9, an overtime loss
- (440.17,'f05',27.0,{'r':.5}),                         # only after the series: a grade two strain (the tunnel, alone)
+ (435.52,'f07',312.15,{'r':.4}),                               # 22, 9, 9, an overtime loss
+ (440.17,'f07b',21.0,{'r':.45,'z':1.1}),               # only after the series: a grade two strain (Game 7, hands on his hips after his late three; the tunnel already played at 9:33)
  (445.32,'p12b',162.0,{}),                               # a year later, traded again
  (447.82,'black',0,{'img':'morey'}),                     # OBJECTION. one of the men who bought him was Daryl Morey
  (454.07,'black',0,{'img':'f8hm'}),                      # Morey traded for Harden in 2012
@@ -172,11 +172,11 @@ SH=[ # ---------------- cold open
  (510.37,'black',0,{'img':'f10p'}),                      # the man who built his career became the villain
  (514.87,'h01c',100.0,{}),                               # summer 2023: opted in, about $35.6 million, asked to be traded
  (519.32,'h01c',300.0,{}),                               # Philly kept him
- (523.72,'c16e',20.0,{}),                                # days later, an Adidas event in China
+ (523.72,'c16e',20.0,{'frame':1,'cx':(.297,.703)}),                                # days later, an Adidas event in China
  (530.17,'black',0,{'img':'f14c'}),                      # fined $100,000; the players union challenged it (clean CBS capture)
  (538.22,'c1',27.2,{'z':1.35}),                          # his side (2023 sit-down, Harden alone; was Tatum), as Shams Charania reported it
- (541.82,'black',0,{'img':'f14c'}),                      # Morey told him he'd trade him quickly; never proven
- (549.22,'c16e',2.0,{}),                                 # the man on trial for conning everybody said he got conned
+ (541.82,'black',0,{'img':'f15'}),                       # Morey told him he'd trade him "quickly": Shams's own post (the CBS article played once already)
+ (549.22,'h01b',331.05,{'r':.2}),                                 # the man on trial for conning everybody said he got conned
  (554.12,'r03',260.0,{}),                                # ten weeks later he was a Clipper
  (556.32,'black',0,{'img':'f18'}),                       # then came Cleveland, this February, for Darius Garland
  (576.83,'d1',98.0,{}),                                  # the prosecution: paid for the Houston Harden
@@ -266,6 +266,10 @@ SH=[ # ---------------- cold open
  (VO_END,'black',0,{'end':1})]
 assert all(a[0]<=b[0] for a,b in zip(SH,SH[1:]))
 SEG=R+'/render/segs'; fr=lambda t:round(t*30)
+_LEN={}
+def srclen(k):
+    if k not in _LEN: _LEN[k]=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',S[k]],capture_output=True,text=True).stdout.strip() or 1e9)
+    return _LEN[k]
 def rows():
     o=[]
     for i,(a,k,ss,op) in enumerate(SH):  # narration shots
@@ -273,6 +277,7 @@ def rows():
     for a,i_,k,ss,d,op,x in INS:      # the clips themselves
         if not k and not (op.get('img') or op.get('ph')): continue   # holds and quiet pauses: the shot before runs through them
         o.append([ins_start(a),k or 'black',ss,dict(op,ins=i_),'i'])
+    for r in o: r[0]=round(r[0]*30)/30   # every shot starts on a whole frame, so the picture and the video agree (a shot starting between frames left one black frame at the cut)
     o.sort(key=lambda r:(r[0],r[4]=='n')); out=[]
     for j,r in enumerate(o): out.append(r+[(o[j+1][0] if j+1<len(o) else DUR)-r[0]])
     return out
@@ -304,9 +309,11 @@ def seg(r):
             vf=f"setpts=(PTS-STARTPTS)/{rr},fps=30,split[a][b];[a]{cov},boxblur=40:3,eq=brightness=-0.32:saturation=.6[bg];[b]crop=iw:ih*{1-op.get('cut',(0,0))[0]-op.get('cut',(0,0))[1]:.4f}:0:ih*{op.get('cut',(0,0))[0]:.4f},scale=-2:960:in_range=auto:out_range=tv[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1"
         else:
             vf=f"setpts=(PTS-STARTPTS)/{rr},fps=30,{cov},crop={w}:{h}:(iw-{w})*{op.get('x',.5)}:(ih-{h})*{op.get('y',.42)},scale=1920:1080:flags=lanczos,setsar=1"
+        if op.get('cx'): x0,x1=op['cx']; vf=vf.replace('fps=30,',f'fps=30,crop=iw*{x1-x0:.4f}:ih:iw*{x0:.4f}:0,',1)   # keep only the real video inside a re-post's own graphics (bars, arrows, handle)
         if op.get('freeze'): vf=vf.replace('fps=30,','fps=30,trim=end_frame=1,loop=loop=-1:size=1:start=0,setpts=N/30/TB,',1)
         if op.get('rev'): vf='reverse,'+vf
         if op.get('blur'): vf+=',boxblur=22:2,eq=brightness=-0.12'
+    if k!='black' and not op.get('freeze') and not op.get('rev') and ss+n/30*op.get('r',1)>srclen(k)-.03: vf+=',tpad=stop_mode=clone:stop_duration=3'   # the source ends before the shot does: hold its last frame instead of black (CLIP 12 at 12:19.6)
     vf+=',format=yuv420p'
     if op.get('pop'): i=['-loop','1','-i',popframe(k,ss,vf.replace('trim=end_frame=1,loop=loop=-1:size=1:start=0,setpts=N/30/TB,',''),op['pop'])]; vf='format=yuv420p'
     p=f"{SEG}/{hashlib.md5(json.dumps([k,ss,vf,n]).encode()).hexdigest()[:14]}.mp4"

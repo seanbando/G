@@ -10,7 +10,6 @@
     { img: 'r5', vo: 91.30, keys: [[0, [0, 0, 850, 560]]] },
     { img: 'r6w', vo: 106.81, keys: [[0, [0, 0, 1440, 530]]], marks: [[106.87, 416, 523, 500, 28], [109.03, 284, 492, 345, 64]] },        // Nov 7, 2013 · "flopping"
     { img: 'r8', vo: 111.34, keys: [[0, [0, 0, 1440, 530]]], marks: [[111.47, 990, 1222, 275, 64], [111.98, 445, 560, 500, 28]] },          // "fined $5k" · Nov 11, 2013
-    { img: 'r10', vo: 137.48, crop: [0, 900, 2175, 1000], keys: [[0, [140, 905, 880, 975]]], marks: [[142.43, 552, 853, 958, 36]] },   // only the NBA's headline: the stock photo above it confused the line // "Non-basketball moves"; the Oct 1 date is cropped off (the narrator says August)
     { img: 'r10', vo: 161.80, crop: [0, 900, 2175, 1000], keys: [[0, [140, 905, 880, 975]]] },
     { img: 'morey', vo: 181.80, keys: [[0, [0, 0, 2400, 1597]]] },
     { img: 'r13', vo: 189.40, keys: [[0, [820, 240, 1800, 500]]] },                                                                 // ESPN headline, byline and date
@@ -30,7 +29,7 @@
     { img: 'f10p', vo: 510.37, keys: [[0, [0, 0, 1800, 1200]]] },
     { img: 't7', vo: 529.73, ins: 1, keys: [[0, [0, 600, 744, 860]]], marks: [[-.45, 214, 684, 756, 30]] },                                                                  // Kyrie's reply under Woj's tweet (Aug 14, 2023)
     { img: 'f14c', vo: 530.17, keys: [[0, [100, 80, 1600, 760]]], marks: [[530.72, 536, 876, 438, 60], [536.52, 1146, 1374, 512, 60], [536.82, 164, 580, 584, 60]] },   // CBS: fined $100K... NBPA to challenge ruling
-    { img: 'f14c', vo: 541.82, keys: [[0, [100, 520, 1300, 760]]], marks: [[542.72, 164, 838, 642, 32]] },                                // "Harden says Morey promised him he would be traded"
+    { img: 'f15', vo: 541.82, keys: [[0, [30, 200, 1620, 600]]], marks: [[544.52, 1050, 1300, 432, 40]] },                                // Shams, Aug 21 2023: Morey telling Harden he will trade him "quickly"
     { img: 'f18', vo: 556.32, keys: [[0, [0, 0, 1280, 720]]] },
     { img: 'h5b', vo: 659.16, keys: [[0, [0, 0, 1656, 753]]] },                                                                         // Lil B, May 28, 2015
     { img: 'h5c', vo: 664.39, keys: [[0, [0, 0, 1656, 825]]] },                                                                         // "lift the curse... world record for turnovers"
@@ -74,7 +73,10 @@
     shade(t, F(886.87), F(888.32), 'r', .5); land(t, F(886.87), F(888.32), '2', 1800, 640, 300, { align: 'right' }); serif(t, F(887.17), F(888.32), 'assists titles', 1620, 600, 64, { align: 'right' });
     shade(t, F(905.37), F(910.17), 't', .55); land(t, F(905.37), F(910.17), 'TOP 10', W / 2, 300, 200, { align: 'center', ls: 8 }); serif(t, F(906.37), F(910.17), 'in points and in assists', W / 2, 380, 52, { align: 'center' });
     land(t, F(908.87), F(910.17), 'LEBRON · HARDEN', W / 2, 520, 110, { align: 'center', ls: 6 });
-    if (t >= F(973.87)) { shade(t, F(973.87), F(975.72), 'c', .6); land(t, F(973.87), F(975.72), 'YOUR VERDICT', W / 2, 600, 210, { align: 'center', ls: 6 }); serif(t, F(974.87), F(975.72), 'in the comments.', W / 2, 690, 60, { align: 'center' }); }
+    if (t >= F(973.87) && t < INS(975.72)) { shade(t, F(973.87), INS(975.72), 'c', .6); land(t, F(973.87), INS(975.72), 'YOUR VERDICT', W / 2, 600, 210, { align: 'center', ls: 6 }); serif(t, F(974.87), INS(975.72), 'in the comments.', W / 2, 690, 60, { align: 'center' }); }
+    if (t >= INS(975.72)) { const u = K.eio(cl((t - INS(975.72)) / .7)), y = lerp(600, 250, u), z = lerp(1, .68, u);   // 15 s end card: the verdict line glides up, the middle stays clear for YouTube's end-screen tiles
+      g.save(); g.translate(W / 2, y); g.scale(z, z); g.font = `210px ${K.ANTON}`; g.textAlign = 'center'; g.letterSpacing = '6px'; g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 24; g.fillStyle = BONE; g.fillText('YOUR VERDICT', 0, 0);
+      g.font = `italic 500 60px ${K.SERIF}`; g.letterSpacing = '0px'; g.fillText('in the comments.', 0, 90); g.restore(); }
     // ---- cold open
     shade(t, F(1.88), F(4.40), 'l', .5);
     land(t, F(1.88), F(2.24), 'CON', 120, 640, 300, { ls: 4 });
@@ -142,7 +144,7 @@
       B.forEach(([v, n, l], i) => { land(t, F(v), F(440.17), n, 160 + i * 360, 260, 170); land(t, F(v) + .05, F(440.17), l, 170 + i * 360, 320, 40, { ls: 10, from: 1, a: .8 }); });
     }
     if (t >= F(491.29) && t < Q15) { shade(t, F(491.29), Q15, 'r', .55); land(t, F(491.29), Q15, '$47M', 1800, 560, 260, { align: 'right' }); strike(t, F(493.60), 1800 - 560, 1800, 470); land(t, F(493.83), Q15, '−$15M', 1800, 760, 150, { align: 'right', col: RED }); serif(t, F(494.32), Q15, 'so Philly could sign two more', 1790, 840, 44, { align: 'right' }); }
-    if (t >= Q15 && t < Q15 + 4.5) { shade(t, Q15, Q15 + 4.5, 'l', .78); pull(t, Q15 + .25, Q15 + 4.5, [{ at: Q15 + .25, parts: [['Sign who we needed to sign', 0]] }, { at: Q15 + 1.15, parts: [['and give me ', 0], ['whatever', 1]] }, { at: Q15 + 2.05, parts: [['is left over.”', 1]] }], { x: 170, y: 560, size: 70, align: 'l', who: 'James Harden', whoAt: Q15 + 2.6 }); }
+    if (t >= Q15 && t < Q15 + 4.5) { shade(t, Q15, Q15 + 4.5, 'l', .78); pull(t, Q15 + .25, Q15 + 4.5, [{ at: Q15 + .25, parts: [['Sign who we needed to sign', 0]] }, { at: Q15 + 1.15, parts: [['and give me ', 0], ['whatever', 1]] }, { at: Q15 + 2.05, parts: [['is left over.”', 1]] }], { x: 110, y: 600, size: 60, align: 'l', who: 'James Harden', whoAt: Q15 + 2.6 }); }
     serif(t, F(547.91), F(549.22), 'never proven.', 1780, 1000, 70, { align: 'right' });
     // ---- Charge 4
     // Stephen A. (CLIP 19) and Nightcap (CLIP 22): offsets are seconds into each clip, read off the clip's own audio
@@ -190,6 +192,11 @@
     // (the old "< ½ point / over seven games" card is gone: the worked sum above says it, and "over seven games" was what confused sb)
     // sb notes 43-44: the old small italic line was lost on the floor. Now it lands big in the dark top corner on "whistle", over the live play
     if (t >= F(769.47) && t < F(771.13)) { shade(t, F(769.47), F(771.13), 't', .62); land(t, F(769.53), F(771.13), 'NO WHISTLE.', 1790, 250, 150, { align: 'right' }); serif(t, F(769.67), F(771.13), 'Kirkland keeps it in his mouth', 1786, 320, 40, { align: 'right' }); }
+    serif(t, F(547.90), F(549.05), 'Harden\u2019s account. Never proven.', W / 2, 1010, 44, { align: 'center' });   // under Shams's post
+    // the NBA's own headline rides in over the footage instead of sitting alone on a black screen (pre-master review, weakest sequence #1)
+    { const a = F(138.06), b = F(143.38), m = K.IM.r10; if (m && t >= a - .2 && t < b) { const p = eo(cl((t - a + .2) / .35)), q = t > b - .2 ? eo(cl((b - t) / .2)) : 1, sc = 1.9, w = 740 * sc, h = 95 * sc, x = (W - w) / 2, y = 790 + (1 - p) * 60;
+      g.save(); g.globalAlpha = p * q; g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 40; g.shadowOffsetY = 12; g.fillStyle = '#fff'; g.fillRect(x - 24, y - 18, w + 48, h + 36); g.shadowColor = 'transparent'; g.drawImage(m, 140, 905, 740, 95, x, y, w, h); g.restore();
+      if (p >= 1) K.pen(t, F(142.43), x + (552 - 140) * sc, x + (876 - 140) * sc, y + (958 - 905) * sc - 4, 44); } }
     // creative pass, batch 2: TRADED. slams in on the word; a year later it slams in again and AGAIN. lands under it (the repeat is the joke)
     if (t >= F(414.14) && t < F(415.40)) { shade(t, F(414.14), F(415.40), 't', .6); land(t, F(414.14), F(415.40), 'TRADED.', 940, 250, 190, { align: 'right', from: 1.9, rot: -.03, ls: 4 }); }
     if (t >= F(446.46) && t < F(447.80)) { shade(t, F(446.46), F(447.80), 't', .6); land(t, F(446.46), F(447.80), 'TRADED.', 940, 250, 190, { align: 'right', from: 1.9, rot: -.03, ls: 4 }); land(t, F(446.78), F(447.80), 'AGAIN.', 990, 250, 190, { align: 'left', from: 1.9, rot: .03, ls: 4, col: ROCK }); }
@@ -325,7 +332,7 @@
     ['shake', F(62.62), F(62.62) + .35, 26],                // "Foul." the whistle lands like a hit
     ['punch', F(159.30), F(160.65), 1.2, .86, .52],          // "like he'd hit a game winner": in on the celebration
     ['punch', F(304.36), F(306.90), 1.25, .82, .32],          // "waiting in line behind Harden at the grocery store": in on the two of them
-    ['punch', F(552.44), F(553.90), 1.3, .62, .5],          // "...was the one who got conned": in on his face
+    ['punch', F(552.44), F(553.90), 1.25, .42, .35],          // "...was the one who got conned": in on his face
     ['shake', F(782.33), F(782.33) + .3, 18],                // "never got back to box him out."
     // batch 2
     ['punch', F(208.36), F(210.80), 1.18, .3, .35],          // "The league's answer fit in one sentence": in on Harden, the music cuts out
@@ -365,6 +372,6 @@
   window.VH_SCENES = [['Cold open', 0], ['Logo and title', TITLE], ['Charge 1: Exhibit 1, the 60-point night', F(35.30)], ['The freeze: your call', F(55.15)], ['Free throws and fouled threes', F(74.80)],
     ['Bickerstaff', F(91.30)], ['Flopping warning and fine', F(104.20)], ['Drew League and Arenas', F(116.69)], ['The Harden Rule', F(137.48)], ['The bonus question and the whistle', F(152.24)],
     ['Objection', F(160.65)], ['The case flips: Morey and the memo', F(175.10)], ['Charge 2: the defenders', F(213.50)], ['Exhibit 2: the step-back rule', F(224.20)], ['Utah: is this legal?', F(244.90)], ['Iguodala and the refs', F(264.80)], ['Curry takes the stand', F(278.60)], ['Bledsoe', F(292.50)], ['Smart', F(319.00)], ['The crackdown: D\'Antoni and Harden', F(342.58)], ['2018-19 and Westbrook', F(355.18)], ['Charge 3: the franchises', F(394.26)], ['Houston: can\'t be fixed', F(401.32)], ['Brooklyn', F(412.92)], ['Morey, twice', F(447.82)], ['Philadelphia: Embiid', F(471.07)], ['The pay cut and Arenas', F(489.12)], ['Liar: Morey and Kyrie', F(510.37)], ['Clippers and Cleveland', F(554.12)], ['Charge 4: himself', F(593.11)], ['Boston 2023', F(598.26)], ['2015 and Lil B', F(644.71)], ['2018: 27 straight', F(666.70)], ['Denver 2025 and StatMuse', F(679.60)], ['Haberstroh\'s study', F(691.80)], ['Film room: Denver', F(750.16)], ['Arenas and his own words', F(792.38)], ['2026', F(832.53)], ['Knicks sweep and the co-star', F(861.43)], ['End of this pass', END]].map(([name, t0], i, a) => ({ name, t0, t1: a[i + 1] ? a[i + 1][1] : DUR }));
-  (async () => { await Promise.all([K.fonts, K.img('banner', 'banner.png'), ...['r13', 'morey', 'r5', 'r6w', 'r8', 'r10', 'd5', 'd6', 'f14c', 't7', 't1', 't8', 'h5b', 'h5c', 'h8'].map(n => K.img(n, 'img/' + n + (n === 'morey' || n === 'r5' ? '.jpg' : '.png'))), ...['f3w', 'f3c', 'f8hm', 'f8p', 'f9t', 'f9l', 'f10j', 'f10p', 'f18'].map(n => K.img(n, 'img/' + n + '.jpg')), K.loadPic(0)]);
+  (async () => { await Promise.all([K.fonts, K.img('banner', 'banner.png'), ...['r13', 'morey', 'r5', 'r6w', 'r8', 'r10', 'd5', 'd6', 'f14c', 'f15', 't7', 't1', 't8', 'h5b', 'h5c', 'h8'].map(n => K.img(n, 'img/' + n + (n === 'morey' || n === 'r5' ? '.jpg' : '.png'))), ...['f3w', 'f3c', 'f8hm', 'f8p', 'f9t', 'f9l', 'f10j', 'f10p', 'f18'].map(n => K.img(n, 'img/' + n + '.jpg')), K.loadPic(0)]);
     window.READY = true; for (let i = 1; i < K.PIC.length; i++) await K.loadPic(i); })();
 })();

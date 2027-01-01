@@ -34,17 +34,31 @@ for a,i,k,ss,d,o,s in plan.INS+[(plan.VO_END,'_',None,0,0,{},{})]:
 # Each cue is levelled 19 dB under the voice, starts on its section, crossfades 1.2 s into the next; out under clips and holds (env); rings out over the end card.
 CUE=[('M1',0.0),('M2',35.30),('M3',104.20),('M4',175.10),('M5',213.50),('M6',291.90),('M7a',389.38),('M7b',447.50),('M8',593.09),('M9',691.34),('M10',812.32),('M11',877.47),('M12',910.17),('M13',935.82)]
 bed=np.zeros_like(out); XF=1.2
+LIFT={'M12':1.5,'M13':2.0}   # pre-master review: the verdict and the close sit a little bigger than the middle
 for k,(name,v) in enumerate(CUE):
     a=plan.film(0.01) if v==0 else plan.ins_start(v); b=(plan.ins_start(CUE[k+1][1]) if k+1<len(CUE) else plan.DUR)+XF
-    m=rd(R+f'/media/music/{name}.mp3'); m*=10**((ref-19-lufs(m))/20); n=int((b-a)*SR)
-    while len(m)<n: m=np.concatenate([m,m])   # a cue shorter than its section repeats
+    m=rd(R+f'/media/music/{name}.mp3'); m*=10**((ref-19-lufs(m)+LIFT.get(name,0))/20); n=int((b-a)*SR)
+    lv=np.abs(m).max(1); nz=np.where(lv>10**(-45/20))[0]; m=m[:nz[-1]+1] if len(nz) else m   # cut the track's own silent tail, so a repeat never leaves a hole (M7b had 2.5 s of silence at 11:55)
+    if len(m)<n:   # a cue shorter than its section repeats: cut the track's own fade-out first and crossfade the join, so the repeat never dips (the end card sat in M13's fade and quiet intro)
+        lv=20*np.log10(np.sqrt((m[:len(m)//SR*SR].reshape(-1,SR,2)**2).mean((1,2)))+1e-9); ref_=np.median(lv); cut=len(lv)
+        while cut>1 and lv[cut-1]<ref_-4: cut-=1
+        body=m[:cut*SR].copy(); xf=int(.5*SR); head=int(8*SR) if len(body)>20*SR else 0; out_=body.copy()
+        while len(out_)<n:
+            nxt=body[head:].copy(); w=np.linspace(0,1,xf,dtype=np.float32)[:,None]; out_[-xf:]=out_[-xf:]*(1-w)+nxt[:xf]*w; out_=np.concatenate([out_,nxt[xf:]])
+        m=out_
     seg=m[:n].copy(); f=int(XF*SR); seg[:f]*=np.linspace(0,1,f,dtype=np.float32)[:,None]
     if k+1<len(CUE): seg[-f:]*=np.linspace(1,0,f,dtype=np.float32)[:,None]
     i0=int(a*SR); bed[i0:i0+len(seg)]+=seg[:len(bed)-i0]
-e=int(plan.ins_start(plan.VO_END)*SR); env[e:]=np.linspace(1,2.5,len(env)-e); bed[:int(.05*SR)]*=0
+e=int(plan.ins_start(plan.VO_END)*SR); r1=int(1.2*SR); env[e:e+r1]=np.linspace(1,5,r1); env[e+r1:]=5;   # the end card: the music comes up to full and plays it out
+bed[:int(.05*SR)]*=0
 # creative pass: the music cuts out dead for punchlines and reveals, then comes back
 for v0,v1 in [(62.40,63.10),(90.34,91.30),(339.90,342.60),(400.30,401.50),(481.60,482.70),(549.00,549.60),(769.47,771.13),(791.77,792.77),(209.04,212.95),(414.14,415.40),(446.46,447.90),(510.40,513.50),(639.19,640.90),(664.73,666.80),(812.67,814.40),(862.03,868.50),(964.49,965.60)]:
     hush(plan.film(v0),plan.film(v1)-plan.film(v0),.08)
+# QUOTE 15 (Harden's 'give me whatever is left over') lands in M7b's quiet breakdown: lift the bed under the read so it isn't dead air
+for a,i_,k,ss,d,op,x in plan.INS:
+    if i_=='QUOTE 15':
+        t0,t1,r=int(plan.ins_start(a)*SR),int((plan.ins_start(a)+d)*SR),int(.4*SR); env[t0-r:t0]*=np.linspace(1,7,r); env[t0:t1]*=7; env[t1:t1+r]*=np.linspace(7,1,r)
+fe=int(3*SR); env[-fe:]*=np.linspace(1,0,fe)   # the end card fades out with the music
 out+=bed*env[:,None]
 # effects (real recordings already in the kit): logo hit, the camera shutter on the exact frame of each snap (sb's keeper), hit on OBJECTION
 P=X+'px/'

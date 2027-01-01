@@ -53,7 +53,7 @@ INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are y
  (412.70,'CLIP 12','c12', 0.00,12.20,{'z':1.0},{}),                   # Harden: "this situation is crazy... something that I don't think can be fixed. So yeah, thanks." and the walk-out
  (481.52,'CLIP 13','c13',248.60,10.20,{'z':1.0},{}),                  # Embiid: "I've never had it really at any point in my career, to that level... someone else that can attract double teams"
  (488.75,'CLIP 14','c14', 6.80,11.85,{'z':1.0},{}),                   # Embiid: "everybody expected the Houston James Harden, but that's not who he is anymore. He's more of a playmaker."
- (498.17,'QUOTE 15','c13',258.90,3.60,{'z':1.75,'x':.92,'y':.25,'freeze':1},{'quiet':1}),                    # no video of him saying it: Harden alone, frozen (Embiid was talking in the wide), his words in the quote type
+ (498.17,'QUOTE 15','c13',258.90,3.60,{'z':1.75,'x':.72,'y':.25,'freeze':1},{'quiet':1}),                    # no video of him saying it: Harden alone, frozen (Embiid was talking in the wide), his words in the quote type
  # CLIP 26 (Arenas, $150M) cut: third Gil's Arena clip, and its line has no picture of its own
  #(509.92,'CLIP 26','c26',17.00,13.10,{'frame':1},{}),                 # Arenas: "it's been at least 150 million that he's left on the table trying to win the championship" (his estimate)
  (529.72,'CLIP 16','c16', 0.00, 6.40,{'z':1.0},{}),                   # Harden: "Daryl Morey is a liar, and I will never be a part of an organization that he's a part of."
@@ -77,7 +77,7 @@ INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are y
  (389.34,'BREATH 3',None,0,0.60,{},{'quiet':1}),          # sb: the CTA came in rushed: a beat before 'If you're still on this jury'
  (393.70,'BREATH 4',None,0,0.50,{},{'quiet':1}),          # and SUBSCRIBE holds a little longer before Charge 3
  (753.14,'BREATH 5',None,0,0.60,{},{'quiet':1}),          # sb: 'Denver' came in rushed right after 'one possession.'
- (VO_END,'END',None,0,2.5,{},{'mute':1})]
+ (VO_END,'END',None,0,15.0,{},{'quiet':1})]   # 15 s end card for YouTube's end-screen elements, the closing music under it
 INS.sort(key=lambda i:i[0])   # the mix walks the inserts in VO order
 SKIP=[(502.12,510.37),(559.56,576.74),(787.68,792.12)]   # + Arenas's $150M setup (CLIP 26 cut), the ballroom story and its callback (no real footage of it)   # also: "Harden's old teammate Patrick Beverley said it on his podcast" (CLIP 20 has no video)  # VO left out: "A few games into that season, his own coach stepped up to a microphone." (CLIP 5 missing; CLIP 6's question covers it)
 def _sk(t): return sum(b-a for a,b in SKIP if b<=t)+sum(t-a for a,b in SKIP if a<t<b)
