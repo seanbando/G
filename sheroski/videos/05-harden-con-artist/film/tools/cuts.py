@@ -208,9 +208,9 @@ SH=[ # ---------------- cold open
  (683.80,'h07',300.0,{}),
  (686.80,'black',0,{'img':'t1'}),                        # the first player to lose a Game 7 with four teams (StatMuse)
  (691.80,'black',0,{'img':'h8'}),                        # the defense calls a reporter: Haberstroh
- (697.80,'h07',150.0,{}),                                # every player since 1983-84 with five Game 7s
- (705.60,'h07',400.0,{}),                                # 1st in steals, 4th in assists, Duncan in blocks
- (714.20,'h07',500.0,{}),                                # scoring down about 8 percent
+ (697.80,'h10',1062.0,{'z':1.5,'x':1.0,'y':.35,'r':.6}),     # every player since 1983-84 with five Game 7s: Harden, close up, Denver Game 7 2025 (TNT's stat panel cropped off the left)
+ (705.60,'h12b',18.2,{'r':.55}),                        # 1st in steals, 4th in assists, Duncan in blocks: Harden, close up, Game 7 2026 (3 steals that night)
+ (714.20,'h12b',126.8,{'r':.6}),                        # scoring down about 8 percent: HARDEN 1 from behind, Game 7 2026
  (721.90,'r01',177.134,{'freeze':1,'snap':1,'z':1.45,'x':0,'y':1,'pop':[(560,60,1240,1080)]}), # back to charge one: the Hezonja contact, frozen again
  (727.40,'h07',600.0,{}),                                # .433 a game, .29 in Game 7s
  (737.30,'h07',620.0,{}),                                # OBJECTION. Do the math
