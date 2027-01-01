@@ -142,14 +142,14 @@ window.KIT = (function () {
       g.save(); g.globalAlpha = pin; g.translate(x + w / 2, yy + h / 2 + (1 - pin) * 30); g.rotate(-.012); g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 50; g.shadowOffsetY = 18; g.fillStyle = '#efe8da'; g.fillRect(-w / 2, -h / 2, w, h); g.shadowColor = 'transparent';
       g.strokeStyle = 'rgba(0,0,0,.18)'; g.lineWidth = 2; g.strokeRect(-w / 2 + 14, -h / 2 + 14, w - 28, h - 28);
       g.font = `700 ${Math.round(size * .26)}px ${SERIF}`; g.letterSpacing = '6px'; g.fillStyle = ROCK; g.textAlign = 'right'; g.fillText('EXHIBIT', w / 2 - 34, -h / 2 + 46); g.restore(); }
-    if (st === 'D' || st === 'C') { const p = pin, ms = size * 7.5, mo = size * 3.6; g.save(); g.globalAlpha = p; g.font = `700 ${mo}px ${SERIF}`; g.fillStyle = ROCK; g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 18;
-      if (al === 'c') { g.textAlign = 'center'; g.translate(o.x, T0 - size * .1); } else { g.textAlign = 'left'; g.translate(L0 - size * .6, T0 - size * .05); } g.scale(lerp(1.4, 1, p), lerp(1.4, 1, p)); g.fillText('“', 0, mo * .62); g.restore();
+    if (st === 'D' || st === 'C') { const p = pin, ms = size * 7.5, mo = size * 1.8; g.save(); g.globalAlpha = p; g.font = `700 ${mo}px ${SERIF}`; g.fillStyle = ROCK; g.shadowColor = st === 'C' ? 'transparent' : 'rgba(0,0,0,.55)'; g.shadowBlur = 18;
+      if (al === 'c') { g.textAlign = 'center'; g.translate(o.x, T0 - size * .1); } else { g.textAlign = 'left'; g.translate(L0 - size * .62, T0 + size * .12); } g.scale(lerp(1.4, 1, p), lerp(1.4, 1, p)); g.fillText('“', 0, mo * .62); g.restore();
        if (st === 'D') { g.save(); g.globalAlpha = p; g.fillStyle = ROCK; g.fillRect(L0 - size * .55, T0 + size * .2, 8, (B0 - T0) * p - size * .3); g.restore(); } }
     lay.forEach(r => {
       const p = eo(cl((t - r.ln.at) / .34)); if (p <= 0) return;
       g.save(); g.beginPath(); g.rect(r.x0 - 40, r.y - r.lh * 1.2, (r.lw + r.cw * (st !== 'A' && st !== 'B' ? 4 : 1) + 80 + (st !== 'A' && st !== 'B' ? size * 2 : 0)) * p, r.lh * 1.6 + (st !== 'A' && st !== 'B' ? size * 1.8 : 0)); g.clip(); g.translate(0, (1 - p) * 10);
       let cx = r.x0; r.parts.forEach(([s, k, sc], j) => { g.font = fontOf(k, sc); g.shadowColor = dark || st === 'B' ? 'transparent' : 'rgba(0,0,0,.8)'; g.shadowBlur = 26; g.fillStyle = ink(k); g.fillText(s, cx, r.y); cx += r.ws[j]; });
-      if (r.close) { const lp = r.parts[r.parts.length - 1]; g.fillStyle = ROCK; if (st === 'D' || st === 'C') { g.font = `700 ${size * 3.6}px ${SERIF}`; g.shadowColor = 'rgba(0,0,0,.55)'; g.fillText('”', cx + size * .04, r.y + size * 1.38); } else { g.font = fontOf(lp[1], lp[2]); g.fillText('”', cx, r.y); } }
+      if (r.close) { const lp = r.parts[r.parts.length - 1]; g.fillStyle = ROCK; if (st === 'D' || st === 'C') { g.font = `700 ${size * 1.8}px ${SERIF}`; g.shadowColor = st === 'C' ? 'transparent' : 'rgba(0,0,0,.55)'; g.fillText('”', cx + size * .04, r.y + size * .62); } else { g.font = fontOf(lp[1], lp[2]); g.fillText('”', cx, r.y); } }
       g.restore();
     });
     if (o.mark !== false && st !== 'D' && st !== 'C') { const p = eo(cl((t - L[0].at + .12) / .22)), ms = size * 3.1; g.save(); g.globalAlpha = .95 * p; g.font = `700 ${ms}px ${SERIF}`; g.fillStyle = ROCK; g.shadowColor = dark || st === 'B' ? 'transparent' : 'rgba(0,0,0,.6)'; g.shadowBlur = 18;
