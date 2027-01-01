@@ -82,6 +82,8 @@ for f,at,v,d in [(X+'hit',plan.ins_start(35.37),-9,0),(X+'shutter',plan.film(55.
                  (X+'buzzer',plan.film(160.04),-15,1.2),      # "like he'd hit a game winner": the game-winner horn, on a free throw
                  (X+'whoosh',plan.film(176.00),-18,0),        # the case flips
                  (X+'REVSWISH',plan.film(252.47),-14,0),      # Run it back: the tape rewinds
+                 *[(X+'whoosh',T-.12,-21,0) for T in (96.300,107.500,241.633,246.733,726.900,743.567,745.467,1065.500,1068.700,1086.300,1097.600)],   # a low whoosh under each whip pan
+                 (X+'hit',plan.film(616.11),-14,0),(X+'hit',plan.film(805.23),-15,0),   # the 45 lands; the 55 lands on Arenas's board
                  (X+'REVSWISH',plan.film(611.00),-12,0),(X+'REVSWISH',plan.film(612.10),-14,0),   # note 46: Start four games earlier, the tape rewinds
                  (X+'hit',plan.film(553.22),-14,0),           # "...who got conned."
                  (X+'whoosh',plan.film(554.10),-20,0),        # Ten weeks later, a Clipper

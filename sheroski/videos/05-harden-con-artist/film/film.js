@@ -20,8 +20,7 @@
     { img: 'd6', vo: 269.30, keys: [[0, [0, 0, 1656, 600]]], marks: [[269.90, 822, 1582, 488, 56], [270.50, 50, 538, 556, 56]] },             // "We missed this one - it is a traveling violation."
     { img: 'f3w', vo: 412.92, keys: [[0, [0, 0, 2400, 1600]]] },
     { img: 'f3c', vo: 415.12, keys: [[0, [0, 0, 1568, 1003]]] },
-    { img: 'morey', vo: 447.82, keys: [[0, [0, 0, 2400, 1597]]] },
-    { img: 'f8hm', vo: 454.07, keys: [[0, [0, 0, 1895, 1422]]] },
+    { img: 'f8hm', vo: 447.82, keys: [[0, [0, 0, 1895, 1422]], [450.2, [300, 120, 1600, 1100]]] },   // one photo, slow push in, instead of the Morey headshot a third time
     { img: 'f9t', vo: 456.32, keys: [[0, [0, 0, 600, 445]]] },
     { img: 'f9l', vo: 458.22, keys: [[0, [0, 0, 640, 521]]] },
     { img: 'f8p', vo: 465.77, keys: [[0, [0, 0, 2000, 1500]]] },
@@ -203,13 +202,23 @@
       for (let i = 0; i < 6; i++) { const y = ((t * 900 + i * 197) % (H + 40)) - 20; g.fillStyle = 'rgba(255,255,255,.07)'; g.fillRect(0, y, W, 6 + (i % 3) * 4); }   // tape lines rolling through
       if (sh) { g.font = `150px ${K.ANTON}`; g.textAlign = 'right'; g.fillStyle = BONE; g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 20; g.fillText('\u25C0\u25C0', W - 110, 250);
       g.fillText('GAME ' + n, W - 110, 420); g.font = `italic 500 52px ${K.SERIF}`; g.fillText('2023, Boston vs Philadelphia', W - 114, 500); } g.restore(); } }
+    // 12:46: the 45 lands on the word, over Harden in Game 1 (it pays off in CLIP 17: "Harden's got forty-five!")
+    if (t >= F(616.11) && t < F(617.95)) { shade(t, F(616.11), F(617.95), 'l', .55); land(t, F(616.11), F(617.95), '45', 110, 620, 380, { col: RED, from: 1.8 }); serif(t, F(616.45), F(617.95), 'points in Game 1, in Boston', 118, 720, 50); }
+    // 16:53: Arenas's number as a board over three of the games it counts (the podcast comes back for his own words)
+    { const a = F(803.63), b = F(812.37); if (t >= a && t < b) { const q = t > b - .25 ? (b - t) / .25 : 1, inn = eo(cl((t - a) / .35));
+      const G = [['Game 5 \u00B7 2015 West finals', '2-of-11, 13 turnovers', 803.63], ['Game 7 \u00B7 2023, Boston', '3-of-11', 806.43], ['Game 7 \u00B7 2025, Denver', '2-of-8', 808.43]];
+      g.save(); g.globalAlpha = q; const gr = g.createLinearGradient(W * .42, 0, W, 0); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(.35, 'rgba(0,0,0,.72)'); gr.addColorStop(1, 'rgba(0,0,0,.82)'); g.fillStyle = gr; g.globalAlpha = q * inn; g.fillRect(0, 0, W, H); g.globalAlpha = q;
+      const X0 = 1020, XL = 1800, rows = [['HARDEN', 55, 805.23, RED], ['LEBRON', 9, 808.93, BONE], ['CURRY', 8, 810.23, BONE], ['DURANT', 4, 811.13, BONE]];
+      g.font = `600 30px ${K.SERIF}`; g.letterSpacing = '4px'; g.fillStyle = BONE; g.textAlign = 'left'; g.globalAlpha = q * inn; g.fillText('PLAYOFF GAMES WITH 5 OR FEWER MADE FG', X0, 205); g.globalAlpha = q;
+      rows.forEach(([nm, v, at, col], i) => { const p = eo(cl((t - F(at)) / .5)); if (p <= 0) return; const y = 330 + i * 170, n = Math.round(v * p), wb = (XL - X0 - 230) * v / 55 * p;
+        g.globalAlpha = q * cl(p * 2); g.font = `64px ${K.ANTON}`; g.letterSpacing = '3px'; g.fillStyle = BONE; g.fillText(nm, X0, y);
+        g.fillStyle = col; g.fillRect(X0, y + 24, Math.max(6, wb), i ? 26 : 40); g.font = `${i ? 110 : 190}px ${K.ANTON}`; g.letterSpacing = '0px'; g.textAlign = 'right'; g.fillText(String(n), XL, y + (i ? 40 : 90)); g.textAlign = 'left'; });
+      const c = G.filter(r => t >= F(r[2])).pop(); if (c) { g.globalAlpha = q; g.font = `italic 500 44px ${K.SERIF}`; g.fillStyle = BONE; g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 14; g.fillText(c[0], 110, 120); g.font = `600 36px ${K.SERIF}`; g.fillText('Harden: ' + c[1], 110, 170); }
+      g.restore(); } }
     // creative pass, batch 2: TRADED. slams in on the word; a year later it slams in again and AGAIN. lands under it (the repeat is the joke)
     if (t >= F(414.14) && t < F(415.40)) { shade(t, F(414.14), F(415.40), 't', .6); land(t, F(414.14), F(415.40), 'TRADED.', 940, 250, 190, { align: 'right', from: 1.9, rot: -.03, ls: 4 }); }
     if (t >= F(446.46) && t < F(447.80)) { shade(t, F(446.46), F(447.80), 't', .6); land(t, F(446.46), F(447.80), 'TRADED.', 940, 250, 190, { align: 'right', from: 1.9, rot: -.03, ls: 4 }); land(t, F(446.78), F(447.80), 'AGAIN.', 990, 250, 190, { align: 'left', from: 1.9, rot: .03, ls: 4, col: ROCK }); }
     if (t >= F(783.00) && t < F(787.68)) { shade(t, F(783.00), F(787.68), 'b', .6); land(t, F(783.00), F(787.68), '−5', 140, 960, 220); land(t, F(785.58), F(787.68), '−7', 520, 960, 220, { col: RED }); serif(t, F(783.19), F(787.68), 'Clippers 43, Denver 48... then 50', 150, 1030, 40); }
-    if (t >= F(804.73) && t < F(812.33) && !(t >= INS(812.36) && t < INS(812.36) + 1.2)) {   // stands down for the page beat, back over his clip
- shade(t, F(804.73), F(812.33), 'b', .65); land(t, F(804.73), F(812.33), '55', 140, 900, 280); serif(t, F(805.23), F(812.33), 'playoff games, five makes or fewer', 150, 980, 40);
-      [[808.93, '9', 'LeBron'], [810.13, '8', 'Curry'], [811.23, '4', 'Durant']].forEach(([v, n, l], i) => { land(t, F(v), F(812.33), n, 900 + i * 300, 900, 160); serif(t, F(v) + .1, F(812.33), l, 905 + i * 300, 980, 40); }); }
     shade(t, F(839.83), F(841.93), 'r', .55); land(t, F(839.83), F(841.93), '11-13', 1800, 620, 220, { align: 'right' }); serif(t, F(840.53), F(841.93), 'at the line, Game 7', 1790, 710, 48, { align: 'right' });
     shade(t, F(864.23), F(868.63), 'l', .55); land(t, F(864.23), F(868.63), '17.9%', 120, 600, 220); serif(t, F(865.43), F(868.63), 'from three, with 17 turnovers in four games', 130, 690, 46);
   }
@@ -334,6 +343,13 @@
         if (vnote) serif(t, F(vnat), F(vb), vnote, cx, H - 40, 40, { align: 'center' }); }
     }
   }
+  const TR = [
+    [96.300, 'whipR', ['2025', '50 vs Detroit']], [107.500, 'whipL', ['2018', '60 vs Orlando']],
+    [241.633, 'whipR', ['2019-20', 'Houston']], [246.733, 'whipL', ['2018', 'West finals, Game 7']],
+    [535.900, 'dip', ['DECEMBER 2020', 'Houston']],
+    [726.900, 'whipR', null], [737.833, 'tag', null], [743.567, 'whipL', ['2018-19', 'Houston']], [745.467, 'whipR', ['2025', 'Game 7, Denver']], [753.867, 'dip', ['2023', 'East semis, Boston']],
+    [1065.500, 'whipR', ['2025', 'Game 7, Denver']], [1068.700, 'whipL', ['2026', 'Game 7 vs Toronto']], [1086.300, 'whipR', ['2026', 'vs Detroit, Game 5']], [1091.500, 'tag', ['GAME 7', 'in Detroit']], [1097.600, 'whipL', ['2026', 'swept by the Knicks']],
+  ];
   const FX = [
     ['shake', F(62.62), F(62.62) + .35, 26],                // "Foul." the whistle lands like a hit
     ['punch', F(159.30), F(160.65), 1.2, .86, .52],          // "like he'd hit a game winner": in on the celebration
@@ -370,6 +386,19 @@
       if (kind === 'punch') { const p = eo(cl((t - a) / .14)), s = 1 + (z - 1) * p, X = cx * W, Y = cy * H; g.translate(X, Y); g.scale(s, s); g.translate(-X, -Y); if (p < 1) g.filter = `blur(${((1 - p) * 4).toFixed(1)}px)`; }
       else { const f = Math.floor(t * 30), d = (1 - (t - a) / (b - a)) * z; g.translate(W / 2 + (K.hash(f) - .5) * d, H / 2 + (K.hash(f + 9) - .5) * d); g.scale(1.04, 1.04); g.translate(-W / 2, -H / 2); }
       g.drawImage(SNAP, 0, 0); g.restore(); }
+    // transitions (sb, 2026-12-31: "we just switch shit ... dont want it feel like we just spamming highlights"): a whip pan on a jump between games or eras,
+    // a dip to black on the chapter turn, and a small tag on the new shot saying where we landed. [film time of the cut, kind, tag]
+    for (const [T, kind, tag] of TR) {
+      const d = (t - T) / .14;
+      if (kind !== 'tag' && d > -1 && d < 1) { sg.setTransform(1, 0, 0, 1, 0, 0); sg.drawImage(g.canvas, 0, 0); g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
+        if (kind === 'dip') { g.fillStyle = `rgba(0,0,0,${(1 - Math.abs(d)).toFixed(3)})`; g.fillRect(0, 0, W, H); }
+        else { const dir = kind === 'whipL' ? -1 : 1, e = d < 0 ? -eo(1 + d) * 0 + -(1 - (1 - (1 + d)) ** 2) * 0 : 0, off = d < 0 ? -dir * W * .45 * (1 + d) ** 2 : dir * W * .45 * (1 - d) ** 2, sm = W * .03 * (1 - Math.abs(d) * .6);
+          g.fillStyle = '#000'; g.fillRect(0, 0, W, H); for (let i = -3; i <= 3; i++) for (const k of [-1, 0, 1]) { g.globalAlpha = .24; g.drawImage(SNAP, off + i * sm + k * W, 0); } }
+        g.restore(); }
+      if (tag && t >= T && t < T + 1.9) { const p = eo(cl((t - T - .12) / .3)), q = t > T + 1.6 ? (T + 1.9 - t) / .3 : 1; if (p > 0) { g.save(); g.globalAlpha = p * q;
+        g.fillStyle = RED; g.fillRect(60, 64, 6, 52); g.font = `40px ${K.ANTON}`; g.letterSpacing = '3px'; g.fillStyle = BONE; g.shadowColor = 'rgba(0,0,0,.85)'; g.shadowBlur = 16; g.textAlign = 'left'; g.fillText(tag[0], 82 - (1 - p) * 20, 102);
+        if (tag[1]) { g.font = `italic 500 30px ${K.SERIF}`; g.letterSpacing = '0px'; g.fillText(tag[1], 84 - (1 - p) * 20, 146); } g.restore(); } }
+    }
     caseCard(t);
     type(t);
     for (const [a, b, n, at, unit] of STEPS) scaleRow(t, a, b, n, at, unit);

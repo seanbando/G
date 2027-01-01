@@ -153,8 +153,7 @@ SH=[ # ---------------- cold open
  (435.52,'f07',312.15,{'r':.4}),                               # 22, 9, 9, an overtime loss
  (440.17,'f07b',21.0,{'r':.45,'z':1.1}),               # only after the series: a grade two strain (Game 7, hands on his hips after his late three; the tunnel already played at 9:33)
  (445.32,'p12b',162.0,{}),                               # a year later, traded again
- (447.82,'black',0,{'img':'morey'}),                     # OBJECTION. one of the men who bought him was Daryl Morey
- (454.07,'black',0,{'img':'f8hm'}),                      # Morey traded for Harden in 2012
+ (447.82,'black',0,{'img':'f8hm'}),                      # OBJECTION. one of the men who bought him was Daryl Morey, who traded for Harden in 2012 (Harden and Morey together: the Morey headshot already played at 0:40 and 3:01)
  (456.32,'black',0,{'img':'f9t','flash':1}),             # months after Sixth Man of the Year
  (458.22,'black',0,{'img':'f9l','flash':1}),             # and Olympic gold
  (459.92,'co1',110.0,{}),                                # eight years building a team around his step-backs
@@ -189,7 +188,7 @@ SH=[ # ---------------- cold open
  (602.26,'h01a',170.75,{'freeze':1,'z':1.3,'x':.4,'y':.15}),  # Boston 2023: held on him while the fourth-quarter board builds, games 5, 6 and 7
  (606.26,'h01c',534.45,{'r':.55,'z':1.2,'x':0,'y':.3}),                       # 32 minutes without a point: Harden on the bench, Game 7, 2:36 left (was Jaylen Brown)
  (610.74,'h01a',176.0,{'rev':1,'r':3.0,'z':1.2,'x':.5,'y':.15}),   # note 46: OBJECTION. Start four games earlier: the Game 5 tape rewinds at speed
- (613.40,'c17',402.7,{}),                                # In game 1, Embiid out, Harden dropped 45 in Boston
+ (613.40,'c17',405.95,{'r':.95}),                        # In game 1, Embiid out, Harden dropped 45 in Boston: Harden close up, Game 1 2023, the big 45 lands on the word
  (618.46,'c18',0.0,{}),                                  # Game 4, back in Philly
  (622.94,'h01c',300.0,{}),                               # Game 7: 9 on 3 of 11
  (626.81,'h01c',420.0,{}),                               # a 24-point loss
@@ -210,7 +209,7 @@ SH=[ # ---------------- cold open
  (686.80,'black',0,{'img':'t1'}),                        # the first player to lose a Game 7 with four teams (StatMuse)
  (691.80,'black',0,{'img':'h8'}),                        # the defense calls a reporter: Haberstroh
  (697.80,'h10',1062.0,{'z':1.5,'x':1.0,'y':.35,'r':.6}),     # every player since 1983-84 with five Game 7s: Harden, close up, Denver Game 7 2025 (TNT's stat panel cropped off the left)
- (705.60,'h12b',18.2,{'r':.55}),                        # 1st in steals, 4th in assists, Duncan in blocks: Harden, close up, Game 7 2026 (3 steals that night)
+ (705.60,'h01c',18.6,{'z':1.25,'x':.35,'y':.45,'r':.8}),  # 1st in steals, 4th in assists, Duncan in blocks: 'bad pass, stolen by Harden', Game 7 2023 in Boston
  (714.20,'h12b',126.8,{'r':.6}),                        # scoring down about 8 percent: HARDEN 1 from behind, Game 7 2026
  (721.90,'r01',177.134,{'freeze':1,'snap':1,'z':1.45,'x':0,'y':1,'pop':[(560,60,1240,1080)]}), # back to charge one: the Hezonja contact, frozen again
  (727.40,'h07',600.0,{}),                                # .433 a game, .29 in Game 7s
@@ -220,7 +219,9 @@ SH=[ # ---------------- cold open
  (778.27,'h10',2186.0,{'freeze':1}),                     # Harden never got back to box him out
  (783.00,'h10',2245.0,{}),                               # a one-possession game turned into a bigger one
  (792.12,'c21',0.0,{}),                                  # a defense nobody expected: Arenas
- (803.63,'c21',20.0,{}),                                 # 55 games, against 9, 8 and 4
+ (803.63,'h04',95.5,{}),                                 # By his count, 55 career playoff games: Game 5, 2015 West finals (2-of-11, 13 turnovers)
+ (806.43,'h01c',15.0,{'z':1.35,'x':.3,'y':.45}),         # with five or fewer made field goals: Game 7, 2023 in Boston, the 27-footer off the mark (3-of-11)
+ (808.43,'h10',1394.6,{'r':.85}),                        # against 9 for LeBron, 8 for Curry, 4 for Durant: Game 7, 2025 in Denver, Harden on the bench (2-of-8)
  (812.63,'c25',3050.0,{}),                               # Harden has testified on this himself
  (824.43,'co1',30.0,{}),                                 # hunting the call that worked in January
  (829.33,'h07',604.0,{}),                                # and trusting it to show up in May
