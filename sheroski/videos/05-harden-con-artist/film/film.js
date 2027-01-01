@@ -205,7 +205,7 @@
     // 12:46: the 45 lands on the word, over Harden in Game 1 (it pays off in CLIP 17: "Harden's got forty-five!")
     if (t >= F(616.11) && t < F(617.95)) { shade(t, F(616.11), F(617.95), 'l', .55); land(t, F(616.11), F(617.95), '45', 110, 620, 380, { col: RED, from: 1.8 }); serif(t, F(616.45), F(617.95), 'points in Game 1, in Boston', 118, 720, 50); }
     // 16:53: Arenas's number as a board over three of the games it counts (the podcast comes back for his own words)
-    { const a = F(803.63), b = F(812.37); if (t >= a && t < b) { const q = t > b - .25 ? (b - t) / .25 : 1, inn = eo(cl((t - a) / .35));
+    { const a = F(803.63), b = F(812.33); if (t >= a && t < b) { const q = t > b - .25 ? (b - t) / .25 : 1, inn = eo(cl((t - a) / .35));
       const G = [['Game 5 \u00B7 2015 West finals', '2-of-11, 13 turnovers', 803.63], ['Game 7 \u00B7 2023, Boston', '3-of-11', 806.43], ['Game 7 \u00B7 2025, Denver', '2-of-8', 808.43]];
       g.save(); g.globalAlpha = q; const gr = g.createLinearGradient(W * .42, 0, W, 0); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(.35, 'rgba(0,0,0,.72)'); gr.addColorStop(1, 'rgba(0,0,0,.82)'); g.fillStyle = gr; g.globalAlpha = q * inn; g.fillRect(0, 0, W, H); g.globalAlpha = q;
       const X0 = 1020, XL = 1800, rows = [['HARDEN', 55, 805.23, RED], ['LEBRON', 9, 808.93, BONE], ['CURRY', 8, 810.23, BONE], ['DURANT', 4, 811.13, BONE]];
@@ -216,8 +216,8 @@
       const c = G.filter(r => t >= F(r[2])).pop(); if (c) { g.globalAlpha = q; g.font = `italic 500 44px ${K.SERIF}`; g.fillStyle = BONE; g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 14; g.fillText(c[0], 110, 120); g.font = `600 36px ${K.SERIF}`; g.fillText('Harden: ' + c[1], 110, 170); }
       g.restore(); } }
     // creative pass, batch 2: TRADED. slams in on the word; a year later it slams in again and AGAIN. lands under it (the repeat is the joke)
-    if (t >= F(414.14) && t < F(415.40)) { shade(t, F(414.14), F(415.40), 't', .6); land(t, F(414.14), F(415.40), 'TRADED.', 940, 250, 190, { align: 'right', from: 1.9, rot: -.03, ls: 4 }); }
-    if (t >= F(446.46) && t < F(447.80)) { shade(t, F(446.46), F(447.80), 't', .6); land(t, F(446.46), F(447.80), 'TRADED.', 940, 250, 190, { align: 'right', from: 1.9, rot: -.03, ls: 4 }); land(t, F(446.78), F(447.80), 'AGAIN.', 990, 250, 190, { align: 'left', from: 1.9, rot: .03, ls: 4, col: ROCK }); }
+    if (t >= F(414.14) && t < F(415.40)) { shade(t, F(414.14), F(415.40), 'b', .6); land(t, F(414.14), F(415.40), 'TRADED.', 940, 960, 190, { align: 'right', from: 1.9, rot: -.03, ls: 4 }); }
+    if (t >= F(446.46) && t < F(447.80)) { shade(t, F(446.46), F(447.80), 'b', .6); land(t, F(446.46), F(447.80), 'TRADED.', 940, 960, 190, { align: 'right', from: 1.9, rot: -.03, ls: 4 }); land(t, F(446.78), F(447.80), 'AGAIN.', 990, 960, 190, { align: 'left', from: 1.9, rot: .03, ls: 4, col: ROCK }); }
     if (t >= F(783.00) && t < F(787.68)) { shade(t, F(783.00), F(787.68), 'b', .6); land(t, F(783.00), F(787.68), '−5', 140, 960, 220); land(t, F(785.58), F(787.68), '−7', 520, 960, 220, { col: RED }); serif(t, F(783.19), F(787.68), 'Clippers 43, Denver 48... then 50', 150, 1030, 40); }
     shade(t, F(839.83), F(841.93), 'r', .55); land(t, F(839.83), F(841.93), '11-13', 1800, 620, 220, { align: 'right' }); serif(t, F(840.53), F(841.93), 'at the line, Game 7', 1790, 710, 48, { align: 'right' });
     shade(t, F(864.23), F(868.63), 'l', .55); land(t, F(864.23), F(868.63), '17.9%', 120, 600, 220); serif(t, F(865.43), F(868.63), 'from three, with 17 turnovers in four games', 130, 690, 46);
@@ -348,7 +348,7 @@
     [237.033, 'whipR', ['2019-20', 'Houston']], [242.133, 'whipL', ['2018', 'West finals, Game 7']],
     [531.300, 'dip', ['DECEMBER 2020', 'Houston']],
     [722.300, 'whipR', null], [733.233, 'tag', null], [738.967, 'whipL', ['2018-19', 'Houston']], [740.867, 'whipR', ['2025', 'Game 7, Denver']], [749.267, 'dip', ['2023', 'East semis, Boston']],
-    [1060.900, 'whipR', ['2025', 'Game 7, Denver']], [1064.100, 'whipL', ['2026', 'Game 7 vs Toronto']], [1081.700, 'whipR', ['2026', 'vs Detroit, Game 5']], [1086.900, 'tag', ['GAME 7', 'in Detroit']], [1093.000, 'whipL', ['2026', 'swept by the Knicks']],
+    [1060.700, 'whipR', ['2025', 'Game 7, Denver']], [1063.900, 'whipL', ['2026', 'Game 7 vs Toronto']], [1081.500, 'whipR', ['2026', 'vs Detroit, Game 5']], [1086.700, 'tag', ['GAME 7', 'in Detroit']], [1092.800, 'whipL', ['2026', 'swept by the Knicks']],
   ];
   const FX = [
     ['shake', F(62.62), F(62.62) + .35, 26],                // "Foul." the whistle lands like a hit

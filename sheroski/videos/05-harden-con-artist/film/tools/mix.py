@@ -83,7 +83,7 @@ for f,at,v,d in [(X+'hit',plan.ins_start(35.37),-9,0),(X+'shutter',plan.film(55.
                  (X+'buzzer',plan.film(160.04),-15,1.2),      # "like he'd hit a game winner": the game-winner horn, on a free throw
                  (X+'whoosh',plan.film(176.00),-18,0),        # the case flips
                  (X+'REVSWISH',plan.film(252.47),-14,0),      # Run it back: the tape rewinds
-                 *[(X+'whoosh',T-.12,-21,0) for T in (91.700,102.900,237.033,242.133,722.300,738.967,740.867,1060.900,1064.100,1081.700,1093.000)],   # a low whoosh under each whip pan
+                 *[(X+'whoosh',T-.12,-21,0) for T in (91.700,102.900,237.033,242.133,722.300,738.967,740.867,1060.700,1063.900,1081.500,1092.800)],   # a low whoosh under each whip pan
                  (X+'hit',plan.film(616.11),-14,0),(X+'hit',plan.film(805.23),-15,0),   # the 45 lands; the 55 lands on Arenas's board
                  (X+'REVSWISH',plan.film(611.00),-12,0),(X+'REVSWISH',plan.film(612.10),-14,0),   # note 46: Start four games earlier, the tape rewinds
                  (X+'hit',plan.film(553.22),-14,0),           # "...who got conned."
@@ -96,15 +96,15 @@ for f,at,v,d in [(X+'hit',plan.ins_start(35.37),-9,0),(X+'shutter',plan.film(55.
                  (X+'riser',plan.ins_start(367.2)-1.8,-18,0), # into the Jordan clip
                  (X+'hit',plan.film(414.14),-13,0),           # TRADED.
                  (X+'hit',plan.film(446.46),-14,0),(X+'hit',plan.film(446.78),-12,0),   # TRADED. AGAIN.
-                 (X+'scratch',plan.film(510.40)-.05,-12,0),   # "Then the man who built his career became the villain"
+                 (X+'hit',plan.film(510.40)-.05,-17,0),   # "Then the man who built his career became the villain"
                  (X+'riser',plan.film(593.11)-1.8,-19,0),     # "the tape gets tested in May." -> Charge 4
                  (X+'aww',plan.film(601.20),-14,0),           # "zero points."
                  (X+'hit',plan.film(663.71),-14,0),           # "based God curse."
                  (X+'ooh',plan.film(711.30),-14,0),           # "ahead of Jokic, Bird, and LeBron"
                  (X+'riser',plan.film(753.55)-1.8,-19,0),     # "watch one possession." -> Denver
-                 (X+'scratch',plan.film(812.67)-.05,-12,0),   # "So the defense's own witness handed the prosecution an exhibit."
+                 (X+'hit',plan.film(812.67)-.05,-12,0),   # "So the defense's own witness handed the prosecution an exhibit."
                  (X+'hit',plan.film(833.95),-12,0),           # "2026 punched a hole in the theory"
-                 (X+'scratch',plan.film(862.03)-.05,-12,0),   # "Then the Knicks swept them."
+                 (X+'hit',plan.film(862.03)-.05,-12,0),   # "Then the Knicks swept them."
                  (X+'trombone',plan.film(863.40),-21,0),      #   ...and the sad trombone under the numbers
                  (X+'hit',plan.film(908.85),-15,0)]:          # "The other one is LeBron James."    # charge cards and verdict strips (sb, 2026-12-31)        # the Hezonja snap, back again
     x=(rd(X+'whoosh.mp3')[::-1].copy() if f.endswith('REVSWISH') else rd(f+'.mp3'))*10**(v/20)
