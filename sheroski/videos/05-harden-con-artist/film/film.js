@@ -59,7 +59,7 @@
   function type(t) {
     // the four objections (sb: "keep the objections since viewers dont know when they're coming"): never the same look twice
     typed(t, F(447.85), F(449.20), 'Objection.', W / 2, 980, 72);
-    shade(t, F(658.11), F(659.19), 'r', .5); pull(t, F(658.11), F(659.49), [{ at: F(658.11), parts: [['unacceptable.”', 1, 1.25]] }], { x: 1790, y: 600, size: 96, align: 'r', who: 'Harden, after 13 turnovers · 2015', whoAt: F(658.29) });   // Harden's own word, 2015, in the quote face
+    shade(t, F(658.11), F(659.19), 'r', .5); pull(t, F(658.11), F(659.16), [{ at: F(658.11), parts: [['unacceptable.”', 1, 1.25]] }], { x: 1660, y: 600, size: 96, align: 'r', who: 'Harden, after 13 turnovers · 2015', whoAt: F(658.29) });   // Harden's own word, 2015, in the quote face
     land(t, F(313.88), F(314.70), 'OBJECTION!', W / 2, 170, 110, { align: 'center', sx: 1.5, ls: 4 });                  // stretched wide across the top
     serif(t, F(630.05), F(630.89), 'Objection!', 160, 560, 170, { w: 700 });                                              // the big italic one                                        // typed out like a court stenographer
     if (t >= F(610.71) && t < F(611.89)) { const k = cl((t - F(610.71)) / .12); g.save(); g.translate((1 - k) * 14 * Math.sin(t * 90), 0); shade(t, F(610.71), F(611.89), 'c', .45); land(t, F(610.71), F(611.89), 'OBJECTION!', W / 2, 620, 250, { align: 'center', from: 2 }); g.restore(); }   // slammed in with the gavel, one shake
@@ -143,7 +143,7 @@
       B.forEach(([v, n, l], i) => { land(t, F(v), F(440.17), n, 160 + i * 360, 260, 170); land(t, F(v) + .05, F(440.17), l, 170 + i * 360, 320, 40, { ls: 10, from: 1, a: .8 }); });
     }
     if (t >= F(491.29) && t < Q15) { shade(t, F(491.29), Q15, 'r', .55); land(t, F(491.29), Q15, '$47M', 1800, 560, 260, { align: 'right' }); strike(t, F(493.60), 1800 - 560, 1800, 470); land(t, F(493.83), Q15, '−$15M', 1800, 760, 150, { align: 'right', col: RED }); serif(t, F(494.32), Q15, 'so Philly could sign two more', 1790, 840, 44, { align: 'right' }); }
-    if (t >= Q15 && t < Q15 + 4.5) { shade(t, Q15, Q15 + 4.5, 'l', .78); pull(t, Q15 + .25, Q15 + 4.5, [{ at: Q15 + .25, parts: [['Sign who we needed to sign', 0]] }, { at: Q15 + 1.15, parts: [['and give me ', 0], ['whatever', 1]] }, { at: Q15 + 2.05, parts: [['is left over.”', 1]] }], { x: 110, y: 600, size: 60, align: 'l', who: 'James Harden', whoAt: Q15 + 2.6 }); }
+    if (t >= Q15 && t < Q15 + 4.5) { shade(t, Q15, Q15 + 4.5, 'l', .78); pull(t, Q15 + .25, Q15 + 4.5, [{ at: Q15 + .25, parts: [['Sign who we needed to sign', 0]] }, { at: Q15 + 1.15, parts: [['and give me ', 0], ['whatever', 1]] }, { at: Q15 + 2.05, parts: [['is left over.”', 1]] }], { x: 200, y: 600, size: 60, align: 'l', who: 'James Harden', whoAt: Q15 + 2.6 }); }
     serif(t, F(547.91), F(549.22), 'never proven.', 1780, 1000, 70, { align: 'right' });
     // ---- Charge 4
     // Stephen A. (CLIP 19) and Nightcap (CLIP 22): offsets are seconds into each clip, read off the clip's own audio
