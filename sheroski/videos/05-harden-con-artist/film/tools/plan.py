@@ -28,15 +28,12 @@ S={ # sources by shot-list ID
  'c16':H+'CLIP16 harden morey is a liar.mp4','c16e':H+'_editpack/Video/CLIP-16.mp4','c26':H+'_editpack/Video/CLIP-26.mp4'}
 VO_END=975.72          # this pass: cold open and all four charges (the closing argument starts at VO 14:41.7)
 # (VO second the clip follows, id, source, in-second, seconds, picture options, sound) · every one sits after a finished sentence
-INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{},{}),                         # "Are you calling me a flopper?" before the first word
+INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{'z':1.8,'x':.45,'y':0},{}),   # framed in on Harden: USA Today's burned-in caption and logo stay out of shot                         # "Are you calling me a flopper?" before the first word
  # the rapid-fire open (sb, 2026-12-31): after "flopper?", real voices and real plays, about a second each, a flash on every cut, before the narrator's first word
- (0.001,'HOOK r01','r01',190.90,1.50,{'z':1.0,'flash':1},{'crowd':1}),   # the four-point play: release, the ball in, the building
  (0.002,'HOOK c2','c2',13.80,1.56,{'z':1.0,'flash':1},{}),            # Bickerstaff: "he would foul bait me"
  (0.003,'HOOK c4','c4',644.64,1.62,{'z':1.0,'flash':1},{}),           # Arenas: "he's a master baiter"
- (0.004,'HOOK d03','d03',10.00,1.30,{'flash':1},{'crowd':1}),         # the double step-back over Utah, live
  (0.005,'HOOK c6','c6',14.78,0.86,{'frame':1,'flash':1},{}),           # Harden: "just call the foul"
  (0.006,'HOOK c19','c19',197.58,1.90,{'z':1.0,'flash':1},{}),         # Stephen A.: "he should actually shave his beard"
- (0.007,'HOOK c16','c16',0.00,1.80,{'z':1.0,'flash':1},{}),           # Harden: "Daryl Morey is a liar"
  (35.37,'TITLE','co1',42.0, 3.60,{'z':1.0},{'crowd':1}),              # gavel, logo, title (sound: the building)
  (60.47,'HOLD', None, 0,    1.60,{},{'mute':1}),                      # 3 s of silence after "Make your call" (the freeze shot runs through it)
  (104.20,'CLIP 2','c2',13.40,12.15,{'z':1.0},{}),                     # Bickerstaff: "he would foul bait me ... even just playing one on one versus me"
