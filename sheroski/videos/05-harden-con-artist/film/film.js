@@ -348,7 +348,7 @@
     [237.033, 'whipR', ['2019-20', 'Houston']], [242.133, 'whipL', ['2018', 'West finals, Game 7']],
     [531.300, 'dip', ['DECEMBER 2020', 'Houston']],
     [722.300, 'whipR', null], [733.233, 'tag', null], [738.967, 'whipL', ['2018-19', 'Houston']], [740.867, 'whipR', ['2025', 'Game 7, Denver']], [749.267, 'dip', ['2023', 'East semis, Boston']],
-    [1060.700, 'whipR', ['2025', 'Game 7, Denver']], [1063.900, 'whipL', ['2026', 'Game 7 vs Toronto']], [1081.500, 'whipR', ['2026', 'vs Detroit, Game 5']], [1086.700, 'tag', ['GAME 7', 'in Detroit']], [1092.800, 'whipL', ['2026', 'swept by the Knicks']],
+    [1060.800, 'whipR', ['2025', 'Game 7, Denver']], [1064.000, 'whipL', ['2026', 'Game 7 vs Toronto']], [1081.600, 'whipR', ['2026', 'vs Detroit, Game 5']], [1086.800, 'tag', ['GAME 7', 'in Detroit']], [1092.900, 'whipL', ['2026', 'swept by the Knicks']],
   ];
   const FX = [
     ['shake', F(62.62), F(62.62) + .35, 26],                // "Foul." the whistle lands like a hit

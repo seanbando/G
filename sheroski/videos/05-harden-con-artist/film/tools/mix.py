@@ -83,7 +83,7 @@ for f,at,v,d in [(X+'hit',plan.ins_start(35.37),-9,0),(X+'shutter',plan.film(55.
                  (X+'buzzer',plan.film(160.04),-15,1.2),      # "like he'd hit a game winner": the game-winner horn, on a free throw
                  (X+'whoosh',plan.film(176.00),-18,0),        # the case flips
                  (X+'REVSWISH',plan.film(252.47),-14,0),      # Run it back: the tape rewinds
-                 *[(X+'whoosh',T-.12,-21,0) for T in (91.700,102.900,237.033,242.133,722.300,738.967,740.867,1060.700,1063.900,1081.500,1092.800)],   # a low whoosh under each whip pan
+                 *[(X+'whoosh',T-.12,-21,0) for T in (91.700,102.900,237.033,242.133,722.300,738.967,740.867,1060.800,1064.000,1081.600,1092.900)],   # a low whoosh under each whip pan
                  (X+'hit',plan.film(616.11),-14,0),(X+'hit',plan.film(805.23),-15,0),   # the 45 lands; the 55 lands on Arenas's board
                  (X+'REVSWISH',plan.film(611.00),-12,0),(X+'REVSWISH',plan.film(612.10),-14,0),   # note 46: Start four games earlier, the tape rewinds
                  (X+'hit',plan.film(553.22),-14,0),           # "...who got conned."

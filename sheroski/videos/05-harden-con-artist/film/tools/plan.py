@@ -73,10 +73,10 @@ INS=[(0.00,   'CLIP 1','c1', 0.05, 2.55,{'z':1.8,'x':.45,'y':0},{}),   # framed 
  (323.30,'BREATH 2',None,0,0.20,{},{'quiet':1}),          # and after '2022,'
  (389.34,'BREATH 3',None,0,0.60,{},{'quiet':1}),          # sb: the CTA came in rushed: a beat before 'If you're still on this jury'
  (393.70,'BREATH 4',None,0,0.50,{},{'quiet':1}),          # and SUBSCRIBE holds a little longer before Charge 3
- (753.14,'BREATH 5',None,0,0.60,{},{'quiet':1}),          # sb: 'Denver' came in rushed right after 'one possession.'
+ (753.02,'BREATH 5',None,0,0.50,{},{'quiet':1}),          # sb: 'Denver' came in rushed right after 'one possession.'
  (VO_END,'END',None,0,15.0,{},{'quiet':1})]   # 15 s end card for YouTube's end-screen elements, the closing music under it
 INS.sort(key=lambda i:i[0])   # the mix walks the inserts in VO order
-SKIP=[(502.12,510.37),(559.56,576.74),(753.60,753.80),(787.68,792.12)]   # + Arenas's $150M setup (CLIP 26 cut), the ballroom story and its callback (no real footage of it)   # also: "Harden's old teammate Patrick Beverley said it on his podcast" (CLIP 20 has no video)  # VO left out: "A few games into that season, his own coach stepped up to a microphone." (CLIP 5 missing; CLIP 6's question covers it)
+SKIP=[(502.12,510.37),(559.56,576.74),(787.68,792.12)]   # + Arenas's $150M setup (CLIP 26 cut), the ballroom story and its callback (no real footage of it)   # also: "Harden's old teammate Patrick Beverley said it on his podcast" (CLIP 20 has no video)  # VO left out: "A few games into that season, his own coach stepped up to a microphone." (CLIP 5 missing; CLIP 6's question covers it)
 def _sk(t): return sum(b-a for a,b in SKIP if b<=t)+sum(t-a for a,b in SKIP if a<t<b)
 def ins_start(a): return a+sum(i[4] for i in INS if i[0]<a)-_sk(a)          # film second an insert at VO a starts
 def film(t): return t+sum(i[4] for i in INS if i[0]<=t)-_sk(t)               # film second of VO second t (after any insert at t)
