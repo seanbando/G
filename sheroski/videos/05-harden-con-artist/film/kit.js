@@ -117,27 +117,47 @@ window.KIT = (function () {
   // a designed pull quote (sb 2026-12-31: "make the quote texts look way better"): a big hanging quote mark in his red, the soft italic body with the
   // key words set upright and heavier, each phrase wiped on left to right with its own voice time, and a small credit line under a red rule.
   // L = [{at, parts: [[text, key, scale]]}], o = {x, y, size, align: 'l'|'c'|'r', who, whoAt, gap}
+  const QSTYLE = 'A';   // quote look: A both marks red, open text · B dark glass card · C paper exhibit card · D giant mark behind, red rule
   function pull(t, a, b, L, o) {
-    if (t < a - .12 || t >= b) return; const size = o.size, al = o.align || 'l';
+    if (t < a - .12 || t >= b) return; const size = o.size, al = o.align || 'l', st = o.qstyle || QSTYLE;
     const fontOf = (k, sc) => k ? `700 ${size * (sc || 1.06)}px ${SERIF}` : `italic 400 ${size * (sc || 1)}px ${SERIF}`;
-    g.save(); g.textBaseline = 'alphabetic'; let y = o.y, first = null, last = null;
-    L.forEach((ln, i) => {
-      const hs = ln.parts.map(([s, k, sc]) => (sc || 1) * (k ? 1.06 : 1)), lh = Math.max(...hs) * size;
-      if (i) y += lh * (o.gap || 1.12);
-      const ws = ln.parts.map(([s, k, sc]) => { g.font = fontOf(k, sc); return g.measureText(s).width; }), lw = ws.reduce((m, v) => m + v, 0);
-      const x0 = al === 'c' ? o.x - lw / 2 : al === 'r' ? o.x - lw : o.x; if (!first) first = { x0, y, lh }; last = { x0, y, lw, lh };
-      const p = eo(cl((t - ln.at) / .34)); if (p <= 0) return;
-      g.save(); g.beginPath(); g.rect(x0 - 40, y - lh * 1.2, (lw + 80) * p, lh * 1.6); g.clip(); g.translate(0, (1 - p) * 10);
-      let cx = x0; ln.parts.forEach(([s, k, sc], j) => { g.font = fontOf(k, sc); g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 26; g.fillStyle = k ? BONE : '#E6DFD1'; g.fillText(s, cx, y); cx += ws[j]; });
+    g.save(); g.textBaseline = 'alphabetic';
+    // layout first: every line's width and place, the closing mark split off so it can take the mark colour
+    let y = o.y; const lay = L.map((ln, i) => {
+      const parts = ln.parts.map(p => p.slice()); let close = false; const lp = parts[parts.length - 1];
+      if (i === L.length - 1 && /”$/.test(lp[0])) { lp[0] = lp[0].replace(/”$/, ''); close = true; }
+      const hs = parts.map(([s, k, sc]) => (sc || 1) * (k ? 1.06 : 1)), lh = Math.max(...hs) * size; if (i) y += lh * (o.gap || 1.12);
+      const ws = parts.map(([s, k, sc]) => { g.font = fontOf(k, sc); return g.measureText(s).width; }); let lw = ws.reduce((m, v) => m + v, 0);
+      let cw = 0; if (close) { g.font = fontOf(lp[1], lp[2]); cw = g.measureText('”').width; }
+      const x0 = al === 'c' ? o.x - (lw + cw) / 2 : al === 'r' ? o.x - lw - cw : o.x; return { ln, parts, ws, lw, cw, close, lh, x0, y };
+    });
+    const first = lay[0], last = lay[lay.length - 1], L0 = Math.min(...lay.map(r => r.x0)), R0 = Math.max(...lay.map(r => r.x0 + r.lw + r.cw));
+    const T0 = first.y - first.lh * 1.0, B0 = last.y + (o.who ? size * 1.25 : size * .35), pin = eo(cl((t - L[0].at + .12) / .3));
+    const dark = st === 'C' ? '#17140f' : null, ink = k => dark ? (k ? '#0d0c0a' : '#2b2620') : (k ? BONE : '#E6DFD1');
+    // the backing
+    if (st === 'B') { const px = size * .9, x = L0 - px - (al === 'l' ? size * .5 : 0), w = R0 - L0 + px * 2 + (al === 'l' ? size * .5 : 0), yy = T0 - px * .8, h = B0 - T0 + px * 1.6;
+      g.save(); g.globalAlpha = pin; g.fillStyle = 'rgba(10,10,12,.72)'; g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 40; g.fillRect(x, yy + (1 - pin) * 20, w, h); g.shadowColor = 'transparent';
+      g.fillStyle = ROCK; g.fillRect(x, yy + (1 - pin) * 20, 10, h); g.fillStyle = 'rgba(255,255,255,.08)'; g.fillRect(x + 10, yy + (1 - pin) * 20, w - 10, 2); g.restore(); }
+    if (st === 'C') { const px = size * .8, x = L0 - px - (al === 'l' ? size * .4 : 0), w = R0 - L0 + px * 2 + (al === 'l' ? size * .4 : 0), yy = T0 - px * 1.1, h = B0 - T0 + px * 1.9;
+      g.save(); g.globalAlpha = pin; g.translate(x + w / 2, yy + h / 2 + (1 - pin) * 30); g.rotate(-.012); g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 50; g.shadowOffsetY = 18; g.fillStyle = '#efe8da'; g.fillRect(-w / 2, -h / 2, w, h); g.shadowColor = 'transparent';
+      g.strokeStyle = 'rgba(0,0,0,.18)'; g.lineWidth = 2; g.strokeRect(-w / 2 + 14, -h / 2 + 14, w - 28, h - 28);
+      g.font = `700 ${Math.round(size * .26)}px ${SERIF}`; g.letterSpacing = '6px'; g.fillStyle = ROCK; g.textAlign = 'right'; g.fillText('EXHIBIT', w / 2 - 34, -h / 2 + 46); g.restore(); }
+    if (st === 'D') { const p = pin, ms = size * 7.5; g.save(); g.globalAlpha = .22 * p; g.font = `700 ${ms}px ${SERIF}`; g.fillStyle = ROCK; g.textAlign = 'left';
+      g.fillText('“', L0 - size * 1.2, first.y + ms * .52); g.restore(); g.save(); g.globalAlpha = p; g.fillStyle = ROCK; g.fillRect(L0 - size * .55, T0 + size * .2, 8, (B0 - T0) * p - size * .3); g.restore(); }
+    lay.forEach(r => {
+      const p = eo(cl((t - r.ln.at) / .34)); if (p <= 0) return;
+      g.save(); g.beginPath(); g.rect(r.x0 - 40, r.y - r.lh * 1.2, (r.lw + r.cw + 80) * p, r.lh * 1.6); g.clip(); g.translate(0, (1 - p) * 10);
+      let cx = r.x0; r.parts.forEach(([s, k, sc], j) => { g.font = fontOf(k, sc); g.shadowColor = dark || st === 'B' ? 'transparent' : 'rgba(0,0,0,.8)'; g.shadowBlur = 26; g.fillStyle = ink(k); g.fillText(s, cx, r.y); cx += r.ws[j]; });
+      if (r.close) { const lp = r.parts[r.parts.length - 1]; g.font = fontOf(lp[1], lp[2]); g.fillStyle = ROCK; g.fillText('”', cx, r.y); }
       g.restore();
     });
-    if (o.mark !== false) { const p = eo(cl((t - L[0].at + .12) / .22)), ms = size * 3.1; g.save(); g.globalAlpha = .95 * p; g.font = `700 ${ms}px ${SERIF}`; g.fillStyle = ROCK; g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 18;
+    if (o.mark !== false && st !== 'D') { const p = eo(cl((t - L[0].at + .12) / .22)), ms = size * 3.1; g.save(); g.globalAlpha = .95 * p; g.font = `700 ${ms}px ${SERIF}`; g.fillStyle = ROCK; g.shadowColor = dark || st === 'B' ? 'transparent' : 'rgba(0,0,0,.6)'; g.shadowBlur = 18;
       if (al === 'c') { g.textAlign = 'center'; g.translate(o.x, first.y - first.lh * .95); } else { g.textAlign = 'right'; g.translate(first.x0 - size * .12, first.y + ms * .42); }
       g.scale(lerp(1.35, 1, p), lerp(1.35, 1, p)); g.fillText('“', 0, al === 'c' ? ms * .3 : 0); g.restore(); }
     if (o.who) { const wa = o.whoAt ?? (L[L.length - 1].at + .35), p = eo(cl((t - wa) / .3)); if (p > 0) {
       const wy = last.y + size * .95, rw = 64 * p, wx = al === 'c' ? o.x : al === 'r' ? o.x : last.x0; g.save(); g.fillStyle = ROCK;
       const rx = al === 'c' ? wx - rw / 2 : al === 'r' ? wx - rw : wx; g.fillRect(rx, wy - size * .34, rw, 3);
-      g.globalAlpha = p; g.font = `600 ${Math.round(size * .34)}px ${SERIF}`; g.letterSpacing = '5px'; g.fillStyle = BONE; g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 14;
+      g.globalAlpha = p; g.font = `600 ${Math.round(size * .34)}px ${SERIF}`; g.letterSpacing = '5px'; g.fillStyle = dark ? '#2b2620' : BONE; g.shadowColor = dark || st === 'B' ? 'transparent' : 'rgba(0,0,0,.8)'; g.shadowBlur = 14;
       g.textAlign = al === 'c' ? 'center' : al === 'r' ? 'right' : 'left'; g.fillText(o.who.toUpperCase(), wx, wy + size * .14); g.restore(); } }
     g.restore();
   }

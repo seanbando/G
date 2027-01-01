@@ -32,12 +32,13 @@ for a,i,k,ss,d,o,s in plan.INS+[(plan.VO_END,'_',None,0,0,{},{})]:
     if not s.get('crowd'): hush(t,d)
 # music: a different cue for every section's energy (sb, 2026-12-31), ElevenLabs (tools/make_music_el.py, cue sheet music-cues.md).
 # Each cue is levelled 19 dB under the voice, starts on its section, crossfades 1.2 s into the next; out under clips and holds (env); rings out over the end card.
-CUE=[('M1',0.0),('M2',35.30),('M3',104.20),('M4',175.10),('M5',213.50),('M6',291.90),('M7a',389.38),('M7b',447.50),('M8',593.09),('M9',691.34),('M10',812.32),('M11',877.47),('M12',910.17),('M13',935.82)]
+CUE=[('tension',0.0),('M2',35.30),('M3',104.20),('M4',175.10),('M5',213.50),('M6',291.90),('M7a',389.38),('M7b',447.50),('M8',593.09),('M9',691.34),('M10',812.32),('M11',877.47),('M12',910.17),('M13',935.82)]
 bed=np.zeros_like(out); XF=1.2
-LIFT={'M12':1.5,'M13':2.0}   # pre-master review: the verdict and the close sit a little bigger than the middle
+LIFT={'M12':1.5,'M13':2.0}
+OFFS={'tension':10.0}   # sb 2026-12-31: the open sounded like kid stuff; audition: the broadcast-style track from the Wemby video, from where its build starts   # pre-master review: the verdict and the close sit a little bigger than the middle
 for k,(name,v) in enumerate(CUE):
     a=plan.film(0.01) if v==0 else plan.ins_start(v); b=(plan.ins_start(CUE[k+1][1]) if k+1<len(CUE) else plan.DUR)+XF
-    m=rd(R+f'/media/music/{name}.mp3'); m*=10**((ref-19-lufs(m)+LIFT.get(name,0))/20); n=int((b-a)*SR)
+    m=rd(R+f'/media/music/{name}.mp3'); m=m[int(OFFS.get(name,0)*SR):]; m*=10**((ref-19-lufs(m)+LIFT.get(name,0))/20); n=int((b-a)*SR)
     lv=np.abs(m).max(1); nz=np.where(lv>10**(-45/20))[0]; m=m[:nz[-1]+1] if len(nz) else m   # cut the track's own silent tail, so a repeat never leaves a hole (M7b had 2.5 s of silence at 11:55)
     if len(m)<n:   # a cue shorter than its section repeats: cut the track's own fade-out first and crossfade the join, so the repeat never dips (the end card sat in M13's fade and quiet intro)
         lv=20*np.log10(np.sqrt((m[:len(m)//SR*SR].reshape(-1,SR,2)**2).mean((1,2)))+1e-9); ref_=np.median(lv); cut=len(lv)
