@@ -197,6 +197,12 @@
     { const a = F(138.06), b = F(143.38), m = K.IM.r10; if (m && t >= a - .2 && t < b) { const p = eo(cl((t - a + .2) / .35)), q = t > b - .2 ? eo(cl((b - t) / .2)) : 1, sc = 1.9, w = 740 * sc, h = 95 * sc, x = (W - w) / 2, y = 790 + (1 - p) * 60;
       g.save(); g.globalAlpha = p * q; g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 40; g.shadowOffsetY = 12; g.fillStyle = '#fff'; g.fillRect(x - 24, y - 18, w + 48, h + 36); g.shadowColor = 'transparent'; g.drawImage(m, 140, 905, 740, 95, x, y, w, h); g.restore();
       if (p >= 1) K.pen(t, F(142.43), x + (552 - 140) * sc, x + (876 - 140) * sc, y + (958 - 905) * sc - 4, 44); } }
+    // note 46: "Start four games earlier!" the tape rewinds and the game counter runs back from 5 to 1
+    { const a = F(611.61), b = F(613.47); if (t >= F(610.99) && t < b) { const u = cl((t - a) / (b - a)), n = Math.max(1, 5 - Math.floor(u * 5.2)), sh = t >= a, q = t > b - .2 ? (b - t) / .2 : 1;
+      g.save(); g.globalAlpha = q; g.fillStyle = 'rgba(0,0,0,.35)'; g.fillRect(0, 0, W, H);
+      for (let i = 0; i < 6; i++) { const y = ((t * 900 + i * 197) % (H + 40)) - 20; g.fillStyle = 'rgba(255,255,255,.07)'; g.fillRect(0, y, W, 6 + (i % 3) * 4); }   // tape lines rolling through
+      if (sh) { g.font = `150px ${K.ANTON}`; g.textAlign = 'right'; g.fillStyle = BONE; g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 20; g.fillText('\u25C0\u25C0', W - 110, 250);
+      g.fillText('GAME ' + n, W - 110, 420); g.font = `italic 500 52px ${K.SERIF}`; g.fillText('2023, Boston vs Philadelphia', W - 114, 500); } g.restore(); } }
     // creative pass, batch 2: TRADED. slams in on the word; a year later it slams in again and AGAIN. lands under it (the repeat is the joke)
     if (t >= F(414.14) && t < F(415.40)) { shade(t, F(414.14), F(415.40), 't', .6); land(t, F(414.14), F(415.40), 'TRADED.', 940, 250, 190, { align: 'right', from: 1.9, rot: -.03, ls: 4 }); }
     if (t >= F(446.46) && t < F(447.80)) { shade(t, F(446.46), F(447.80), 't', .6); land(t, F(446.46), F(447.80), 'TRADED.', 940, 250, 190, { align: 'right', from: 1.9, rot: -.03, ls: 4 }); land(t, F(446.78), F(447.80), 'AGAIN.', 990, 250, 190, { align: 'left', from: 1.9, rot: .03, ls: 4, col: ROCK }); }

@@ -82,6 +82,7 @@ for f,at,v,d in [(X+'hit',plan.ins_start(35.37),-9,0),(X+'shutter',plan.film(55.
                  (X+'buzzer',plan.film(160.04),-15,1.2),      # "like he'd hit a game winner": the game-winner horn, on a free throw
                  (X+'whoosh',plan.film(176.00),-18,0),        # the case flips
                  (X+'REVSWISH',plan.film(252.47),-14,0),      # Run it back: the tape rewinds
+                 (X+'REVSWISH',plan.film(611.00),-12,0),(X+'REVSWISH',plan.film(612.10),-14,0),   # note 46: Start four games earlier, the tape rewinds
                  (X+'hit',plan.film(553.22),-14,0),           # "...who got conned."
                  (X+'whoosh',plan.film(554.10),-20,0),        # Ten weeks later, a Clipper
                  (X+'hit',plan.film(794.71),-14,0),          # "a defense nobody expected"

@@ -188,7 +188,8 @@ SH=[ # ---------------- cold open
  (598.26,'h01a',169.0,{'r':.45,'z':1.3,'x':.5,'y':.15}),                        # three games (Harden close-up, Game 5 in Boston), three fourth quarters, zero points
  (602.26,'h01a',170.75,{'freeze':1,'z':1.3,'x':.4,'y':.15}),  # Boston 2023: held on him while the fourth-quarter board builds, games 5, 6 and 7
  (606.26,'h01c',534.45,{'r':.55,'z':1.2,'x':0,'y':.3}),                       # 32 minutes without a point: Harden on the bench, Game 7, 2:36 left (was Jaylen Brown)
- (610.74,'c17',400.0,{}),                                # OBJECTION. Game 1, Embiid out, Harden dropped 45 in Boston
+ (610.74,'h01a',176.0,{'rev':1,'r':3.0,'z':1.2,'x':.5,'y':.15}),   # note 46: OBJECTION. Start four games earlier: the Game 5 tape rewinds at speed
+ (613.40,'c17',402.7,{}),                                # In game 1, Embiid out, Harden dropped 45 in Boston
  (618.46,'c18',0.0,{}),                                  # Game 4, back in Philly
  (622.94,'h01c',300.0,{}),                               # Game 7: 9 on 3 of 11
  (626.81,'h01c',420.0,{}),                               # a 24-point loss
